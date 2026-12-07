@@ -1,0 +1,20 @@
+ID        : BB-M1-102
+Waktu     : 2026-12-03 00:37:06
+Keterangan: Konfirmasi password admin salah
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/reset-password
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2310933002","adminNim":"admin","adminPassword":"salah"}
+--- RESPONS ---
+HTTP 401
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 401,
+    "error": 401,
+    "messages": {
+        "error": "Verifikasi username atau password admin gagal."
+    }
+}
+--- KODE DIHARAPKAN: 400|401|403 ---

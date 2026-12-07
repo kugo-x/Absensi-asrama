@@ -1,0 +1,5 @@
+ID: BB-M3-90
+Perintah: php spark presensi:tandai-alpa --tanggal=2026-12-03 (tanggal ditetapkan libur)
+Keluaran:  [2026-12-03 01:10:36] Penandaan presensi tanggal 2026-12-03 Hari libur (Libur Command Uji): tidak ada kewajiban presensi, dilewati. Baris otomatis dihapus: 10 
+Baris presensi hari ini: sebelum=28 sesudah=18
+Baris Tidak Hadir otomatis (bukan koreksi fasil) setelah perintah: 0; presensi berfoto: 10 (sebelumnya 10)

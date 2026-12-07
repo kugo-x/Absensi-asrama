@@ -1,0 +1,18 @@
+ID        : BB-E-06
+Waktu     : 2026-12-03 00:54:05
+Keterangan: E2-1 Admin menonaktifkan penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/toggle-status
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2600000002"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "newStatus": "Nonaktif"
+}
+--- KODE DIHARAPKAN: 200 ---
+   Status: Nonaktif

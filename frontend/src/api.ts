@@ -280,7 +280,7 @@ export const updateLiburApi = (data: HariLibur) => postJson('libur/update', data
 
 export async function seedDatabaseApi(): Promise<ApiResult> {
   try {
-    const res = await fetch(`${API_BASE}/seed`)
+    const res = await fetch(`${API_BASE}/seed`, { headers: authHeaders() })
     if (res.ok) {
       const data = await res.json()
       return { ok: true, message: data.message || 'Seeder berhasil dijalankan!' }

@@ -1,0 +1,18 @@
+ID        : BB-M3-02
+Waktu     : 2026-12-03 01:06:23
+Keterangan: Admin mengubah jam sesi Subuh
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"sesi":[{"id":1,"nama":"Subuh","jamMulai":"04:30","jamSelesai":"06:30","aktif":true}]}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Jadwal sesi berhasil disimpan"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: 04:30:00-06:30:00

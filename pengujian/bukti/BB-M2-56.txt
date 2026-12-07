@@ -1,0 +1,20 @@
+ID        : BB-M2-56
+Waktu     : 2026-12-03 00:41:16
+Keterangan: Penghuni membuat event
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"judul":"Event Oleh Penghuni","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-04","jamMulai":"08:00","jamSelesai":"10:00","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya Admin dan Fasil yang dapat membuat event."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

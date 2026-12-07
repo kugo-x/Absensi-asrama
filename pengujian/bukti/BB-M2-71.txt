@@ -1,0 +1,17 @@
+ID        : BB-M2-71
+Waktu     : 2026-12-03 00:41:29
+Keterangan: Fasil mengubah pengumuman miliknya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/update
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2,"judul":"Pengumuman Fasil Diubah","isi":"Isi pengumuman uji","penting":false,"tipe":"seluruh","idGedung":null,"berlakuSampai":null}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengumuman berhasil diperbarui."
+}
+--- KODE DIHARAPKAN: 200 ---

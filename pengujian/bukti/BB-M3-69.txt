@@ -1,0 +1,11 @@
+ID        : BB-M3-69
+Waktu     : 2026-12-03 01:09:08
+Keterangan: Penghuni membuka riwayat absen ditolak
+--- PERMINTAAN ---
+GET http://localhost:8080/api/presensi/riwayat-ditolak
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[]
+--- KODE DIHARAPKAN: 200 ---

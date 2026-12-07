@@ -1,0 +1,17 @@
+ID        : BB-M4-59
+Waktu     : 2026-12-03 00:53:51
+Keterangan: Penghuni melihat log
+--- PERMINTAAN ---
+GET http://localhost:8080/api/log
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat melihat log aktivitas."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

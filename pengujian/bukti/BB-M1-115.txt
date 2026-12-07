@@ -1,0 +1,14 @@
+ID        : BB-M1-115
+Waktu     : 3/12/2026, 00.38.27
+Skenario  : UI — impor-valid
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "admin" dan kata sandi, tekan Enter
+Buka menu "Data Penghuni"
+Pilih berkas template berisi 2 baris: 2410939001 (valid, kamar 103-PA) dan 2310933001 (NIM sudah terdaftar)
+Pratinjau: "1 baris siap diimpor"
+Hasil: "1 dari 2 baris berhasil diimpor."; DB: Impor Uji Satu/103-PA
+--- HARAPAN ---
+1 baris valid diimpor, baris NIM duplikat dilewati dengan alasan
+--- HASIL ---
+Berhasil: "1 dari 2 baris berhasil diimpor."; baris 3 dilewati (NIM sudah terdaftar)
+Tangkapan layar: BB-M1-115.png

@@ -1,0 +1,17 @@
+ID        : BB-M4-34
+Waktu     : 2026-12-03 00:48:47
+Keterangan: Fasil PJ gedung B menyetujui izin penghuninya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/status
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+Content-Type: application/json
+
+{"id":15,"status":"Disetujui","approverNim":"-","catatan":"ok"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Status izin berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

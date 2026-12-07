@@ -1,0 +1,18 @@
+ID        : BB-M3-72
+Waktu     : 2026-12-03 01:10:24
+Keterangan: Fasil PJ mengoreksi menjadi Izin (body korektorNim fasil lain)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2590000013","tanggal":"2026-12-03","sesi":"Subuh","status":"Izin","keterangan":"Sakit, surat menyusul","korektorNim":"2310936002"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi berhasil dikoreksi"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: Izin oleh 2310936001

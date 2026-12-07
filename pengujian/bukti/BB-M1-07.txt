@@ -1,0 +1,19 @@
+ID        : BB-M1-07
+Waktu     : 2026-12-03 00:32:29
+Keterangan: NIM kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"","password":"penghuni123"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "NIM dan Password wajib diisi"
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

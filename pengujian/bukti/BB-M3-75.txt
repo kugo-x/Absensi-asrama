@@ -1,0 +1,20 @@
+ID        : BB-M3-75
+Waktu     : 2026-12-03 01:10:26
+Keterangan: Tanggal mendatang
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2590000013","tanggal":"2026-12-04","sesi":"Subuh","status":"Hadir","keterangan":"x","korektorNim":"-"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Tidak dapat mengoreksi presensi tanggal yang akan datang."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

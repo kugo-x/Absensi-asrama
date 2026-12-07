@@ -1,0 +1,13 @@
+ID        : BB-M1-117
+Waktu     : 3/12/2026, 00.38.50
+Skenario  : UI — filter-gedung
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "admin" dan kata sandi, tekan Enter
+Buka menu "Data Penghuni"
+Pilih filter gedung "Asrama Putra B"
+Baris tampil: 3 (DB: 3) — DA Dimas Arjuna 2310936002 belum diisi 101-PB PJ Asrama Putr; ES Eko Saputra 2310933005 belum diisi 101-PB Asrama Putra B ; FN Fajar Nugroho 2310933006 belum diisi 101-PB Asrama Putra 
+--- HARAPAN ---
+Hanya penghuni Asrama Putra B yang tampil
+--- HASIL ---
+Berhasil: 3 baris, semuanya Asrama Putra B
+Tangkapan layar: BB-M1-117.png

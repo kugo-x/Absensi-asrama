@@ -1,0 +1,17 @@
+ID        : BB-M1-96
+Waktu     : 2026-12-03 00:36:59
+Keterangan: BVA: password baru 8 karakter
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/change-password
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"2310933002","passwordLama":"penghuni123","passwordBaru":"12345678"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Password berhasil diubah."
+}
+--- KODE DIHARAPKAN: 200 ---

@@ -1,0 +1,20 @@
+ID        : BB-M3-11
+Waktu     : 2026-12-03 01:06:28
+Keterangan: Admin mengatur sesi-gedung (rancangan: hanya fasil PJ)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi-gedung
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"jamMulai":"19:00","jamSelesai":"21:00","aktif":true,"hari":[]}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil yang dapat mengatur absen malam gedung."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

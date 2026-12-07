@@ -1,0 +1,20 @@
+ID        : BB-M2-17
+Waktu     : 2026-12-03 00:39:50
+Keterangan: Pindah langsung ke kamar lain tanpa dikeluarkan dulu (aturan sistem: harus dikeluarkan dulu)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2490000001","nimBaru":"2490000001","nama":"Calon Penghuni 1","role":"penghuni","statusAktif":true,"nomorKamar":"202-PA","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 409
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 409,
+    "error": 409,
+    "messages": {
+        "error": "Calon Penghuni 1 masih menempati kamar 103-PA. Keluarkan dulu dari kamar tersebut, lalu tempatkan di kamar baru lewat menu Gedung & Kamar."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

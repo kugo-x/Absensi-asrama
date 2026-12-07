@@ -1,0 +1,20 @@
+ID        : BB-M3-88
+Waktu     : 2026-12-03 01:10:34
+Keterangan: Massal: daftar kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/validasi-foto-massal
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"ids":[]}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Pilih minimal satu foto presensi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

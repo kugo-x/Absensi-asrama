@@ -1,0 +1,20 @@
+ID        : BB-M3-54
+Waktu     : 2026-12-03 01:07:02
+Keterangan: Di luar jam sesi gedungnya (absen malam dibuka 02:07)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDA3…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Malam","tanggal":"2026-12-03","latitude":-0.9144880,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Presensi sesi Malam hanya dibuka pukul 02:07–02:37 WIB."
+    }
+}
+--- KODE DIHARAPKAN: 400|403 ---

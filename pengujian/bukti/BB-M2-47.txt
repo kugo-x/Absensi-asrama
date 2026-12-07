@@ -1,0 +1,18 @@
+ID        : BB-M2-47
+Waktu     : 2026-12-03 00:41:09
+Keterangan: Fasil membuat event gedungnya (sedang berlangsung)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Event Berlangsung","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-03","jamMulai":"00:01","jamSelesai":"23:58","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Event berhasil dibuat.",
+    "id": 3
+}
+--- KODE DIHARAPKAN: 200|201 ---

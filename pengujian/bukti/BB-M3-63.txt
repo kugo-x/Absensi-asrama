@@ -1,0 +1,20 @@
+ID        : BB-M3-63
+Waktu     : 2026-12-03 01:09:02
+Keterangan: Fasil melakukan presensi penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Subuh","tanggal":"2026-12-03","latitude":-0.9149000,"longitude":100.4670000,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya penghuni yang dapat melakukan presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

@@ -1,0 +1,18 @@
+ID        : BB-M3-83
+Waktu     : 2026-12-03 01:10:31
+Keterangan: Tolak dengan alasan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":8,"status":"Ditolak","catatan":"Wajah buram"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Foto ditolak, presensi dicatat Tidak Hadir"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: Tidak Hadir/Ditolak/Wajah buram

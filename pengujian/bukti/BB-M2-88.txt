@@ -1,0 +1,20 @@
+ID        : BB-M2-88
+Waktu     : 2026-12-03 00:41:44
+Keterangan: Mengatasnamakan penghuni lain lewat body nim
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"idEvent":3,"latitude":-0.9150000,"longitude":100.4660000,"foto":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","nim":"2310933003"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi event berhasil dicatat. Foto menunggu validasi fasil.",
+    "jarakMeter": 0,
+    "waktu": "00:41:44"
+}
+--- KODE DIHARAPKAN: 200 ---
+   Tercatat atas nama: 2310933002

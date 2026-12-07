@@ -1,0 +1,20 @@
+ID        : BB-M4-16
+Waktu     : 2026-12-03 00:48:36
+Keterangan: Bukti berkas teks
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-19","tanggalSelesai":"2026-12-19","buktiFile":"data:text/plain;base64,SW5pIGJlcmthcyB0ZWtzLCBidWthbiBnYW1iYXIuCg=="}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

@@ -1,0 +1,21 @@
+ID        : BB-M3-66
+Waktu     : 2026-12-03 01:09:05
+Keterangan: Dalam radius (50 m) dengan akurasi 150 m (di atas ambang 100 m) — ditolak
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDE2…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Malam","tanggal":"2026-12-03","latitude":-0.9140383,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box","akurasi":150}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Akurasi GPS Anda ±150 m melebihi batas 100 m. Aktifkan GPS/mode akurasi tinggi, pindah ke area terbuka, lalu coba lagi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---
+   Baris presensi tersimpan: 0 (harus 0)

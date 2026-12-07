@@ -1,0 +1,12 @@
+ID        : BB-M4-56
+Waktu     : 3/12/2026, 00.53.49
+Skenario  : UI — notif-event
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310933001
+Buka panel notifikasi (ikon lonceng)
+Notifikasi event: Event baru: Event Notifikasi Uji 5 mnt lalu Min, 6 Des 2026, 08:00–10:00 · Aula · oleh Fitra Rahmad
+--- HARAPAN ---
+Penghuni mendapat notifikasi event baru di gedungnya
+--- HASIL ---
+Berhasil: Notifikasi "Event baru: Event Notifikasi Uji" tampil
+Tangkapan layar: BB-M4-56.png

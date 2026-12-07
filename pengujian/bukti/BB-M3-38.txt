@@ -1,0 +1,20 @@
+ID        : BB-M3-38
+Waktu     : 2026-12-03 01:06:45
+Keterangan: BVA radius 100 m: berjarak 101 m
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDAy…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Subuh","tanggal":"2026-12-03","latitude":-0.9135797,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Anda berada 101 m dari Asrama Putra A. Presensi hanya dapat dilakukan dalam radius 100 m."
+    }
+}
+--- KODE DIHARAPKAN: 400|403 ---

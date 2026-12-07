@@ -1,0 +1,13 @@
+ID        : BB-M1-13
+Waktu     : 3/12/2026, 00.34.42
+Skenario  : UI — logout
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "2310933001" dan kata sandi, tekan Enter
+Klik "Keluar Akun"
+Form login tampil kembali; token tersimpan: 0
+Setelah muat ulang halaman, form login tetap tampil
+--- HARAPAN ---
+Kembali ke halaman login, sesi dihapus
+--- HASIL ---
+Berhasil: Kembali ke form login dan token dihapus; muat ulang tetap di halaman login
+Tangkapan layar: BB-M1-13.png

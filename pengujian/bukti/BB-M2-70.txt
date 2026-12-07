@@ -1,0 +1,20 @@
+ID        : BB-M2-70
+Waktu     : 2026-12-03 00:41:28
+Keterangan: Fasil mengubah pengumuman admin
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/update
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":1,"judul":"Diubah Fasil","isi":"Isi pengumuman uji","penting":false,"tipe":"seluruh","idGedung":null,"berlakuSampai":null}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Anda hanya dapat mengubah pengumuman yang Anda buat."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

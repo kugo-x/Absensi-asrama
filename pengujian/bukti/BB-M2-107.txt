@@ -1,0 +1,3 @@
+ID: BB-M2-107
+Event yang masih berlangsung (id 3) tidak ikut ditandai
+Jumlah baris presensi_event: 2 (hanya 2 absen penghuni)

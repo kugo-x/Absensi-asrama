@@ -1,0 +1,18 @@
+ID        : BB-M4-03
+Waktu     : 2026-12-03 00:48:21
+Keterangan: Izin beberapa tanggal (berulang)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Praktikum lapangan","sesi":null,"tanggalList":["2026-12-11","2026-12-13"]}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "2 pengajuan izin berhasil dikirim"
+}
+--- KODE DIHARAPKAN: 200|201 ---
+   Baris izin 2310933001: 2026-12-04..2026-12-05/semua,2026-12-08..2026-12-08/Subuh,2026-12-11..2026-12-11/semua,2026-12-13..2026-12-13/semua

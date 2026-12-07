@@ -1,0 +1,20 @@
+ID        : BB-M2-28
+Waktu     : 2026-12-03 00:40:00
+Keterangan: Hapus gedung yang berisi kamar kosong (tanpa penghuni)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":5}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Gedung \"Gedung Uji Diubah\" tidak dapat dihapus karena masih memiliki 1 kamar. Hapus atau pindahkan kamar terlebih dahulu."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

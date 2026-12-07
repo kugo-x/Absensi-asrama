@@ -1,0 +1,4 @@
+ID: BB-M3-91
+Perintah: php spark presensi:tandai-alpa --tanggal=2026-12-03
+Keluaran: | Malam · Asrama Putri A | belum ditutup (21:30) | 0           | 0    | 0                  | 0         | +------------------------+-----------------------+-------------+------+--------------------+-----------+  Sesi diproses: 1, baris dibuat: 10 
+Penghuni aktif berkamar yang belum punya baris Subuh: 0; baris Tidak Hadir otomatis Subuh: 8

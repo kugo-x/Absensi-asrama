@@ -1,0 +1,121 @@
+BB-M1-01	200	200	Berhasil	Login berhasil
+BB-M1-02	200	200	Berhasil	Login berhasil
+BB-M1-03	200	200	Berhasil	Login berhasil
+BB-M1-04	401|403|404	401	Berhasil	Password yang Anda masukkan salah.
+BB-M1-05	401|403|404	404	Berhasil	User dengan NIM tersebut tidak ditemukan.
+BB-M1-06	401|403	403	Berhasil	Akun Anda dinonaktifkan. Silakan hubungi pengurus.
+BB-M1-07	400	400	Berhasil	NIM dan Password wajib diisi
+BB-M1-08	400	400	Berhasil	NIM dan Password wajib diisi
+BB-M1-09	401|403|404	404	Berhasil	User dengan NIM tersebut tidak ditemukan.
+BB-M1-10	Masuk ke halaman Admin (menu Data Penghuni, Log Aktivitas)	UI	Berhasil	Halaman Admin tampil dengan menu khusus admin
+BB-M1-11	Masuk ke halaman Fasil (Dashboard Fasil, Validasi Foto)	UI	Berhasil	Halaman Fasil tampil dengan menu khusus fasil
+BB-M1-12	Masuk ke halaman Penghuni (Presensi Mandiri, Pengajuan Izin)	UI	Berhasil	Halaman Penghuni tampil dengan menu khusus penghuni
+BB-M1-13	Kembali ke halaman login, sesi dihapus	UI	Berhasil	Kembali ke form login dan token dihapus; muat ulang tetap di halaman login
+BB-M1-14	Tetap login di halaman Penghuni setelah refresh	UI	Berhasil	Setelah refresh tetap di halaman Penghuni tanpa login ulang
+BB-M1-15	401/401/401	401/401/401	Berhasil	POST /auth/change-password
+BB-M1-16	401/401/401	401/401/401	Berhasil	POST /auth/profile
+BB-M1-17	401/401/401	401/401/401	Berhasil	POST /auth/profile-photo
+BB-M1-18	401/401/401	401/401/401	Berhasil	GET /gedung
+BB-M1-19	401/401/401	401/401/401	Berhasil	POST /gedung/add
+BB-M1-20	401/401/401	401/401/401	Berhasil	POST /gedung/update
+BB-M1-21	401/401/401	401/401/401	Berhasil	POST /gedung/delete
+BB-M1-22	401/401/401	401/401/401	Berhasil	POST /gedung/pj
+BB-M1-23	401/401/401	401/401/401	Berhasil	GET /kamar
+BB-M1-24	401/401/401	401/401/401	Berhasil	POST /kamar/add
+BB-M1-25	401/401/401	401/401/401	Berhasil	POST /kamar/update
+BB-M1-26	401/401/401	401/401/401	Berhasil	POST /kamar/delete
+BB-M1-27	401/401/401	401/401/401	Berhasil	GET /penghuni
+BB-M1-28	401/401/401	401/401/401	Berhasil	POST /penghuni
+BB-M1-29	401/401/401	401/401/401	Berhasil	POST /penghuni/update
+BB-M1-30	401/401/401	401/401/401	Berhasil	POST /penghuni/toggle-status
+BB-M1-31	401/401/401	401/401/401	Berhasil	POST /penghuni/reset-password
+BB-M1-32	401/401/401	401/401/401	Berhasil	GET /event
+BB-M1-33	401/401/401	401/401/401	Berhasil	GET /event/rekap/1
+BB-M1-34	401/401/401	401/401/401	Berhasil	GET /event/foto/x.jpg
+BB-M1-35	401/401/401	401/401/401	Berhasil	GET /event/sampul/x.jpg
+BB-M1-36	401/401/401	401/401/401	Berhasil	GET /event/foto-validasi
+BB-M1-37	401/401/401	401/401/401	Berhasil	POST /event/add
+BB-M1-38	401/401/401	401/401/401	Berhasil	POST /event/update
+BB-M1-39	401/401/401	401/401/401	Berhasil	POST /event/delete
+BB-M1-40	401/401/401	401/401/401	Berhasil	POST /event/absen
+BB-M1-41	401/401/401	401/401/401	Berhasil	POST /event/validasi-foto
+BB-M1-42	401/401/401	401/401/401	Berhasil	GET /pengumuman
+BB-M1-43	401/401/401	401/401/401	Berhasil	POST /pengumuman/add
+BB-M1-44	401/401/401	401/401/401	Berhasil	POST /pengumuman/update
+BB-M1-45	401/401/401	401/401/401	Berhasil	POST /pengumuman/delete
+BB-M1-46	401/401/401	401/401/401	Berhasil	GET /presensi
+BB-M1-47	401/401/401	401/401/401	Berhasil	GET /presensi/foto/x.jpg
+BB-M1-48	401/401/401	401/401/401	Berhasil	GET /presensi/riwayat-ditolak
+BB-M1-49	401/401/401	401/401/401	Berhasil	POST /presensi
+BB-M1-50	401/401/401	401/401/401	Berhasil	POST /presensi/koreksi
+BB-M1-51	401/401/401	401/401/401	Berhasil	POST /presensi/validasi-foto
+BB-M1-52	401/401/401	401/401/401	Berhasil	POST /presensi/validasi-foto-massal
+BB-M1-53	401/401/401	401/401/401	Berhasil	GET /izin
+BB-M1-54	401/401/401	401/401/401	Berhasil	GET /izin/bukti/x.pdf
+BB-M1-55	401/401/401	401/401/401	Berhasil	POST /izin
+BB-M1-56	401/401/401	401/401/401	Berhasil	POST /izin/status
+BB-M1-57	401/401/401	401/401/401	Berhasil	POST /izin/batal
+BB-M1-58	401/401/401	401/401/401	Berhasil	GET /sesi
+BB-M1-59	401/401/401	401/401/401	Berhasil	POST /sesi
+BB-M1-60	401/401/401	401/401/401	Berhasil	POST /sesi-gedung
+BB-M1-61	401/401/401	401/401/401	Berhasil	GET /mode-uji
+BB-M1-62	401/401/401	401/401/401	Berhasil	POST /mode-uji
+BB-M1-63	401/401/401	401/401/401	Berhasil	GET /aturan-presensi
+BB-M1-64	401/401/401	401/401/401	Berhasil	POST /aturan-presensi
+BB-M1-65	401/401/401	401/401/401	Berhasil	GET /template-alasan
+BB-M1-66	401/401/401	401/401/401	Berhasil	POST /template-alasan
+BB-M1-67	401/401/401	401/401/401	Berhasil	GET /libur
+BB-M1-68	401/401/401	401/401/401	Berhasil	POST /libur
+BB-M1-69	401/401/401	401/401/401	Berhasil	POST /libur/update
+BB-M1-70	401/401/401	401/401/401	Berhasil	POST /libur/delete
+BB-M1-71	401/401/401	401/401/401	Berhasil	GET /log
+BB-M1-72	200	200	Berhasil	Login berhasil
+BB-M1-73	200	200	Berhasil	
+BB-M1-74	200	200	Berhasil	Detail profil berhasil diperbarui.
+BB-M1-75	400	400	Berhasil	Format email tidak valid.
+BB-M1-76	400	400	Berhasil	Nama lengkap wajib diisi.
+BB-M1-77	200|403	403	Berhasil	Akses akun tidak valid.
+BB-M1-78	200|201	201	Berhasil	Penghuni berhasil ditambahkan
+BB-M1-79	400|409	409	Berhasil	User dengan NIM tersebut sudah terdaftar.
+BB-M1-80	400	400	Berhasil	NIM dan nama wajib diisi.
+BB-M1-81	400	400	Berhasil	NIM dan nama wajib diisi.
+BB-M1-82	400	400	Berhasil	NIM hanya boleh berisi huruf dan angka tanpa spasi (maksimal 20 karakter).
+BB-M1-83	403	403	Berhasil	Hanya admin yang dapat menambah penghuni.
+BB-M1-84	403	403	Berhasil	Hanya admin yang dapat menambah penghuni.
+BB-M1-85	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M1-86	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M1-87	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M1-88	200	200	Berhasil	success
+BB-M1-89	200	200	Berhasil	success
+BB-M1-90	403	403	Berhasil	Hanya admin yang dapat mengubah status penghuni.
+BB-M1-91	403	403	Berhasil	Hanya admin yang dapat mengubah data penghuni.
+BB-M1-92	404	404	Berhasil	Penghuni tidak ditemukan.
+BB-M1-93	200	200	Berhasil	
+BB-M1-94	400|401	401	Berhasil	Password lama salah.
+BB-M1-95	400	400	Berhasil	Password baru minimal 8 karakter.
+BB-M1-96	200	200	Berhasil	Password berhasil diubah.
+BB-M1-97	200	200	Berhasil	Login berhasil
+BB-M1-98	400	400	Berhasil	Password baru minimal 8 karakter.
+BB-M1-99	400|401|403	403	Berhasil	Akses akun tidak valid.
+BB-M1-100	200	200	Berhasil	Password direset ke penghuni123.
+BB-M1-101	200	200	Berhasil	Login berhasil
+BB-M1-102	400|401|403	401	Berhasil	Verifikasi username atau password admin gagal.
+BB-M1-103	403	403	Berhasil	Hanya admin yang dapat mereset password.
+BB-M1-104	403	403	Berhasil	Hanya admin yang dapat mereset password.
+BB-M1-105	404	404	Berhasil	Penghuni tidak ditemukan.
+BB-M1-106	200	200	Berhasil	Foto profil berhasil diperbarui.
+BB-M1-107	200	200	Berhasil	Foto profil berhasil diperbarui.
+BB-M1-108	400	400	Berhasil	Format foto tidak didukung.
+BB-M1-109	400	400	Berhasil	Berkas foto tidak valid: isi berkas bukan gambar JPEG/PNG/WebP.
+BB-M1-110	400|413	400	Berhasil	Ukuran foto maksimal 2 MB.
+BB-M1-111	400	400	Berhasil	Format foto tidak didukung.
+BB-M1-112	200|403	403	Berhasil	Akses akun tidak valid.
+BB-M1-113	Template .xlsx terunduh berisi sheet Data, Contoh, Petunjuk, Daftar Kamar	UI	Berhasil	Template terunduh (Data, Contoh, Petunjuk, Daftar Kamar)
+BB-M1-114	Muncul peringatan berkas tidak sesuai template, data tidak diimpor	UI	Berhasil	Peringatan "Berkas tidak sesuai template. Kolom tidak ditemukan: NIM, Nama Lengkap…", tombol Impor nonaktif
+BB-M1-115	1 baris valid diimpor, baris NIM duplikat dilewati dengan alasan	UI	Berhasil	"1 dari 2 baris berhasil diimpor."; baris 3 dilewati (NIM sudah terdaftar)
+BB-M1-116	Hanya penghuni yang mengandung kata "Budi" yang tampil	UI	Berhasil	1 baris tampil, semuanya "Budi Santoso"
+BB-M1-117	Hanya penghuni Asrama Putra B yang tampil	UI	Berhasil	3 baris, semuanya Asrama Putra B
+BB-M1-118	Hanya akun nonaktif yang tampil (Siti Aminah)	UI	Berhasil	1 baris nonaktif tampil termasuk Siti Aminah
+BB-M1-119	Halaman 1 berisi 8 baris; tombol Berikutnya menampilkan data berikutnya	UI	Berhasil	Halaman 1: 8 baris, halaman 2: 7 baris berbeda
+BB-M1-120	401|403	401	Berhasil	Token login tidak valid atau sudah kedaluwarsa.
+BB-M1-121	401|403	401	Berhasil	Token login tidak valid atau sudah kedaluwarsa.

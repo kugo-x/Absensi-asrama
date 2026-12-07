@@ -1,0 +1,18 @@
+ID        : BB-M2-95
+Waktu     : 2026-12-03 00:41:51
+Keterangan: Tolak dengan catatan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2,"status":"Ditolak","catatan":"Wajah tertutup"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Foto ditolak, kehadiran event dicatat Tidak Hadir"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: Tidak Hadir/Ditolak

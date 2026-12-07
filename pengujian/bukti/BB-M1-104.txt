@@ -1,0 +1,20 @@
+ID        : BB-M1-104
+Waktu     : 2026-12-03 00:37:08
+Keterangan: Penghuni mereset password (mengatasnamakan admin)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/reset-password
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"2310933002","adminNim":"admin","adminPassword":"admin123"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mereset password."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

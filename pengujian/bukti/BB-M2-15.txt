@@ -1,0 +1,17 @@
+ID        : BB-M2-15
+Waktu     : 2026-12-03 00:39:49
+Keterangan: BVA: terisi kapasitas−1 (1 dari 2) → diterima
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2490000002","nimBaru":"2490000002","nama":"Calon Penghuni 2","role":"penghuni","statusAktif":true,"nomorKamar":"103-PA","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data penghuni berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

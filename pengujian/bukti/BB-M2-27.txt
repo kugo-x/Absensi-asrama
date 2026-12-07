@@ -1,0 +1,21 @@
+ID        : BB-M2-27
+Waktu     : 2026-12-03 00:39:58
+Keterangan: Hapus gedung yang masih berisi kamar & penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":1}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Gedung \"Asrama Putra A\" tidak dapat dihapus karena masih memiliki 6 kamar. Hapus atau pindahkan kamar terlebih dahulu."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---
+   Gedung 1 masih ada: 1; kamar gedung 1: 6

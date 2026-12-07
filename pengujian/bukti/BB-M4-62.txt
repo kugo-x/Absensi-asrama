@@ -1,0 +1,3 @@
+ID: BB-M4-62
+Pemeriksaan log untuk: Penghuni membatalkan izin (rute izin/batal, pelaku 2310933001)
+Baris log: 2026-12-03 00:48:51 | 2310933001 | Membatalkan izin | POST /api/izin/batal | gagal

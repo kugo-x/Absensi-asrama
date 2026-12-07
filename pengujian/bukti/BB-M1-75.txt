@@ -1,0 +1,20 @@
+ID        : BB-M1-75
+Waktu     : 2026-12-03 00:36:38
+Keterangan: Email tidak valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/profile
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"2310933001","nama":"Ahmad Fauzi","email":"bukan-email","noHp":"081234500001","asal":"Padang"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Format email tidak valid."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

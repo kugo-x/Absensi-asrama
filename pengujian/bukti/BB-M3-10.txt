@@ -1,0 +1,20 @@
+ID        : BB-M3-10
+Waktu     : 2026-12-03 01:06:28
+Keterangan: Jam absen malam terbalik
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi-gedung
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"jamMulai":"21:00","jamSelesai":"19:00","aktif":true,"hari":[]}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Jam selesai harus setelah jam mulai."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

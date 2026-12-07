@@ -1,0 +1,20 @@
+ID        : BB-M2-41
+Waktu     : 2026-12-03 00:40:10
+Keterangan: Kapasitas di bawah jumlah penghuni (101-PA berisi 2)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"101-PA","lantai":1,"kapasitas":1,"idGedung":1}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Kapasitas (1) tidak boleh lebih kecil dari jumlah penghuni aktif saat ini (2). Pindahkan penghuni terlebih dahulu."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

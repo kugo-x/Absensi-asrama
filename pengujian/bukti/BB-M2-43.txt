@@ -1,0 +1,21 @@
+ID        : BB-M2-43
+Waktu     : 2026-12-03 00:40:12
+Keterangan: Hapus kamar yang masih berpenghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"101-PA"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Kamar 101-PA tidak dapat dihapus karena masih ditempati 2 penghuni aktif. Pindahkan penghuni terlebih dahulu."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---
+   101-PA masih ada: 1

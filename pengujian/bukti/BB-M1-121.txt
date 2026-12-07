@@ -1,0 +1,13 @@
+ID        : BB-M1-121
+Waktu     : 2026-12-03 00:39:21
+Keterangan: POST seed tanpa token
+--- PERMINTAAN ---
+POST http://localhost:8080/api/seed
+--- RESPONS ---
+HTTP 401
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 401,
+    "error": "Token login tidak valid atau sudah kedaluwarsa."
+}
+--- KODE DIHARAPKAN: 401|403 ---

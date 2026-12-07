@@ -1,0 +1,17 @@
+ID        : BB-M3-78
+Waktu     : 2026-12-03 01:10:27
+Keterangan: Koreksi menjadi Tidak Hadir
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2590000013","tanggal":"2026-12-03","sesi":"Subuh","status":"Tidak Hadir","keterangan":"Tidak ada surat","korektorNim":"-"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi berhasil dikoreksi"
+}
+--- KODE DIHARAPKAN: 200 ---

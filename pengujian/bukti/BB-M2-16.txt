@@ -1,0 +1,21 @@
+ID        : BB-M2-16
+Waktu     : 2026-12-03 00:39:49
+Keterangan: BVA: kamar penuh (2 dari 2) → ditolak
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2490000003","nimBaru":"2490000003","nama":"Calon Penghuni 3","role":"penghuni","statusAktif":true,"nomorKamar":"103-PA","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Kamar 103-PA sudah penuh."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---
+   Penghuni 103-PA: 2490000001,2490000002

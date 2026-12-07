@@ -1,0 +1,4 @@
+ID: BB-M3-95
+Perintah dijalankan ulang
+Keluaran: | Malam · Asrama Putri A | belum ditutup (21:30) | 0           | 0    | 0                  | 0         | +------------------------+-----------------------+-------------+------+--------------------+-----------+  Sesi diproses: 1, baris dibuat: 0 
+Baris presensi hari ini: sebelum=28 sesudah=28

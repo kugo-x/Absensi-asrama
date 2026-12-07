@@ -1,0 +1,43 @@
+ID        : BB-M2-75
+Waktu     : 2026-12-03 00:41:32
+Keterangan: Penghuni membaca pengumuman
+--- PERMINTAAN ---
+GET http://localhost:8080/api/pengumuman
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 1,
+        "judul": "Pengumuman Admin Diubah",
+        "isi": "Isi pengumuman uji",
+        "penting": true,
+        "tipe": "seluruh",
+        "idGedung": null,
+        "namaGedung": null,
+        "berlakuSampai": null,
+        "createdBy": "admin",
+        "namaPembuat": "Administrator Asrama",
+        "peranPembuat": "admin",
+        "dibuatPada": "2026-12-03 00:41",
+        "diubahPada": "2026-12-03 00:41"
+    },
+    {
+        "id": 3,
+        "judul": "Abc",
+        "isi": "Isi pengumuman uji",
+        "penting": false,
+        "tipe": "seluruh",
+        "idGedung": null,
+        "namaGedung": null,
+        "berlakuSampai": null,
+        "createdBy": "admin",
+        "namaPembuat": "Administrator Asrama",
+        "peranPembuat": "admin",
+        "dibuatPada": "2026-12-03 00:41",
+        "diubahPada": "2026-12-03 00:41"
+    }
+]
+--- KODE DIHARAPKAN: 200 ---
+   Judul diterima: Pengumuman Admin Diubah | Abc

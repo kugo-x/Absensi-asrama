@@ -219,8 +219,7 @@ export default function PenghuniPage({ user, onLogout }: { user: CurrentUser; on
     // Tanpa kamar: hanya catatan yang benar-benar ada (mis. dari saat masih berkamar), tanpa "tidak hadir" buatan
     .filter(r => berkamar || !!r.detail.presensi)
   // Batas akurasi GPS yang berlaku (0 = tidak diperiksa); ikut dilonggarkan mode uji "abaikan radius"
-  // Parameter akurasi dihapus: presensi hanya mengikat radius gedung
-  const akurasiMaks = 0
+  const akurasiMaks = modeUji.abaikanRadius ? 0 : aturan.gpsAkurasiMaks
   // Pengingat: sesi yang benar-benar sedang dibuka (bukan karena mode uji), belum presensi, dan hampir ditutup
   const sesiHampirTutup = aturan.pengingatMenit > 0
     ? sesiHariIni

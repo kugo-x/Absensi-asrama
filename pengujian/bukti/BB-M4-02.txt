@@ -1,0 +1,17 @@
+ID        : BB-M4-02
+Waktu     : 2026-12-03 00:48:20
+Keterangan: Izin satu sesi (Subuh)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":"Subuh","tanggal":"2026-12-08","tanggalSelesai":"2026-12-08","buktiFile":null}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengajuan izin berhasil dikirim"
+}
+--- KODE DIHARAPKAN: 200|201 ---

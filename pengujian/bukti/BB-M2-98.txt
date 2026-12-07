@@ -1,0 +1,11 @@
+ID        : BB-M2-98
+Waktu     : 2026-12-03 00:41:53
+Keterangan: Fasil membuka foto absen event
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/foto/ev_3_2310933002_f3ea8580e0f6.jpg
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: image/jpeg
+[isi biner tidak ditampilkan: 18522 byte, tanda awal:  ff d8 ff e0 00 10 4a 46]
+--- KODE DIHARAPKAN: 200 ---

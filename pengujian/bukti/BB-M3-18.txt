@@ -1,0 +1,20 @@
+ID        : BB-M3-18
+Waktu     : 2026-12-03 01:06:32
+Keterangan: Fasil mengubah hari libur
+--- PERMINTAAN ---
+POST http://localhost:8080/api/libur/update
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2,"tanggalMulai":"2026-12-05","tanggalSelesai":"2026-12-05","keterangan":"Diubah Fasil"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mengubah hari libur."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

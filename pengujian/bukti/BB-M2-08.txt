@@ -1,0 +1,20 @@
+ID        : BB-M2-08
+Waktu     : 2026-12-03 00:39:39
+Keterangan: Fasil mengubah GPS gedung
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/update
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":1,"nama":"Asrama Putra A","jenis":"Putra","latitude":0,"longitude":0,"radiusMeter":5000}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya Admin yang dapat mengubah data gedung."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

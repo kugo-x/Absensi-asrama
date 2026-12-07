@@ -1,0 +1,19 @@
+ID        : BB-M2-55
+Waktu     : 2026-12-03 00:41:15
+Keterangan: Fasil membuat event untuk gedung lain (harus ditolak atau diabaikan)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Event Gedung Lain","deskripsi":"Uji black box","tipe":"gedung","idGedung":2,"tanggal":"2026-12-04","jamMulai":"08:00","jamSelesai":"10:00","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Event berhasil dibuat.",
+    "id": 6
+}
+--- KODE DIHARAPKAN: 200|201|403 ---
+   Gedung event tersimpan: 1 (gedung binaan fasil = 1)

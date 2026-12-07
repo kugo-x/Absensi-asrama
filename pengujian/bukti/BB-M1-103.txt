@@ -1,0 +1,20 @@
+ID        : BB-M1-103
+Waktu     : 2026-12-03 00:37:07
+Keterangan: Fasil mereset password
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/reset-password
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2310933002","adminNim":"2310936001","adminPassword":"fasil123"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mereset password."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

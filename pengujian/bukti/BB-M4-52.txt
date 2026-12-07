@@ -1,0 +1,13 @@
+ID        : BB-M4-52
+Waktu     : 3/12/2026, 00.51.32
+Skenario  : UI — ekspor-excel
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Buka menu "Laporan Rekap"
+Klik "Excel" pada "Rekap per Penghuni" → berkas rekap-per-penghuni-2026-12-01_2026-12-03.xlsx (63988 byte)
+Sheet: Laporan; baris: 35; baris 1: UNIVERSITAS ANDALAS UNIVERSITAS ANDALAS UNIVERSITAS ANDALAS UNIVERSITAS ANDALAS 
+--- HARAPAN ---
+Berkas Excel laporan terunduh dan dapat dibuka
+--- HASIL ---
+Berhasil: Excel valid (35 baris)
+Tangkapan layar: BB-M4-52.png

@@ -1,0 +1,13 @@
+ID        : BB-M4-48
+Waktu     : 3/12/2026, 00.50.35
+Skenario  : UI — laporan-csv
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Buka menu "Laporan Rekap"
+Klik "CSV" pada "Presensi Detail" → berkas presensi-detail-2026-12-01_2026-12-03.csv (1141 byte)
+Baris CSV: 10; cuplikan: "Tanggal","Sesi","NIM","Nama","Gedung","Kamar","Status","Waktu","Keterangan" / "3 Des 2026","Subuh","2310933001","Ahmad Fauzi","Asrama Putra A","101-PA","Hadir","05:12","Hadir tepat waktu" / "3 Des 2026","Subuh","2310933002","Budi Santoso","Asrama Pu
+--- HARAPAN ---
+Berkas CSV laporan terunduh berisi data presensi
+--- HASIL ---
+Berhasil: CSV terunduh (10 baris)
+Tangkapan layar: BB-M4-48.png

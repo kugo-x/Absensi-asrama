@@ -1,0 +1,20 @@
+ID        : BB-M4-29
+Waktu     : 2026-12-03 00:48:44
+Keterangan: Status tidak valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/status
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":5,"status":"Mungkin","approverNim":"-","catatan":"x"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "ID izin dan status persetujuan wajib diisi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

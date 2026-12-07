@@ -1,0 +1,20 @@
+ID        : BB-M4-07
+Waktu     : 2026-12-03 00:48:24
+Keterangan: Tanggal kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Tanpa tanggal","sesi":null}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Tanggal izin wajib diisi dengan benar."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

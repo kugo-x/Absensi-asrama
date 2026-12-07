@@ -1,0 +1,20 @@
+ID        : BB-M1-95
+Waktu     : 2026-12-03 00:36:58
+Keterangan: BVA: password baru 7 karakter
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/change-password
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"2310933002","passwordLama":"penghuni123","passwordBaru":"1234567"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Password baru minimal 8 karakter."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

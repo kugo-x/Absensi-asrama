@@ -1,0 +1,18 @@
+ID        : BB-M2-52
+Waktu     : 2026-12-03 00:41:13
+Keterangan: BVA: jam selesai = jam mulai + 1 menit
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Event Satu Menit","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-04","jamMulai":"10:00","jamSelesai":"10:01","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Event berhasil dibuat.",
+    "id": 5
+}
+--- KODE DIHARAPKAN: 200|201 ---

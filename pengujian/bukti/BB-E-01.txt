@@ -1,0 +1,17 @@
+ID        : BB-E-01
+Waktu     : 2026-12-03 00:54:03
+Keterangan: E1-1 Penghuni mengajukan izin sesi Subuh hari ini
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyNjAwMDAwMDAx…
+Content-Type: application/json
+
+{"alasan":"Sakit (alur E1)","sesi":"Subuh","tanggal":"2026-12-03","tanggalSelesai":"2026-12-03"}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengajuan izin berhasil dikirim"
+}
+--- KODE DIHARAPKAN: 200|201 ---

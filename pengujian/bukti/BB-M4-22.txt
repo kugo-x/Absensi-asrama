@@ -1,0 +1,17 @@
+ID        : BB-M4-22
+Waktu     : 2026-12-03 00:48:40
+Keterangan: Penghuni lain (satu gedung)
+--- PERMINTAAN ---
+GET http://localhost:8080/api/izin/bukti/izin_2310933002_20261203_3411e80d.pdf
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Bukti izin tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 403|404 ---

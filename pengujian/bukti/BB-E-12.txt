@@ -1,0 +1,20 @@
+ID        : BB-E-12
+Waktu     : 2026-12-03 00:54:49
+Keterangan: E3-3 Koreksi oleh PJ gedung lama (Putra A)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2600000003","tanggal":"2026-12-03","sesi":"Subuh","status":"Izin","keterangan":"Koreksi alur E3","korektorNim":"-"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil PJ gedung penghuni ini yang dapat mengoreksi presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

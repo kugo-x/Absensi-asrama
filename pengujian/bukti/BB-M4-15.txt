@@ -1,0 +1,20 @@
+ID        : BB-M4-15
+Waktu     : 2026-12-03 00:48:34
+Keterangan: BVA bukti 2,1 MB
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-18","tanggalSelesai":"2026-12-18","buktiFile":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB."
+    }
+}
+--- KODE DIHARAPKAN: 400|413 ---

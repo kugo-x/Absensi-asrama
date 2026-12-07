@@ -219,10 +219,16 @@ final class CheckInTest extends Modul3TestCase
 
     // ---- Fase 5 (C): akurasi GPS
 
-    // Parameter akurasi dihapus admin: presensi hanya mengikat radius gedung
-    public function testAkurasiBesarTetapDiterimaDalamRadius(): void
+    // Batas akurasi bawaan 100 m: di atas batas ditolak, tepat di batas diterima (BVA)
+    public function testAkurasiDiAtasBatasDitolak400(): void
     {
-        $this->postApi('presensi', $this->bodyCheckIn(['akurasi' => 250]), $this->token('PNG1', 'penghuni'))->assertStatus(200);
+        $this->postApi('presensi', $this->bodyCheckIn(['akurasi' => 101]), $this->token('PNG1', 'penghuni'))->assertStatus(400);
+        $this->assertNull($this->barisPresensi('PNG1'));
+    }
+
+    public function testAkurasiTepatDiBatasDiterima(): void
+    {
+        $this->postApi('presensi', $this->bodyCheckIn(['akurasi' => 100]), $this->token('PNG1', 'penghuni'))->assertStatus(200);
     }
 
     public function testAkurasiTidakDikirimTetapDiterima(): void

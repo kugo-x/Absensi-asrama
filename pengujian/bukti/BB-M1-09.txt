@@ -1,0 +1,19 @@
+ID        : BB-M1-09
+Waktu     : 2026-12-03 00:32:31
+Keterangan: Injeksi SQL
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"' OR '1'='1","password":"' OR '1'='1"}
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "User dengan NIM tersebut tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 401|403|404 ---

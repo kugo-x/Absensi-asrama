@@ -1,0 +1,20 @@
+ID        : BB-M3-82
+Waktu     : 2026-12-03 01:10:30
+Keterangan: Status tidak valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":8,"status":"Mungkin","catatan":"x"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "ID presensi dan status validasi (Diterima/Ditolak) wajib diisi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

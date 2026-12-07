@@ -1,0 +1,20 @@
+ID        : BB-M3-12
+Waktu     : 2026-12-03 01:06:29
+Keterangan: Penghuni mengatur sesi-gedung
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi-gedung
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"jamMulai":"19:00","jamSelesai":"21:00","aktif":true,"hari":[]}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil yang dapat mengatur absen malam gedung."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

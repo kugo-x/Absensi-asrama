@@ -1,0 +1,20 @@
+ID        : BB-M2-20
+Waktu     : 2026-12-03 00:39:53
+Keterangan: Kamar tidak terdaftar
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2490000003","nimBaru":"2490000003","nama":"Calon Penghuni 3","role":"penghuni","statusAktif":true,"nomorKamar":"999-XX","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Kamar tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 400|404 ---

@@ -1,0 +1,15 @@
+ID        : BB-M4-49
+Waktu     : 3/12/2026, 00.50.48
+Skenario  : UI — filter-gedung
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Buka menu "Laporan Rekap"
+Pilih filter gedung "Asrama Putra B" pada bilah saring laporan (atas)
+Keterangan filter di halaman: Seluruh gedung
+Klik "CSV" pada "Rekap per Penghuni" → berkas rekap-per-penghuni-asrama-putra-b-2026-12-01_2026-12-03.csv (242 byte)
+Baris data: 2; baris gedung lain: 0; filter tercetak: ya
+--- HARAPAN ---
+Laporan hanya memuat penghuni Asrama Putra B
+--- HASIL ---
+Berhasil: Laporan berisi 2 baris, semuanya Asrama Putra B
+Tangkapan layar: BB-M4-49.png

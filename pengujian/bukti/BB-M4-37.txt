@@ -1,0 +1,18 @@
+ID        : BB-M4-37
+Waktu     : 2026-12-03 00:48:49
+Keterangan: Membatalkan izin Pending milik sendiri
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/batal
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"id":6}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengajuan izin dibatalkan"
+}
+--- KODE DIHARAPKAN: 200 ---
+   Izin 6 masih ada: 0

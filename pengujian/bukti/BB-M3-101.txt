@@ -1,0 +1,12 @@
+ID        : BB-M3-101
+Waktu     : 3/12/2026, 01.11.21
+Skenario  : UI — pengingat
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2590000097
+Buka panel notifikasi (ikon lonceng)
+Isi notifikasi: Sesi Subuh segera ditutup 9 mnt lagi Ditutup pukul 01:20 WIB dan Anda belum presensi. || Event baru: Briefing Disiplin Gedung Asrama Putra A 4 mnt lalu Min, 6 Des 2026, 19:30–21:00 · Lobi Lantai 1 Gedung Asrama Putra A · oleh Fitra Rahmad || Event baru: Gotong Royong & Kerja Bakti Asrama 4 mnt lalu 
+--- HARAPAN ---
+Muncul pengingat "Sesi Subuh segera ditutup" karena sesi tutup ≤ 15 menit lagi dan belum presensi
+--- HASIL ---
+Berhasil: Notifikasi "Sesi Subuh segera ditutup" tampil
+Tangkapan layar: BB-M3-101.png

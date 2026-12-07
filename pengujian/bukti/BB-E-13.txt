@@ -1,0 +1,18 @@
+ID        : BB-E-13
+Waktu     : 2026-12-03 00:54:49
+Keterangan: E3-4 Koreksi oleh PJ gedung baru (Putra B)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+Content-Type: application/json
+
+{"nim":"2600000003","tanggal":"2026-12-03","sesi":"Subuh","status":"Izin","keterangan":"Koreksi alur E3","korektorNim":"-"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi berhasil dikoreksi"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: Izin oleh 2310936002

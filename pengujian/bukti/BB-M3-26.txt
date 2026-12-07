@@ -1,0 +1,17 @@
+ID        : BB-M3-26
+Waktu     : 2026-12-03 01:06:37
+Keterangan: BVA ambang akurasi 0 (pemeriksaan mati)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/aturan-presensi
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"gpsAkurasiMaks":0,"batasTidakHadir":3,"pengingatMenit":15}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Aturan presensi berhasil disimpan"
+}
+--- KODE DIHARAPKAN: 200 ---

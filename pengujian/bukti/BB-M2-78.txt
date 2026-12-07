@@ -1,0 +1,20 @@
+ID        : BB-M2-78
+Waktu     : 2026-12-03 00:41:35
+Keterangan: BVA radius 100 m: berjarak 101 m
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"idEvent":3,"latitude":-0.9140917,"longitude":100.4660000,"foto":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Anda berada di luar radius lokasi event (101 m dari titik pusat, maksimal 100 m). Kurang mendekat sekitar 1 meter."
+    }
+}
+--- KODE DIHARAPKAN: 400|403 ---

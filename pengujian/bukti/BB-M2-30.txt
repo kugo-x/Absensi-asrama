@@ -1,0 +1,18 @@
+ID        : BB-M2-30
+Waktu     : 2026-12-03 00:40:02
+Keterangan: Hapus gedung kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":5}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Gedung berhasil dihapus."
+}
+--- KODE DIHARAPKAN: 200 ---
+   Gedung uji tersisa: 0

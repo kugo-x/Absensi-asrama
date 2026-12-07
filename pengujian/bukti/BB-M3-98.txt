@@ -1,0 +1,17 @@
+ID        : BB-M3-98
+Waktu     : 2026-12-03 01:10:40
+Keterangan: Nama berkas tidak ada
+--- PERMINTAAN ---
+GET http://localhost:8080/api/presensi/foto/tidak_ada.jpg
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Foto tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

@@ -1,0 +1,20 @@
+ID        : BB-M3-30
+Waktu     : 2026-12-03 01:06:39
+Keterangan: Fasil mengubah aturan presensi
+--- PERMINTAAN ---
+POST http://localhost:8080/api/aturan-presensi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"gpsAkurasiMaks":100,"batasTidakHadir":3,"pengingatMenit":15}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mengubah aturan presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

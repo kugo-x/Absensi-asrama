@@ -1,0 +1,20 @@
+ID        : BB-M2-05
+Waktu     : 2026-12-03 00:39:37
+Keterangan: BVA radius 0 m
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":2,"nama":"Asrama Putra B","jenis":"Putra","latitude":-0.9149,"longitude":100.467,"radiusMeter":0}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Radius geofence minimal 1 meter."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

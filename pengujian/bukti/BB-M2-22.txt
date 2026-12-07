@@ -1,0 +1,18 @@
+ID        : BB-M2-22
+Waktu     : 2026-12-03 00:39:54
+Keterangan: Tambah gedung valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/add
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nama":"Gedung Uji Kosong","jenis":"Putra","latitude":-0.9145,"longitude":100.4665,"radiusMeter":60}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Gedung berhasil ditambahkan.",
+    "id": 5
+}
+--- KODE DIHARAPKAN: 200|201 ---

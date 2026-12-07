@@ -1,0 +1,20 @@
+ID        : BB-M3-55
+Waktu     : 2026-12-03 01:07:03
+Keterangan: Hari tanpa jadwal sesi (hari ini dinonaktifkan di jadwal gedung)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDA3…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Malam","tanggal":"2026-12-03","latitude":-0.9144880,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Tidak ada absen malam hari ini: belum diatur, dinonaktifkan, atau diliburkan oleh fasil gedung Anda."
+    }
+}
+--- KODE DIHARAPKAN: 400|403 ---

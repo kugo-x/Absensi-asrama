@@ -1,0 +1,20 @@
+ID        : BB-M3-76
+Waktu     : 2026-12-03 01:10:26
+Keterangan: Fasil bukan PJ gedung penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+Content-Type: application/json
+
+{"nim":"2590000013","tanggal":"2026-12-03","sesi":"Subuh","status":"Hadir","keterangan":"x","korektorNim":"-"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil PJ gedung penghuni ini yang dapat mengoreksi presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

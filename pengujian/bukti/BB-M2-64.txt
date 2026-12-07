@@ -1,0 +1,19 @@
+ID        : BB-M2-64
+Waktu     : 2026-12-03 00:41:23
+Keterangan: Fasil menulis pengumuman
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Pengumuman Fasil","isi":"Isi pengumuman uji","penting":false,"tipe":"seluruh","idGedung":null,"berlakuSampai":null}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengumuman berhasil dikirim.",
+    "id": 2
+}
+--- KODE DIHARAPKAN: 200|201 ---
+   Cakupan pengumuman fasil di DB: gedung/1

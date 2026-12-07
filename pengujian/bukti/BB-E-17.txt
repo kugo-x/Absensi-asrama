@@ -1,0 +1,17 @@
+ID        : BB-E-17
+Waktu     : 2026-12-03 00:54:52
+Keterangan: E4-4 Fasil menerima foto absen event
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2,"status":"Diterima","catatan":""}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Foto absen event diterima"
+}
+--- KODE DIHARAPKAN: 200 ---

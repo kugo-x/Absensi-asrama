@@ -1,0 +1,20 @@
+ID        : BB-M4-04
+Waktu     : 2026-12-03 00:48:21
+Keterangan: Tanggal selesai sebelum tanggal mulai
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-06","tanggalSelesai":"2026-12-05","buktiFile":null}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Tanggal selesai tidak boleh sebelum tanggal mulai."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

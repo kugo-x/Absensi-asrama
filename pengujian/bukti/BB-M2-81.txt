@@ -1,0 +1,20 @@
+ID        : BB-M2-81
+Waktu     : 2026-12-03 00:41:38
+Keterangan: Tanpa foto
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"idEvent":3,"latitude":-0.9150000,"longitude":100.4660000,"foto":""}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Foto wajah selfie wajib diambil untuk absensi event."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

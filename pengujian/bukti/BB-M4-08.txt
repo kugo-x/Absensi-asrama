@@ -1,0 +1,20 @@
+ID        : BB-M4-08
+Waktu     : 2026-12-03 00:48:24
+Keterangan: Sesi yang tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":"Siang","tanggal":"2026-12-10","tanggalSelesai":"2026-12-10","buktiFile":null}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Sesi tidak dikenal."
+    }
+}
+--- KODE DIHARAPKAN: 400|404 ---

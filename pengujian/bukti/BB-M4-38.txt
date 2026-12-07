@@ -1,0 +1,20 @@
+ID        : BB-M4-38
+Waktu     : 2026-12-03 00:48:50
+Keterangan: Membatalkan izin yang sudah disetujui
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/batal
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"id":5}
+--- RESPONS ---
+HTTP 409
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 409,
+    "error": 409,
+    "messages": {
+        "error": "Izin yang sudah diputuskan fasilitator tidak dapat dibatalkan."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

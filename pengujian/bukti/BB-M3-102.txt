@@ -1,0 +1,14 @@
+ID        : BB-M3-102
+Waktu     : 3/12/2026, 01.12.04
+Skenario  : UI — sering-alpa
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310936001
+Buka panel notifikasi (ikon lonceng)
+Notifikasi "sering tidak hadir": 10 — Penghuni Pengingat sering tidak hadir 30 hari 1× Tidak Hadir dalam 30 hari terakhir (ambang 1). || Penghuni Uji 01 sering tidak hadir 30 hari 1× Tidak Hadir dalam 30 hari terakhir (ambang 1). || Penghuni Uji 06 sering tidak hadir 30 hari 1× Tidak Hadir dalam 30 hari terakhir (ambang 1).
+Buka menu "Rekap Kehadiran"
+Label "Perlu ditegur" di Rekap Kehadiran: 11
+--- HARAPAN ---
+Fasil mendapat peringatan penghuni yang Tidak Hadir ≥ ambang (ambang diset 1)
+--- HASIL ---
+Berhasil: 10 notifikasi "sering tidak hadir" & label "Perlu ditegur" tampil
+Tangkapan layar: BB-M3-102.png

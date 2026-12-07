@@ -1,0 +1,4 @@
+ID: BB-M2-105
+Perintah: php spark event:auto-alpa
+Keluaran: [2026-12-03 00:41:59] Pengecekan event selesai per 2026-12-03 00:41:59 Event diproses : 2 Alpa dicatat   : 6 
+Event 'Selesai Untuk Command' (id 8): sebelum=0 baris, sesudah=6 baris Tidak Hadir, peserta aktif gedung A=6

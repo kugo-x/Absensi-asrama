@@ -1,0 +1,20 @@
+ID        : BB-M3-47
+Waktu     : 2026-12-03 01:06:55
+Keterangan: Sesi yang tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDA1…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Siang","tanggal":"2026-12-03","latitude":-0.9144880,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Sesi Siang tidak tersedia."
+    }
+}
+--- KODE DIHARAPKAN: 400|404 ---

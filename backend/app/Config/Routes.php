@@ -8,19 +8,21 @@ $routes->get('/', 'Home::index');
 $routes->group('api', static function ($routes) {
     // Auth
     $routes->post('auth/login', 'Api\AuthController::login');
-    $routes->post('auth/change-password', 'Api\AuthController::changePassword');
-    $routes->post('auth/profile-photo', 'Api\AuthController::profilePhoto');
-    $routes->post('auth/profile', 'Api\AuthController::profile');
     $routes->options('auth/login', static function () {
         return response()->setStatusCode(200);
     });
 
-    // Jalankan seeder database
-    $routes->get('seed', 'Api\DataController::runSeeder');
-    $routes->post('seed', 'Api\DataController::runSeeder');
-
     // Semua endpoint data wajib membawa token hasil login.
     $routes->group('', ['filter' => 'api-auth'], static function ($routes) {
+        // Akun (ganti sandi, foto profil, profil) — identitas dari token
+        $routes->post('auth/change-password', 'Api\AuthController::changePassword');
+        $routes->post('auth/profile-photo', 'Api\AuthController::profilePhoto');
+        $routes->post('auth/profile', 'Api\AuthController::profile');
+
+        // Seeder: hanya admin pada lingkungan development (lihat DataController::runSeeder)
+        $routes->get('seed', 'Api\DataController::runSeeder');
+        $routes->post('seed', 'Api\DataController::runSeeder');
+
         // Master Data
         $routes->get('gedung', 'Api\DataController::getGedung');
         $routes->post('gedung/add', 'Api\DataController::addGedung');

@@ -1,0 +1,11 @@
+ID        : BB-M3-96
+Waktu     : 2026-12-03 01:10:39
+Keterangan: Fasil membuka foto presensi (login)
+--- PERMINTAAN ---
+GET http://localhost:8080/api/presensi/foto/2590000002_2026-12-03_Subuh_58529148.jpg
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: image/jpeg; charset=UTF-8
+[isi biner tidak ditampilkan: 18522 byte, tanda awal:  ff d8 ff e0 00 10 4a 46]
+--- KODE DIHARAPKAN: 200 ---

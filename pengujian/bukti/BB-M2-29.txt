@@ -1,0 +1,20 @@
+ID        : BB-M2-29
+Waktu     : 2026-12-03 00:40:01
+Keterangan: Fasil menghapus gedung
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/delete
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":5}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya Admin yang dapat menghapus gedung."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

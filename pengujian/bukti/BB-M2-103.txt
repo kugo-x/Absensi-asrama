@@ -1,0 +1,17 @@
+ID        : BB-M2-103
+Waktu     : 2026-12-03 00:41:57
+Keterangan: Penghuni melihat rekap
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/rekap/3
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin dan fasil yang dapat melihat rekap event."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

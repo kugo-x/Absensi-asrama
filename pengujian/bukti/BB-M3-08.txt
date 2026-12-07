@@ -1,0 +1,17 @@
+ID        : BB-M3-08
+Waktu     : 2026-12-03 01:06:26
+Keterangan: Fasil PJ mengatur jadwal absen malam gedungnya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi-gedung
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"jamMulai":"19:00","jamSelesai":"21:00","aktif":true,"hari":[]}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Absen malam Asrama Putra A disimpan: 19:00–21:00 WIB."
+}
+--- KODE DIHARAPKAN: 200 ---

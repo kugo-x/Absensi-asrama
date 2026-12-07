@@ -1,0 +1,11 @@
+ID        : BB-M4-45
+Waktu     : 3/12/2026, 00.49.33
+Skenario  : UI — fasil-dashboard
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310936001
+Isi dashboard: Kam, 3 Des 2026 Fitra Rahmad Penanggung jawab Asrama Putra A Penghuni 4 wajib absen Kehadiran 50% 30 hari terakhir Sedang izin 1 hari ini Pantauan Sesi Hari Ini Sesi Subuh belum dibuka · Dibuka 04:00 · 3 jam 11 menit lagi Sesi Subuh (04:00–06:00) Sesi Malam (1
+--- HARAPAN ---
+Dashboard Fasil tampil berisi ringkasan gedung binaannya (Asrama Putra A)
+--- HASIL ---
+Berhasil: Dashboard Fasil tampil dengan ringkasan Asrama Putra A
+Tangkapan layar: BB-M4-45.png

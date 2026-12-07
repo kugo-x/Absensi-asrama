@@ -1,0 +1,20 @@
+ID        : BB-M3-44
+Waktu     : 2026-12-03 01:06:50
+Keterangan: BVA foto 2,1 MB
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDAz…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Subuh","tanggal":"2026-12-03","latitude":-0.9144880,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Foto wajah wajib diambil (format JPEG/PNG, maksimal 2 MB)."
+    }
+}
+--- KODE DIHARAPKAN: 400|413 ---

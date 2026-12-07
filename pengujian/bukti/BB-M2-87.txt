@@ -1,0 +1,20 @@
+ID        : BB-M2-87
+Waktu     : 2026-12-03 00:41:44
+Keterangan: Event tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"idEvent":99999,"latitude":-0.9150000,"longitude":100.4660000,"foto":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Event tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

@@ -1,0 +1,132 @@
+################ modul3 ################
+DB uji asrama_test siap.
+== Persiapan: kamar uji & penghuni baru (belum presensi hari ini)
+   Penghuni uji: 18 (16 di Putra A, 1 di Putra B, 1 tanpa kamar)
+   Radius Asrama Putra A: 100 m; mode uji: uji_abaikan_jam=0,uji_abaikan_radius=0
+== F3.1 Pengaturan presensi
+BB-M3-01       harap=200      aktual=200 Berhasil 
+BB-M3-02       harap=200      aktual=200 Berhasil Jadwal sesi berhasil disimpan
+   DB: 04:30:00-06:30:00
+BB-M3-03       harap=400      aktual=400 Berhasil Jam selesai sesi Subuh harus setelah jam mulai.
+BB-M3-04       harap=400      aktual=400 Berhasil Nama dan jam setiap sesi wajib diisi.
+BB-M3-05       harap=400      aktual=400 Berhasil Format jam sesi Subuh tidak valid (JJ:MM, 00:00–23:59).
+BB-M3-06       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengatur sesi presensi.
+BB-M3-07       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengatur sesi presensi.
+BB-M3-08       harap=200      aktual=200 Berhasil Absen malam Asrama Putra A disimpan: 19:00–21:00 WIB.
+BB-M3-09       harap=200      aktual=200 Berhasil Absen malam Asrama Putra A disimpan: 19:00–21:00 WIB.
+   DB: 6:0:-,7:1:20:00:00
+BB-M3-10       harap=400      aktual=400 Berhasil Jam selesai harus setelah jam mulai.
+BB-M3-11       harap=403      aktual=403 Berhasil Hanya fasil yang dapat mengatur absen malam gedung.
+BB-M3-12       harap=403      aktual=403 Berhasil Hanya fasil yang dapat mengatur absen malam gedung.
+BB-M3-13       harap=200|201  aktual=201 Berhasil Hari libur berhasil ditambahkan
+BB-M3-14       harap=400      aktual=400 Berhasil Tanggal selesai tidak boleh sebelum tanggal mulai.
+BB-M3-15       harap=400      aktual=400 Berhasil Tanggal mulai dan keterangan wajib diisi.
+BB-M3-16       harap=403      aktual=403 Berhasil Hanya admin yang dapat menambah hari libur.
+BB-M3-17       harap=200      aktual=200 Berhasil Hari libur berhasil diperbarui
+BB-M3-18       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengubah hari libur.
+BB-M3-19       harap=403      aktual=403 Berhasil Hanya admin yang dapat menghapus hari libur.
+BB-M3-20       harap=200      aktual=200 Berhasil Hari libur berhasil dihapus
+BB-M3-21       harap=404      aktual=404 Berhasil Hari libur tidak ditemukan.
+BB-M3-22       harap=200      aktual=200 Berhasil Mode uji absensi berhasil disimpan
+BB-M3-23       harap=200      aktual=200 Berhasil 
+BB-M3-24       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengubah Mode Uji.
+   Mode uji di DB setelah permintaan fasil: uji_abaikan_jam=1,uji_abaikan_radius=0
+BB-M3-25       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengubah Mode Uji.
+   Mode uji di DB setelah permintaan penghuni: uji_abaikan_jam=1,uji_abaikan_radius=0
+BB-M3-26       harap=200      aktual=200 Berhasil Aturan presensi berhasil disimpan
+BB-M3-27       harap=200      aktual=200 Berhasil Aturan presensi berhasil disimpan
+BB-M3-28       harap=400      aktual=400 Berhasil Batas akurasi GPS harus 0–5000 meter (0 = tidak diperiksa).
+BB-M3-29       harap=400      aktual=400 Berhasil Batas akurasi GPS harus 0–5000 meter (0 = tidak diperiksa).
+BB-M3-30       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengubah aturan presensi.
+BB-M3-31       harap=200      aktual=200 Berhasil 
+BB-M3-32       harap=403      aktual=403 Berhasil Hanya admin dan fasil yang dapat melihat template alasan.
+BB-M3-33       harap=200      aktual=200 Berhasil Template alasan berhasil disimpan
+BB-M3-34       harap=400      aktual=400 Berhasil Teks template harus 3–200 karakter.
+BB-M3-35       harap=403      aktual=403 Berhasil Hanya admin yang dapat mengubah template alasan.
+== F3.2 Presensi foto + GPS (Subuh dibuka 00:36–01:36)
+BB-M3-36       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+BB-M3-37       harap=400|409  aktual=409 Berhasil Presensi sesi Subuh hari ini sudah tercatat.
+BB-M3-38       harap=400|403  aktual=403 Berhasil Anda berada 101 m dari Asrama Putra A. Presensi hanya dapat dilakukan dalam radius 100 m.
+BB-M3-39       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 99 m dari gedung)
+BB-M3-40       harap=400      aktual=400 Berhasil Lokasi GPS wajib dikirim untuk melakukan presensi.
+BB-M3-41       harap=400      aktual=400 Berhasil Foto wajah wajib diambil (format JPEG/PNG, maksimal 2 MB).
+BB-M3-42       harap=400      aktual=400 Berhasil Foto wajah wajib diambil (format JPEG/PNG, maksimal 2 MB).
+BB-M3-43       harap=400      aktual=400 Berhasil Foto wajah wajib diambil (format JPEG/PNG, maksimal 2 MB).
+BB-M3-44       harap=400|413  aktual=400 Berhasil Foto wajah wajib diambil (format JPEG/PNG, maksimal 2 MB).
+BB-M3-45       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+BB-M3-46       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+BB-M3-47       harap=400|404  aktual=400 Berhasil Sesi Siang tidak tersedia.
+BB-M3-48       harap=400      aktual=400 Berhasil Mahasiswa belum terdaftar di kamar/gedung manapun.
+BB-M3-49       harap=401|403  aktual=403 Berhasil Akun tidak aktif.
+BB-M3-50       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+   Tercatat atas nama: 2590000005
+BB-M3-51       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+BB-M3-52       harap=400|403  aktual=400 Berhasil Sesi Subuh tidak tersedia.
+BB-M3-53       harap=400|403  aktual=400 Berhasil Hari ini libur (Libur Hari Ini Uji), tidak ada kewajiban presensi.
+BB-M3-54       harap=400|403  aktual=403 Berhasil Presensi sesi Malam hanya dibuka pukul 02:07–02:37 WIB.
+BB-M3-55       harap=400|403  aktual=400 Berhasil Tidak ada absen malam hari ini: belum diatur, dinonaktifkan, atau diliburkan oleh fasil ge
+BB-M3-56       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+   (persiapan) izin 2590000008: 2026-12-03..2026-12-03 Disetujui
+BB-M3-57       harap=400|403  aktual=400 Berhasil Anda berstatus izin pada sesi ini.
+   (persiapan) izin 2590000009: 2026-12-03..2026-12-03 Disetujui,2026-12-05..2026-12-05 Disetujui
+BB-M3-58       harap=400|403  aktual=400 Berhasil Anda berstatus izin pada sesi ini.
+BB-M3-59       harap=400|403  aktual=403 Berhasil Presensi sesi Subuh hanya dibuka pukul 01:08–02:08 WIB.
+BB-M3-60       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+BB-M3-61       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 0 m dari gedung)
+BB-M3-62       harap=400|403  aktual=403 Berhasil Sesi Subuh sudah ditutup pukul 01:08 WIB. Absen melewati batas waktu tidak diterima; Anda 
+BB-M3-63       harap=403      aktual=403 Berhasil Hanya penghuni yang dapat melakukan presensi.
+== F3.3 Deteksi lokasi palsu (radius gedung) — memakai absen malam yang dibuka sementara
+BB-M3-64       harap=400|403  aktual=403 Berhasil Anda berada 11171220 m dari Asrama Putra A. Presensi hanya dapat dilakukan dalam radius 10
+BB-M3-65       harap=400      aktual=400 Berhasil Koordinat GPS tidak valid (latitude -90..90, longitude -180..180).
+BB-M3-66       harap=400      aktual=400 Berhasil Akurasi GPS Anda ±150 m melebihi batas 100 m. Aktifkan GPS/mode akurasi tinggi, pindah ke
+   Baris presensi tersimpan: 0 (harus 0)
+BB-M3-67       harap=200      aktual=200 Berhasil Presensi berhasil dicatat (jarak 50 m dari gedung)
+== F3.4 Penghuni melihat presensi & riwayat
+BB-M3-68       harap=200      aktual=200 Berhasil 
+   NIM dalam respons: 2590000001
+BB-M3-69       harap=200      aktual=200 Berhasil 
+BB-M3-70	Berhasil	Kartu "Presensi Hari Ini" menampilkan Sesi Subuh berstatus Hadir
+BB-M3-71	Berhasil	Log riwayat tampil (1 baris) termasuk Sesi Subuh hari ini
+== F3.5 Koreksi presensi
+BB-M3-72       harap=200      aktual=200 Berhasil Presensi berhasil dikoreksi
+   DB: Izin oleh 2310936001
+BB-M3-73       harap=400      aktual=400 Berhasil Keterangan koreksi wajib diisi.
+BB-M3-74       harap=400      aktual=400 Berhasil Status koreksi tidak valid.
+BB-M3-75       harap=400      aktual=400 Berhasil Tidak dapat mengoreksi presensi tanggal yang akan datang.
+BB-M3-76       harap=403      aktual=403 Berhasil Hanya fasil PJ gedung penghuni ini yang dapat mengoreksi presensi.
+BB-M3-77       harap=403      aktual=403 Berhasil Hanya fasil yang dapat mengoreksi presensi.
+BB-M3-78       harap=200      aktual=200 Berhasil Presensi berhasil dikoreksi
+== F3.6 Validasi foto presensi
+BB-M3-79       harap=400      aktual=400 Berhasil Catatan wajib diisi saat menolak foto.
+BB-M3-80       harap=403      aktual=403 Berhasil Hanya fasil PJ gedung penghuni ini yang dapat memvalidasi foto.
+BB-M3-81       harap=403      aktual=403 Berhasil Hanya fasil yang dapat memvalidasi foto presensi.
+BB-M3-82       harap=400      aktual=400 Berhasil ID presensi dan status validasi (Diterima/Ditolak) wajib diisi.
+BB-M3-83       harap=200      aktual=200 Berhasil Foto ditolak, presensi dicatat Tidak Hadir
+   DB: Tidak Hadir/Ditolak/Wajah buram
+BB-M3-84       harap=200      aktual=200 Berhasil Foto presensi diterima
+BB-M3-85       harap=400|409  aktual=409 Berhasil Foto presensi ini sudah divalidasi.
+BB-M3-86       harap=200|400|403 aktual=200 Berhasil 1 foto diterima, 1 dilewati (sudah divalidasi atau bukan gedung Anda).
+   Status foto setelahnya: P3 (gedungnya)=Diterima PB (gedung lain)=Menunggu
+BB-M3-87       harap=200      aktual=200 Berhasil 1 foto diterima, 1 dilewati (sudah divalidasi atau bukan gedung Anda).
+   Status foto: P3=Diterima P4=Diterima
+BB-M3-88       harap=400      aktual=400 Berhasil Pilih minimal satu foto presensi.
+BB-M3-89       harap=403      aktual=403 Berhasil Hanya fasil yang dapat memvalidasi foto presensi.
+== F3.7 Tidak Hadir otomatis (php spark presensi:tandai-alpa)
+BB-M3-90       Berhasil  [2026-12-03 01:10:36] Penandaan presensi tanggal 2026-12-03 Hari libur (Libur Command Uji): tidak
+BB-M3-91       Berhasil | Malam · Asrama Putri A | belum ditutup (21:30) | 0           | 0    | 0                  | 0     
+BB-M3-92       Berhasil izin dilewati
+BB-M3-93       Berhasil dilewati
+BB-M3-94       Berhasil tidak ditimpa
+BB-M3-95       Berhasil | Malam · Asrama Putri A | belum ditutup (21:30) | 0           | 0    | 0                  | 0     
+== F3.8 Akses foto presensi
+BB-M3-96       harap=200      aktual=200 Berhasil (bukan JSON)
+BB-M3-97       harap=401      aktual=401 Berhasil Token login tidak valid atau sudah kedaluwarsa.
+BB-M3-98       harap=404      aktual=404 Berhasil Foto tidak ditemukan.
+BB-M3-99       harap=404      aktual=404 Berhasil Can't find a route for 'GET: api/.env'.
+BB-M3-100      harap=404      aktual=404 Berhasil Foto tidak ditemukan.
+== F3.9 Pengingat sebelum sesi ditutup (UI)
+BB-M3-101	Berhasil	Notifikasi "Sesi Subuh segera ditutup" tampil
+== F3.10 Peringatan penghuni sering tidak hadir (UI)
+BB-M3-102	Berhasil	10 notifikasi "sering tidak hadir" & label "Perlu ditegur" tampil
+
+Selesai. Ringkasan per skenario ada di hasil/*.tsv, bukti mentah di bukti/.

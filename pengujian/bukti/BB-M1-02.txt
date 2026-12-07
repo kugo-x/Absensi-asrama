@@ -1,0 +1,30 @@
+ID        : BB-M1-02
+Waktu     : 2026-12-03 00:32:25
+Keterangan: Fasil valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"2310936001","password":"fasil123"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Login berhasil",
+    "token": "eyJuaW0iOiIyMzEwOTM2MDAxIiwicm9sZSI6ImZhc2lsIiwiZXhwIjoxNzk2ODM3NTQ1fQ.a89a382a65c9313f663cee202ba0bc79f2e70601b82c825af6d6a3bae30dc4c8",
+    "data": {
+        "nim": "2310936001",
+        "nama": "Fitra Rahmad",
+        "email": "fitra.rahmad@student.unand.ac.id",
+        "noHp": "08111222333",
+        "asal": "Padang",
+        "role": "fasil",
+        "nomorKamar": "001-PA",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggalMasuk": "2026-12-03",
+        "fotoProfil": ""
+    }
+}
+--- KODE DIHARAPKAN: 200 ---

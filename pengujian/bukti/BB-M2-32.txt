@@ -1,0 +1,17 @@
+ID        : BB-M2-32
+Waktu     : 2026-12-03 00:40:03
+Keterangan: Tambah kamar valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/add
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"301-PA","lantai":3,"kapasitas":2,"idGedung":1}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Kamar 301-PA berhasil ditambahkan."
+}
+--- KODE DIHARAPKAN: 200|201 ---

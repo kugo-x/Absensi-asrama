@@ -1,0 +1,20 @@
+ID        : BB-M4-28
+Waktu     : 2026-12-03 00:48:44
+Keterangan: Penghuni menyetujui izinnya sendiri
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/status
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"id":5,"status":"Disetujui","approverNim":"2310936001","catatan":"ok"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil yang dapat memutuskan izin."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

@@ -1,0 +1,17 @@
+ID        : BB-M2-57
+Waktu     : 2026-12-03 00:41:17
+Keterangan: Fasil mengubah event miliknya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/update
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Event Satu Menit Diubah","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-04","jamMulai":"10:00","jamSelesai":"11:00","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100,"id":5}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Event berhasil diperbarui."
+}
+--- KODE DIHARAPKAN: 200 ---

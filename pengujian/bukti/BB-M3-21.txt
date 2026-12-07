@@ -1,0 +1,20 @@
+ID        : BB-M3-21
+Waktu     : 2026-12-03 01:06:34
+Keterangan: Menghapus libur yang tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/libur/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":99999}
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Hari libur tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

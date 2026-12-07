@@ -1,0 +1,12 @@
+ID        : BB-M3-70
+Waktu     : 3/12/2026, 01.09.44
+Skenario  : UI — dashboard
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2590000001
+Kartu "Presensi Hari Ini": Presensi Hari Ini Kam, 3 Des 2026 Sesi Subuh 00:39–01:39 WIB Hadir Tercatat pukul 01:06 WIB · foto menunggu validasi Sesi Malam 19:00–21:00 WIB Belum Sesi dibuka pukul 19:00 WIB Aktivitas Terakhir Pre
+Data DB: Subuh:Hadir
+--- HARAPAN ---
+Dashboard menampilkan status sesi hari ini (Subuh: Hadir) sesuai data
+--- HASIL ---
+Berhasil: Kartu "Presensi Hari Ini" menampilkan Sesi Subuh berstatus Hadir
+Tangkapan layar: BB-M3-70.png

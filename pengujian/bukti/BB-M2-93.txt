@@ -1,0 +1,20 @@
+ID        : BB-M2-93
+Waktu     : 2026-12-03 00:41:49
+Keterangan: Fasil gedung lain memvalidasi
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+Content-Type: application/json
+
+{"id":2,"status":"Diterima","catatan":""}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil PJ gedung penghuni ini yang dapat memvalidasi foto."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

@@ -1,0 +1,147 @@
+ID        : BB-M1-93
+Waktu     : 2026-12-03 00:36:56
+Keterangan: Admin melihat daftar penghuni
+--- PERMINTAAN ---
+GET http://localhost:8080/api/penghuni
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "nim": "2310933001",
+        "nama": "Ahmad Fauzi",
+        "jenisKelamin": null,
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "asal": "Padang",
+        "email": "ahmad.f@student.unand.ac.id",
+        "noHp": "081234500001",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310933002",
+        "nama": "Budi Santoso",
+        "jenisKelamin": null,
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "asal": "Bukittinggi",
+        "email": "budi.santoso@student.unand.ac.id",
+        "noHp": "08987654321",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310933004",
+        "nama": "Dani Kurniawan",
+        "jenisKelamin": null,
+        "nomorKamar": "201-PA",
+        "namaGedung": "Asrama Putra A",
+        "asal": "Solok",
+        "email": "dani.kurniawan@student.unand.ac.id",
+        "noHp": "08678901234",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310936002",
+        "nama": "Dimas Arjuna",
+        "jenisKelamin": null,
+        "nomorKamar": "101-PB",
+        "namaGedung": "Asrama Putra B",
+        "asal": "Bukittinggi",
+        "email": "dimas.arjuna@student.unand.ac.id",
+        "noHp": "08111222334",
+        "statusAktif": true,
+        "role": "fasil",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": false
+    },
+    {
+        "nim": "2310933005",
+        "nama": "Eko Saputra",
+        "jenisKelamin": null,
+        "nomorKamar": "101-PB",
+        "namaGedung": "Asrama Putra B",
+        "asal": "Pariaman",
+        "email": "eko.saputra@student.unand.ac.id",
+        "noHp": "08345678901",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310933006",
+        "nama": "Fajar Nugroho",
+        "jenisKelamin": null,
+        "nomorKamar": "101-PB",
+        "namaGedung": "Asrama Putra B",
+        "asal": "Batam",
+        "email": "fajar.nugroho@student.unand.ac.id",
+        "noHp": "08456789012",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310936001",
+        "nama": "Fitra Rahmad",
+        "jenisKelamin": null,
+        "nomorKamar": "001-PA",
+        "namaGedung": "Asrama Putra A",
+        "asal": "Padang",
+        "email": "fitra.rahmad@student.unand.ac.id",
+        "noHp": "08111222333",
+        "statusAktif": true,
+        "role": "fasil",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": false
+    },
+    {
+        "nim": "2310933010",
+        "nama": "Indah Permata",
+        "jenisKelamin": null,
+        "nomorKamar": "201-PtA",
+        "namaGedung": "Asrama Putri A",
+        "asal": "Dharmasraya",
+        "email": "indah.p@student.unand.ac.id",
+        "noHp": "08543219876",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310933009",
+        "nama": "Novia Rahmawati",
+        "jenisKelamin": null,
+        "nomorKamar": "102-PtA",
+        "namaGedung": "Asrama Putri A",
+        "asal": "Sijunjung",
+        "email": "novia.r@student.unand.ac.id",
+        "noHp": "08765432109",
+        "statusAktif": true,
+        "role": "penghuni",
+        "tanggalMasuk": "2026-12-03",
+        "passwordDefault": true
+    },
+    {
+        "nim": "2310936004",
+        "nama": "Nurul Hidayah",
+        "jenisKelamin": null,
+        "nomorKamar": "101-PtA",
+        "namaGedung": "Asrama Putri A",
+        "asal": "Solok",
+        "email": "nurul.hidayah@student.unand.ac.id",
+        "noHp": "08333
+--- KODE DIHARAPKAN: 200 ---
+   Jumlah data: 15

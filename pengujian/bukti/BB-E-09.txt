@@ -1,0 +1,4 @@
+ID: BB-E-09
+E2-4 Hasil php spark presensi:tandai-alpa --tanggal=2026-12-03 (dijalankan pada langkah BB-E-04, setelah akun dinonaktifkan)
+Keluaran: | Malam · Asrama Putri A | belum ditutup (21:30) | 0           | 0    | 0                  | 0         | +------------------------+-----------------------+-------------+------+--------------------+-----------+  Sesi diproses: 0, baris dibuat: 0 
+Baris presensi 2600000002 hari ini: (tidak ada baris)

@@ -1,0 +1,12 @@
+ID        : BB-M4-46
+Waktu     : 3/12/2026, 00.50.14
+Skenario  : UI — fasil-rekap
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310936001
+Buka menu "Rekap Kehadiran"
+Penghuni Putra A tampil: 4/4; penghuni gedung lain tampil: -
+--- HARAPAN ---
+Rekap hanya memuat seluruh penghuni Asrama Putra A
+--- HASIL ---
+Berhasil: Rekap Asrama Putra A tampil (4 penghuni, tanpa gedung lain)
+Tangkapan layar: BB-M4-46.png

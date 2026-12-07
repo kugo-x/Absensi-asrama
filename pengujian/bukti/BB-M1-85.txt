@@ -1,0 +1,17 @@
+ID        : BB-M1-85
+Waktu     : 2026-12-03 00:36:48
+Keterangan: Edit data penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2410930001","nimBaru":"2410930001","nama":"Penghuni Uji Diubah","email":"baru@student.unand.ac.id","noHp":"0812","asal":"Solok","role":"penghuni","statusAktif":true,"nomorKamar":null,"jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data penghuni berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

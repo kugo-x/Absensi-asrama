@@ -1,0 +1,100 @@
+ID        : BB-E-18
+Waktu     : 2026-12-03 00:54:53
+Keterangan: E4-5 Rekap event ter-update
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/rekap/3
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "event": {
+        "id": 3,
+        "judul": "Event Alur E4",
+        "deskripsi": "Alur lintas modul",
+        "tipe": "gedung",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-03",
+        "jamMulai": "00:01",
+        "jamSelesai": "23:58",
+        "lokasi": "Aula",
+        "latitude": -0.914488,
+        "longitude": 100.466542,
+        "radiusMeter": 100,
+        "fotoSampul": null,
+        "createdBy": "2310936001",
+        "namaPembuat": "Fitra Rahmad"
+    },
+    "statistik": {
+        "totalPeserta": 5,
+        "hadir": 1,
+        "tidakHadir": 0,
+        "belumAbsen": 4,
+        "persenHadir": 20
+    },
+    "peserta": [
+        {
+            "nim": "2310933001",
+            "nama": "Ahmad Fauzi",
+            "nomorKamar": "101-PA",
+            "namaGedung": "Asrama Putra A",
+            "status": "Belum Absen",
+            "waktu": null,
+            "jarakMeter": null,
+            "foto": null,
+            "keterangan": null,
+            "statusFoto": null
+        },
+        {
+            "nim": "2310933002",
+            "nama": "Budi Santoso",
+            "nomorKamar": "101-PA",
+            "namaGedung": "Asrama Putra A",
+            "status": "Belum Absen",
+            "waktu": null,
+            "jarakMeter": null,
+            "foto": null,
+            "keterangan": null,
+            "statusFoto": null
+        },
+        {
+            "nim": "2310933003",
+            "nama": "Rizky Pratama",
+            "nomorKamar": "102-PA",
+            "namaGedung": "Asrama Putra A",
+            "status": "Belum Absen",
+            "waktu": null,
+            "jarakMeter": null,
+            "foto": null,
+            "keterangan": null,
+            "statusFoto": null
+        },
+        {
+            "nim": "2310933004",
+            "nama": "Dani Kurniawan",
+            "nomorKamar": "201-PA",
+            "namaGedung": "Asrama Putra A",
+            "status": "Belum Absen",
+            "waktu": null,
+            "jarakMeter": null,
+            "foto": null,
+            "keterangan": null,
+            "statusFoto": null
+        },
+        {
+            "nim": "2600000001",
+            "nama": "Penghuni Alur 1",
+            "nomorKamar": "401-PA",
+            "namaGedung": "Asrama Putra A",
+            "status": "Hadir",
+            "waktu": "00:54:51",
+            "jarakMeter": 0,
+            "foto": "ev_3_2600000001_7a5fd34be2c2.jpg",
+            "keterangan": "Presensi mandiri via sistem",
+            "statusFoto": "Diterima"
+        }
+    ]
+}
+--- KODE DIHARAPKAN: 200 ---
+   hadir=1 status=Hadir foto=Diterima

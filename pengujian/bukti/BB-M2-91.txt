@@ -1,0 +1,20 @@
+ID        : BB-M2-91
+Waktu     : 2026-12-03 00:41:48
+Keterangan: Tolak tanpa catatan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2,"status":"Ditolak","catatan":""}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Catatan wajib diisi saat menolak foto."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

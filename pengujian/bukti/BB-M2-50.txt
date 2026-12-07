@@ -1,0 +1,20 @@
+ID        : BB-M2-50
+Waktu     : 2026-12-03 00:41:11
+Keterangan: Jam selesai lebih awal dari jam mulai
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Event Jam Terbalik","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-04","jamMulai":"10:00","jamSelesai":"09:00","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Jam selesai event harus setelah jam mulai."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

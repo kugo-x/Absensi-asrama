@@ -37,6 +37,15 @@ class PresensiService
      * atau sesi khusus gedung tempat kamarnya berada (tabel `sesi_gedung`).
      * Kunci kembalian sama: Nama, Jam_mulai, Jam_selesai, Aktif, created_at (+ Id_Gedung untuk sesi gedung).
      */
+    /**
+     * Sesi dianggap ditutup setelah menit jam selesai berakhir:
+     * jam tutup 06:00 → 06:00:59 masih diterima, 06:01:00 sudah lewat.
+     */
+    public static function sudahLewatJamTutup(string $jam, string $jamSelesai): bool
+    {
+        return substr($jam, 0, 5) > substr($jamSelesai, 0, 5);
+    }
+
     public function cariSesiAktif(string $nim, string $nama, ?string $tanggal = null): ?array
     {
         $global = $this->db->table('sesi')->where('Nama', $nama)->where('Aktif', 1)->get()->getRowArray();
@@ -263,8 +272,8 @@ class PresensiService
                 continue;
             }
 
-            // Sesi hari ini yang belum ditutup: belum boleh ditandai (checkIn masih menerima s.d. Jam_selesai)
-            if ($tanggal === $hariIni && $jamSekarang <= $s['Jam_selesai']) {
+            // Sesi hari ini yang belum ditutup: belum boleh ditandai (checkIn masih menerima s.d. akhir menit Jam_selesai)
+            if ($tanggal === $hariIni && ! self::sudahLewatJamTutup($jamSekarang, $s['Jam_selesai'])) {
                 $info['status'] = 'belum ditutup (' . substr($s['Jam_selesai'], 0, 5) . ')';
                 $ringkasan['sesi'][] = $info;
                 continue;

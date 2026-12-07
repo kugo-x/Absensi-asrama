@@ -1,0 +1,20 @@
+ID        : BB-M4-40
+Waktu     : 2026-12-03 00:48:51
+Keterangan: Izin tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/batal
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"id":99999}
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Pengajuan izin tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

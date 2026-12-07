@@ -1,0 +1,20 @@
+ID        : BB-M3-74
+Waktu     : 2026-12-03 01:10:25
+Keterangan: Status di luar Hadir/Izin/Tidak Hadir
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2590000013","tanggal":"2026-12-03","sesi":"Subuh","status":"Libur","keterangan":"x","korektorNim":"-"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Status koreksi tidak valid."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

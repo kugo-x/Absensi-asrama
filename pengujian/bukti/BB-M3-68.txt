@@ -1,0 +1,36 @@
+ID        : BB-M3-68
+Waktu     : 2026-12-03 01:09:08
+Keterangan: Penghuni hanya melihat presensinya sendiri
+--- PERMINTAAN ---
+GET http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 8,
+        "nim": "2590000001",
+        "namaPenghuni": "Penghuni Uji 01",
+        "nomorKamar": "401-PA",
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-03",
+        "sesi": "Subuh",
+        "waktu": "01:06",
+        "latitude": -0.914488,
+        "longitude": 100.466542,
+        "akurasiMeter": 10,
+        "status": "Hadir",
+        "fotoWajah": "2590000001_2026-12-03_Subuh_b3f25d38.jpg",
+        "keterangan": "Uji black box",
+        "dikoreksiOleh": null,
+        "statusFoto": "Menunggu",
+        "catatanValidasi": "",
+        "divalidasiOleh": null,
+        "namaValidator": null,
+        "divalidasiPada": "",
+        "otomatis": false
+    }
+]
+--- KODE DIHARAPKAN: 200 ---
+   NIM dalam respons: 2590000001

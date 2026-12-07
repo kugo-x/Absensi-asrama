@@ -1,0 +1,131 @@
+ID        : BB-M2-76
+Waktu     : 2026-12-03 00:41:33
+Keterangan: Penghuni Putra A melihat event
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 2,
+        "judul": "Briefing Disiplin Gedung Asrama Putra A",
+        "deskripsi": "Pertemuan bulanan evaluasi ketertiban dan kebersihan khusus penghuni Gedung Asrama Putra A.",
+        "tipe": "gedung",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-06",
+        "jamMulai": "19:30",
+        "jamSelesai": "21:00",
+        "lokasi": "Lobi Lantai 1 Gedung Asrama Putra A",
+        "latitude": -0.914488,
+        "longitude": 100.466542,
+        "radiusMeter": 50,
+        "fotoSampul": null,
+        "createdBy": "2310936001",
+        "namaPembuat": "Fitra Rahmad",
+        "dibuatPada": "2026-12-03 00:39",
+        "statusKehadiran": "Belum Absen",
+        "presensiSaya": null
+    },
+    {
+        "id": 1,
+        "judul": "Gotong Royong & Kerja Bakti Asrama",
+        "deskripsi": "Kegiatan gotong royong membersihkan pekarangan dan selokan lingkungan asrama mahasiswa.",
+        "tipe": "seluruh",
+        "idGedung": null,
+        "namaGedung": null,
+        "tanggal": "2026-12-05",
+        "jamMulai": "08:00",
+        "jamSelesai": "11:00",
+        "lokasi": "Lapangan Depan Asrama Unand",
+        "latitude": -0.914488,
+        "longitude": 100.466542,
+        "radiusMeter": 80,
+        "fotoSampul": null,
+        "createdBy": "admin",
+        "namaPembuat": "Administrator Asrama",
+        "dibuatPada": "2026-12-03 00:39",
+        "statusKehadiran": "Hadir",
+        "presensiSaya": {
+            "id": 1,
+            "idEvent": 1,
+            "nim": "2310933001",
+            "tanggal": "2026-12-05",
+            "status": "Hadir",
+            "waktu": "08:15:00",
+            "jarakMeter": 12.5,
+            "foto": null,
+            "keterangan": "Hadir tepat waktu",
+            "statusFoto": null,
+            "catatanValidasi": null,
+            "divalidasiPada": null
+        }
+    },
+    {
+        "id": 4,
+        "judul": "Event Bersampul",
+        "deskripsi": "Uji black box",
+        "tipe": "gedung",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-04",
+        "jamMulai": "08:00",
+        "jamSelesai": "10:00",
+        "lokasi": "Aula Uji",
+        "latitude": -0.915,
+        "longitude": 100.466,
+        "radiusMeter": 100,
+        "fotoSampul": "sampul_20261203_e1077db1aa6ac04c.jpg",
+        "createdBy": "2310936001",
+        "namaPembuat": "Fitra Rahmad",
+        "dibuatPada": "2026-12-03 00:41",
+        "statusKehadiran": "Belum Absen",
+        "presensiSaya": null
+    },
+    {
+        "id": 6,
+        "judul": "Event Gedung Lain",
+        "deskripsi": "Uji black box",
+        "tipe": "gedung",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-04",
+        "jamMulai": "08:00",
+        "jamSelesai": "10:00",
+        "lokasi": "Aula Uji",
+        "latitude": -0.915,
+        "longitude": 100.466,
+        "radiusMeter": 100,
+        "fotoSampul": null,
+        "createdBy": "2310936001",
+        "namaPembuat": "Fitra Rahmad",
+        "dibuatPada": "2026-12-03 00:41",
+        "statusKehadiran": "Belum Absen",
+        "presensiSaya": null
+    },
+    {
+        "id": 3,
+        "judul": "Event Berlangsung",
+        "deskripsi": "Uji black box",
+        "tipe": "gedung",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-03",
+        "jamMulai": "00:01",
+        "jamSelesai": "23:58",
+        "lokasi": "Aula Uji",
+        "latitude": -0.915,
+        "longitude": 100.466,
+        "radiusMeter": 100,
+        "fotoSampul": null,
+        "createdBy": "2310936001",
+        "namaPembuat": "Fitra Rahmad",
+        "dibuatPada": "2026-12-03 00:41",
+        "statusKehadiran": "Belum Absen",
+        "presensiSaya": null
+    }
+]
+--- KODE DIHARAPKAN: 200 ---
+   Judul diterima: Briefing Disiplin Gedung Asrama Putra A | Gotong Royong & Kerja Bakti Asrama | Event Bersampul | Event Gedung Lain | Event Berlangsung

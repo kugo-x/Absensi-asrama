@@ -1,0 +1,17 @@
+ID        : BB-M2-73
+Waktu     : 2026-12-03 00:41:31
+Keterangan: Fasil menghapus pengumuman miliknya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/delete
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengumuman berhasil dihapus."
+}
+--- KODE DIHARAPKAN: 200 ---

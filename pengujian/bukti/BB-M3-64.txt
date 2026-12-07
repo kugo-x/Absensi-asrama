@@ -1,0 +1,20 @@
+ID        : BB-M3-64
+Waktu     : 2026-12-03 01:09:04
+Keterangan: Koordinat palsu jauh dari asrama (0,0)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDE1…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Malam","tanggal":"2026-12-03","latitude":0,"longitude":0,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Anda berada 11171220 m dari Asrama Putra A. Presensi hanya dapat dilakukan dalam radius 100 m."
+    }
+}
+--- KODE DIHARAPKAN: 400|403 ---

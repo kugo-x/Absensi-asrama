@@ -1,0 +1,18 @@
+ID        : BB-M1-88
+Waktu     : 2026-12-03 00:36:50
+Keterangan: Nonaktifkan penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/toggle-status
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2410930001"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "newStatus": "Nonaktif"
+}
+--- KODE DIHARAPKAN: 200 ---
+   Status di DB: Nonaktif

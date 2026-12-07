@@ -1,0 +1,11 @@
+ID        : BB-M2-59
+Waktu     : 2026-12-03 00:41:18
+Keterangan: Penghuni mengambil foto sampul (login)
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/sampul/sampul_20261203_e1077db1aa6ac04c.jpg
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: image/jpeg
+[isi biner tidak ditampilkan: 18522 byte, tanda awal:  ff d8 ff e0 00 10 4a 46]
+--- KODE DIHARAPKAN: 200 ---

@@ -1,0 +1,21 @@
+ID        : BB-M2-13
+Waktu     : 2026-12-03 00:39:44
+Keterangan: Fasil menunjuk dirinya sebagai PJ gedung lain
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/pj
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":2,"nimPj":"2310936001"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya Admin yang dapat menetapkan PJ gedung."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---
+   PJ setelah permintaan: gedung1=2310936001 gedung2=2310936002

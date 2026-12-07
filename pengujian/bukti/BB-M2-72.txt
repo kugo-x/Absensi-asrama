@@ -1,0 +1,20 @@
+ID        : BB-M2-72
+Waktu     : 2026-12-03 00:41:30
+Keterangan: Penghuni menghapus pengumuman
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/delete
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"id":1}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Akses ditolak."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

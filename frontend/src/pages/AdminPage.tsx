@@ -1235,7 +1235,7 @@ function AdminPenghuni({ penghuni, gedungList = [], kamarList = [], onImported, 
   const filtered = penghuni
     .filter(p => filterStatus === 'semua' || (filterStatus === 'aktif' ? p.statusAktif : !p.statusAktif))
     .filter(p => filterGedung === 'semua' || (filterGedung === '' ? !p.nomorKamar : p.namaGedung === filterGedung))
-    .filter(p => p.nama.toLowerCase().includes(q) || p.nim.includes(search) || p.nomorKamar.toLowerCase().includes(q) || p.namaGedung.toLowerCase().includes(q) || p.asal.toLowerCase().includes(q))
+    .filter(p => `${p.nama ?? ''} ${p.nomorKamar ?? ''} ${p.namaGedung ?? ''} ${p.asal ?? ''}`.toLowerCase().includes(q) || (p.nim ?? '').includes(search))
   const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize))
   const rows = filtered.slice((page - 1) * pageSize, page * pageSize)
 

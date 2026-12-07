@@ -1,0 +1,20 @@
+ID        : BB-M1-83
+Waktu     : 2026-12-03 00:36:46
+Keterangan: Fasil menambah penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"2410930003","nama":"Oleh Fasil","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat menambah penghuni."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

@@ -1,0 +1,17 @@
+ID        : BB-M2-18
+Waktu     : 2026-12-03 00:39:51
+Keterangan: Pindah tahap 1: keluarkan dari kamar
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2490000001","nimBaru":"2490000001","nama":"Calon Penghuni 1","role":"penghuni","statusAktif":true,"nomorKamar":null,"jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data penghuni berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

@@ -1,0 +1,20 @@
+ID        : BB-M3-35
+Waktu     : 2026-12-03 01:06:42
+Keterangan: Fasil menyimpan template alasan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/template-alasan
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"daftar":[{"status":"Ditolak","teks":"Oleh fasil"}]}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mengubah template alasan."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

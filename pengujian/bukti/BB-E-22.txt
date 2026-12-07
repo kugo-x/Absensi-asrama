@@ -1,0 +1,5 @@
+ID: BB-E-22
+Jejak log E4 (sejak 2026-12-03 00:53:59)
+2026-12-03 00:54:50 | 2310936001 | Membuat event | POST /api/event/add | berhasil
+2026-12-03 00:54:51 | 2600000001 | Presensi event | POST /api/event/absen | berhasil
+2026-12-03 00:54:52 | 2310936001 | Memvalidasi foto absen event | POST /api/event/validasi-foto | berhasil

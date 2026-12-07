@@ -1,0 +1,20 @@
+ID        : BB-M2-37
+Waktu     : 2026-12-03 00:40:07
+Keterangan: Nomor kamar kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/add
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"","lantai":3,"kapasitas":2,"idGedung":1}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Nomor kamar wajib diisi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

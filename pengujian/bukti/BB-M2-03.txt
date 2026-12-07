@@ -1,0 +1,18 @@
+ID        : BB-M2-03
+Waktu     : 2026-12-03 00:39:34
+Keterangan: Atur GPS & radius 75 m
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":2,"nama":"Asrama Putra B","jenis":"Putra","latitude":-0.9149,"longitude":100.467,"radiusMeter":75}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data gedung berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: -0.91490000,100.46700000 r=75

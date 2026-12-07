@@ -1,0 +1,18 @@
+ID        : BB-M4-11
+Waktu     : 2026-12-03 00:48:27
+Keterangan: Bukti PDF
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-14","tanggalSelesai":"2026-12-14","buktiFile":"data:application/pdf;base64,JVBERi0xLjQK…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengajuan izin berhasil dikirim"
+}
+--- KODE DIHARAPKAN: 200|201 ---
+   Berkas tersimpan: izin_2310933002_20261203_3411e80d.pdf

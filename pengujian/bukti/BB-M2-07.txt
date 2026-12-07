@@ -1,0 +1,20 @@
+ID        : BB-M2-07
+Waktu     : 2026-12-03 00:39:38
+Keterangan: Radius negatif
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":2,"nama":"Asrama Putra B","jenis":"Putra","latitude":-0.9149,"longitude":100.467,"radiusMeter":-10}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Radius geofence minimal 1 meter."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

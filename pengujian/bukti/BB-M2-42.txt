@@ -1,0 +1,17 @@
+ID        : BB-M2-42
+Waktu     : 2026-12-03 00:40:11
+Keterangan: Hapus kamar kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"303-PA"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Kamar 303-PA berhasil dihapus."
+}
+--- KODE DIHARAPKAN: 200 ---

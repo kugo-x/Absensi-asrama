@@ -100,6 +100,9 @@ class EventController extends BaseController
         if ($radiusMeter < 1) {
             return $this->fail('Radius geofence minimal 1 meter.', 400);
         }
+        if ($err = $this->cekWaktuDanLokasi($tanggal, $jamMulai, $jamSelesai, $latitude, $longitude)) {
+            return $this->fail($err, 400);
+        }
 
         // Aturan hak akses tipe event:
         if ($role === 'fasil') {
@@ -206,6 +209,16 @@ class EventController extends BaseController
         $longitude   = isset($input['longitude']) && $input['longitude'] !== '' ? (float) $input['longitude'] : ($event['longitude'] !== null ? (float) $event['longitude'] : null);
         $radiusMeter = isset($input['radiusMeter']) ? (int) $input['radiusMeter'] : (int) $event['radius_meter'];
 
+        if ($judul === '' || $tanggal === '' || $jamMulai === '' || $jamSelesai === '' || $lokasi === '') {
+            return $this->fail('Judul, tanggal, jam mulai, jam selesai, dan nama lokasi wajib diisi.', 400);
+        }
+        if ($radiusMeter < 1) {
+            return $this->fail('Radius geofence minimal 1 meter.', 400);
+        }
+        if ($err = $this->cekWaktuDanLokasi($tanggal, $jamMulai, $jamSelesai, $latitude, $longitude)) {
+            return $this->fail($err, 400);
+        }
+
         $updateData = [
             'judul'        => $judul,
             'deskripsi'    => $deskripsi,
@@ -304,6 +317,10 @@ class EventController extends BaseController
         $user = $this->tokenUser();
         if (empty($user)) {
             return $this->failUnauthorized('Autentikasi diperlukan.');
+        }
+        // Rekap memuat data kehadiran semua peserta: hanya untuk admin dan fasil
+        if (! in_array(strtolower($user['role'] ?? ''), ['admin', 'fasil'], true)) {
+            return $this->failForbidden('Hanya admin dan fasil yang dapat melihat rekap event.');
         }
 
         $rekap = $this->eventService->ambilRekapEvent($idEvent, $user);
@@ -681,5 +698,29 @@ class EventController extends BaseController
         file_put_contents($folder . '/' . $namaFile, $biner);
 
         return $namaFile;
+    }
+
+    /** Validasi tanggal, jam (JJ:MM, selesai > mulai), dan koordinat event; null bila valid */
+    private function cekWaktuDanLokasi(string $tanggal, string $jamMulai, string $jamSelesai, ?float $lat, ?float $lng): ?string
+    {
+        $d = \DateTime::createFromFormat('!Y-m-d', $tanggal);
+        if ($d === false || $d->format('Y-m-d') !== $tanggal) {
+            return 'Format tanggal event harus YYYY-MM-DD.';
+        }
+        $pola = '/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/';
+        if (! preg_match($pola, $jamMulai) || ! preg_match($pola, $jamSelesai)) {
+            return 'Format jam event tidak valid (JJ:MM, 00:00–23:59).';
+        }
+        if (substr($jamSelesai, 0, 5) <= substr($jamMulai, 0, 5)) {
+            return 'Jam selesai event harus setelah jam mulai.';
+        }
+        if (($lat === null) !== ($lng === null)) {
+            return 'Latitude dan Longitude harus diisi keduanya.';
+        }
+        if ($lat !== null && ($lat < -90 || $lat > 90 || $lng < -180 || $lng > 180)) {
+            return 'Koordinat lokasi event tidak valid.';
+        }
+
+        return null;
     }
 }

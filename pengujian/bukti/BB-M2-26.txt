@@ -1,0 +1,17 @@
+ID        : BB-M2-26
+Waktu     : 2026-12-03 00:39:58
+Keterangan: Ubah nama gedung
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":5,"nama":"Gedung Uji Diubah","jenis":"Putra","latitude":-0.9145,"longitude":100.4665,"radiusMeter":60}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data gedung berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

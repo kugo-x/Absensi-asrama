@@ -1,0 +1,18 @@
+ID        : BB-M2-68
+Waktu     : 2026-12-03 00:41:26
+Keterangan: BVA judul 3 karakter
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/add
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"judul":"Abc","isi":"Isi pengumuman uji","penting":false,"tipe":"seluruh","idGedung":null,"berlakuSampai":null}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengumuman berhasil dikirim.",
+    "id": 3
+}
+--- KODE DIHARAPKAN: 200|201 ---

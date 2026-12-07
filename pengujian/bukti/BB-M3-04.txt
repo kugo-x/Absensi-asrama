@@ -1,0 +1,20 @@
+ID        : BB-M3-04
+Waktu     : 2026-12-03 01:06:24
+Keterangan: Nama sesi kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"sesi":[{"id":1,"nama":"","jamMulai":"04:30","jamSelesai":"06:30","aktif":true}]}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Nama dan jam setiap sesi wajib diisi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

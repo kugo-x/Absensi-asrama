@@ -1,0 +1,18 @@
+ID        : BB-M4-30
+Waktu     : 2026-12-03 00:48:45
+Keterangan: Fasil PJ menyetujui dengan catatan (body approverNim fasil lain)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/status
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":5,"status":"Disetujui","approverNim":"2310936002","catatan":"Semoga lekas selesai"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Status izin berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---
+   DB: Disetujui oleh 2310936001 ? Semoga lekas selesai

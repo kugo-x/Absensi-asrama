@@ -1,0 +1,13 @@
+ID        : BB-M1-116
+Waktu     : 3/12/2026, 00.38.38
+Skenario  : UI — cari
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "admin" dan kata sandi, tekan Enter
+Buka menu "Data Penghuni"
+Ketik "Budi" pada kolom pencarian
+Baris tampil: 1 — BS
+--- HARAPAN ---
+Hanya penghuni yang mengandung kata "Budi" yang tampil
+--- HASIL ---
+Berhasil: 1 baris tampil, semuanya "Budi Santoso"
+Tangkapan layar: BB-M1-116.png

@@ -1,0 +1,20 @@
+ID        : BB-M1-110
+Waktu     : 2026-12-03 00:37:18
+Keterangan: Ukuran 6 MB
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/profile-photo
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"2310933001","fotoProfil":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Ukuran foto maksimal 2 MB."
+    }
+}
+--- KODE DIHARAPKAN: 400|413 ---

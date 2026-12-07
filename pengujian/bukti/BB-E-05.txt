@@ -1,0 +1,12 @@
+ID        : BB-E-05
+Waktu     : 3/12/2026, 00.54.46
+Skenario  : UI — riwayat-izin
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2600000001
+Buka menu "Riwayat Saya"
+Baris Sesi Subuh di log riwayat: Kam, 3 Des 2026 Sesi Subuh · 00:24–01:24 Harian – Izin – Izin: Sakit (alur E1)
+--- HARAPAN ---
+Riwayat penghuni menunjukkan sesi Subuh hari ini berstatus Izin
+--- HASIL ---
+Berhasil: Log riwayat menampilkan Sesi Subuh hari ini berstatus "Izin"
+Tangkapan layar: BB-E-05.png

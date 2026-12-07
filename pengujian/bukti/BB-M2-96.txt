@@ -1,0 +1,17 @@
+ID        : BB-M2-96
+Waktu     : 2026-12-03 00:41:52
+Keterangan: Terima foto
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":3,"status":"Diterima","catatan":""}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Foto absen event diterima"
+}
+--- KODE DIHARAPKAN: 200 ---

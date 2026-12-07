@@ -1,0 +1,13 @@
+ID        : BB-M3-97
+Waktu     : 2026-12-03 01:10:39
+Keterangan: Membuka foto presensi tanpa login
+--- PERMINTAAN ---
+GET http://localhost:8080/api/presensi/foto/2590000002_2026-12-03_Subuh_58529148.jpg
+--- RESPONS ---
+HTTP 401
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 401,
+    "error": "Token login tidak valid atau sudah kedaluwarsa."
+}
+--- KODE DIHARAPKAN: 401 ---

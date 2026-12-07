@@ -1,0 +1,17 @@
+ID        : BB-E-10
+Waktu     : 2026-12-03 00:54:47
+Keterangan: E3-1 Admin mengeluarkan penghuni dari kamar 401-PA (Putra A)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2600000003","nimBaru":"2600000003","nama":"Penghuni Alur 3","role":"penghuni","statusAktif":true,"nomorKamar":null,"jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data penghuni berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

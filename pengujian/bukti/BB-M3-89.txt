@@ -1,0 +1,20 @@
+ID        : BB-M3-89
+Waktu     : 2026-12-03 01:10:35
+Keterangan: Massal oleh penghuni
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/validasi-foto-massal
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDAx…
+Content-Type: application/json
+
+{"ids":[10]}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil yang dapat memvalidasi foto presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

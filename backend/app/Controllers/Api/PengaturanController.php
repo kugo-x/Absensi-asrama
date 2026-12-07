@@ -144,6 +144,10 @@ class PengaturanController extends BaseController
             if ($n === '' || empty($s['jamMulai']) || empty($s['jamSelesai'])) {
                 return $this->fail('Nama dan jam setiap sesi wajib diisi.', 400);
             }
+            $polaJam = '/^([01]\d|2[0-3]):[0-5]\d(:[0-5]\d)?$/';
+            if (! preg_match($polaJam, (string) $s['jamMulai']) || ! preg_match($polaJam, (string) $s['jamSelesai'])) {
+                return $this->fail('Format jam sesi ' . $n . ' tidak valid (JJ:MM, 00:00–23:59).', 400);
+            }
             if (strcasecmp($n, PresensiService::SESI_PER_GEDUNG) === 0) {
                 return $this->fail('Sesi ' . PresensiService::SESI_PER_GEDUNG . ' diatur oleh fasil masing-masing gedung, bukan oleh admin.', 400);
             }
@@ -347,6 +351,9 @@ class PengaturanController extends BaseController
     // ----------------------------------------------------
     public function saveModeUji()
     {
+        if (strtolower($this->tokenUser()['role'] ?? '') !== 'admin') {
+            return $this->failForbidden('Hanya admin yang dapat mengubah Mode Uji.');
+        }
         $input = $this->request->getJSON(true) ?? $this->request->getPost();
         (new PengaturanModel())->simpanModeUji(! empty($input['abaikanJam']), ! empty($input['abaikanRadius']));
 
@@ -506,6 +513,9 @@ class PengaturanController extends BaseController
     // ----------------------------------------------------
     public function addLibur()
     {
+        if (strtolower($this->tokenUser()['role'] ?? '') !== 'admin') {
+            return $this->failForbidden('Hanya admin yang dapat menambah hari libur.');
+        }
         $input      = $this->request->getJSON(true) ?? $this->request->getPost();
         $mulai      = $input['tanggalMulai'] ?? '';
         $selesai    = $input['tanggalSelesai'] ?? $mulai;
@@ -513,6 +523,9 @@ class PengaturanController extends BaseController
 
         if (! $mulai || $keterangan === '') {
             return $this->fail('Tanggal mulai dan keterangan wajib diisi.', 400);
+        }
+        if (! $this->tanggalValid($mulai) || ! $this->tanggalValid($selesai)) {
+            return $this->fail('Format tanggal libur harus YYYY-MM-DD.', 400);
         }
         if ($selesai < $mulai) {
             return $this->fail('Tanggal selesai tidak boleh sebelum tanggal mulai.', 400);
@@ -568,11 +581,24 @@ class PengaturanController extends BaseController
     // ----------------------------------------------------
     public function deleteLibur()
     {
+        if (strtolower($this->tokenUser()['role'] ?? '') !== 'admin') {
+            return $this->failForbidden('Hanya admin yang dapat menghapus hari libur.');
+        }
         $input = $this->request->getJSON(true) ?? $this->request->getPost();
         $id    = (int) ($input['id'] ?? 0);
+        if (! $id || ! $this->db->table('hari_libur')->where('Id_libur', $id)->countAllResults()) {
+            return $this->failNotFound('Hari libur tidak ditemukan.');
+        }
 
         $this->db->table('hari_libur')->where('Id_libur', $id)->delete();
 
         return $this->respond(['status' => 'success', 'message' => 'Hari libur berhasil dihapus']);
+    }
+
+    private function tanggalValid(string $t): bool
+    {
+        $d = \DateTime::createFromFormat('!Y-m-d', $t);
+
+        return $d !== false && $d->format('Y-m-d') === $t;
     }
 }

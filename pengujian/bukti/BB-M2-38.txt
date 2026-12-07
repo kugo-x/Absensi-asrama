@@ -1,0 +1,20 @@
+ID        : BB-M2-38
+Waktu     : 2026-12-03 00:40:08
+Keterangan: Gedung tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/add
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"305-PA","lantai":3,"kapasitas":2,"idGedung":99999}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Gedung tidak valid atau tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 400|404 ---

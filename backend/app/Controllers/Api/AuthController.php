@@ -208,6 +208,11 @@ class AuthController extends BaseController
         if ($nim !== $this->tokenUser()['nim']) return $this->failForbidden('Akses akun tidak valid.');
         if (!preg_match('/^data:image\/(jpeg|png|webp);base64,/', $photo)) return $this->fail('Format foto tidak didukung.', 400);
         if (strlen($photo) > 2 * 1024 * 1024) return $this->fail('Ukuran foto maksimal 2 MB.', 400);
+        // Isi berkas harus benar-benar gambar sesuai jenis yang disebut (bukan teks berlabel image/*)
+        $biner = base64_decode(substr($photo, strpos($photo, ',') + 1), true);
+        $info  = $biner !== false ? @getimagesizefromstring($biner) : false;
+        $mime  = 'image/' . explode(';', substr($photo, 11))[0];
+        if (! $info || ($info['mime'] ?? '') !== $mime) return $this->fail('Berkas foto tidak valid: isi berkas bukan gambar JPEG/PNG/WebP.', 400);
         try {
             $fields = $this->db->getFieldNames('user');
             if (! in_array('Foto_profil', $fields, true)) {

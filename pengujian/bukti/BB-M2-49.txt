@@ -1,0 +1,20 @@
+ID        : BB-M2-49
+Waktu     : 2026-12-03 00:41:10
+Keterangan: Sampul bukan gambar
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"judul":"Event Sampul Teks","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-04","jamMulai":"08:00","jamSelesai":"10:00","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100,"fotoSampul":"data:image/jpeg;base64,YnVrYW4gZ2FtYmFyIHdhbGF1IGJlcmVrc3RlbnNpIGpwZw=="}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Foto sampul harus gambar JPG, PNG, atau WEBP dengan ukuran maksimal 3 MB."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

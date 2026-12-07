@@ -1,0 +1,17 @@
+ID        : BB-M3-20
+Waktu     : 2026-12-03 01:06:33
+Keterangan: Admin menghapus hari libur
+--- PERMINTAAN ---
+POST http://localhost:8080/api/libur/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":2}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Hari libur berhasil dihapus"
+}
+--- KODE DIHARAPKAN: 200 ---

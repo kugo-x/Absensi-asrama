@@ -1,0 +1,3 @@
+ID: BB-M3-93
+Akun nonaktif, fasil/admin, dan penghuni tanpa kamar tidak dicatat
+Jumlah baris Tidak Hadir otomatis untuk akun tersebut: 0

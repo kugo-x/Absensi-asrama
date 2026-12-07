@@ -1,0 +1,12 @@
+ID        : BB-M1-119
+Waktu     : 3/12/2026, 00.39.17
+Skenario  : UI — paginasi
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "admin" dan kata sandi, tekan Enter
+Buka menu "Data Penghuni"
+Halaman 1: 8 baris ("Menampilkan 1–8 dari 15 data"); klik "Berikutnya"; halaman 2: 7 baris ("Menampilkan 9–15 dari 15 data")
+--- HARAPAN ---
+Halaman 1 berisi 8 baris; tombol Berikutnya menampilkan data berikutnya
+--- HASIL ---
+Berhasil: Halaman 1: 8 baris, halaman 2: 7 baris berbeda
+Tangkapan layar: BB-M1-119.png

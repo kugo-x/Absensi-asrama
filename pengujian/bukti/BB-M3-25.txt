@@ -1,0 +1,21 @@
+ID        : BB-M3-25
+Waktu     : 2026-12-03 01:06:36
+Keterangan: Penghuni mengubah Mode Uji
+--- PERMINTAAN ---
+POST http://localhost:8080/api/mode-uji
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"abaikanJam":true,"abaikanRadius":true}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mengubah Mode Uji."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---
+   Mode uji di DB setelah permintaan penghuni: uji_abaikan_jam=1,uji_abaikan_radius=0

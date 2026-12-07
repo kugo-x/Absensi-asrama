@@ -1,0 +1,20 @@
+ID        : BB-M1-111
+Waktu     : 2026-12-03 00:37:21
+Keterangan: Foto kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/profile-photo
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"2310933001","fotoProfil":""}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Format foto tidak didukung."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

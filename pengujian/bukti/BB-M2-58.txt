@@ -1,0 +1,20 @@
+ID        : BB-M2-58
+Waktu     : 2026-12-03 00:41:18
+Keterangan: Fasil lain mengubah event gedung lain
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/update
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+Content-Type: application/json
+
+{"judul":"Diubah Fasil Lain","deskripsi":"Uji black box","tipe":"gedung","idGedung":1,"tanggal":"2026-12-04","jamMulai":"10:00","jamSelesai":"11:00","lokasi":"Aula Uji","latitude":-0.9150000,"longitude":100.4660000,"radiusMeter":100,"id":5}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Anda hanya dapat mengedit event gedung binaan Anda."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

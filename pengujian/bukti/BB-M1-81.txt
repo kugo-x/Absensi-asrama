@@ -1,0 +1,20 @@
+ID        : BB-M1-81
+Waktu     : 2026-12-03 00:36:44
+Keterangan: Nama kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2410930002","nama":"","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "NIM dan nama wajib diisi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

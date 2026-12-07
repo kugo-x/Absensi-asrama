@@ -1,0 +1,14 @@
+ID        : BB-M4-53
+Waktu     : 3/12/2026, 00.51.43
+Skenario  : UI — grafik-tren
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Grafik (7 hari): Tren Kehadiran Jumlah sesi wajib per hari. Arahkan kursor untuk detail. Seluruh asrama Asrama Putra A Asrama Putra B Asrama Putri A Asrama Putri B 7 hari 12 minggu 6 bula
+Klik "12 minggu"
+Grafik (12 minggu): Tren Kehadiran Persentase hadir per minggu dari sesi wajib. Arahkan kursor untuk detail. Seluruh asrama Asrama Putra A Asrama Putra B Asrama Putri A Asrama Putri B 7 hari
+Elemen batang/grafik terdeteksi: 10
+--- HARAPAN ---
+Grafik tren tampil dan berganti saat rentang diubah
+--- HASIL ---
+Berhasil: Grafik tren tampil; label berubah saat pilih 12 minggu
+Tangkapan layar: BB-M4-53.png

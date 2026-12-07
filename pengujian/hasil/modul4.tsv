@@ -1,0 +1,64 @@
+BB-M4-01	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-02	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-03	200|201	201	Berhasil	2 pengajuan izin berhasil dikirim
+BB-M4-04	400	400	Berhasil	Tanggal selesai tidak boleh sebelum tanggal mulai.
+BB-M4-05	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-06	400	400	Berhasil	Tanggal dan alasan izin wajib diisi.
+BB-M4-07	400	400	Berhasil	Tanggal izin wajib diisi dengan benar.
+BB-M4-08	400|404	400	Berhasil	Sesi tidak dikenal.
+BB-M4-09	403	403	Berhasil	Hanya penghuni yang dapat mengajukan izin.
+BB-M4-10	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-11	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-12	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-13	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-14	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-M4-15	400|413	400	Berhasil	Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB.
+BB-M4-16	400	400	Berhasil	Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB.
+BB-M4-17	400	400	Berhasil	Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB.
+BB-M4-18	400	400	Berhasil	Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB.
+BB-M4-19	200	200	Berhasil	(bukan JSON)
+BB-M4-20	200	200	Berhasil	(bukan JSON)
+BB-M4-21	200	200	Berhasil	(bukan JSON)
+BB-M4-22	403|404	404	Berhasil	Bukti izin tidak ditemukan.
+BB-M4-23	403|404	404	Berhasil	Bukti izin tidak ditemukan.
+BB-M4-24	401	401	Berhasil	Token login tidak valid atau sudah kedaluwarsa.
+BB-M4-25	404	404	Berhasil	Can't find a route for 'GET: api/.env'.
+BB-M4-26	404	404	Berhasil	Bukti izin tidak ditemukan.
+BB-M4-27	403	403	Berhasil	Hanya fasil PJ gedung penghuni ini yang dapat memutuskan izin.
+BB-M4-28	403	403	Berhasil	Hanya fasil yang dapat memutuskan izin.
+BB-M4-29	400	400	Berhasil	ID izin dan status persetujuan wajib diisi.
+BB-M4-30	200	200	Berhasil	Status izin berhasil diperbarui
+BB-M4-31	200	200	Berhasil	Status izin berhasil diperbarui
+BB-M4-32	400|409	409	Berhasil	Pengajuan izin ini sudah diputuskan.
+BB-M4-33	404	404	Berhasil	Pengajuan izin tidak ditemukan.
+BB-M4-34	200	200	Berhasil	Status izin berhasil diperbarui
+BB-M4-35	403|404	404	Berhasil	Pengajuan izin tidak ditemukan.
+BB-M4-36	403	403	Berhasil	Hanya penghuni yang dapat membatalkan izin.
+BB-M4-37	200	200	Berhasil	Pengajuan izin dibatalkan
+BB-M4-38	400|409	409	Berhasil	Izin yang sudah diputuskan fasilitator tidak dapat dibatalkan.
+BB-M4-39	400|409	409	Berhasil	Izin yang sudah diputuskan fasilitator tidak dapat dibatalkan.
+BB-M4-40	404	404	Berhasil	Pengajuan izin tidak ditemukan.
+BB-M4-41	200	200	Berhasil	
+BB-M4-42	200	200	Berhasil	
+BB-M4-43	200	200	Berhasil	
+BB-M4-44	200	200	Berhasil	
+BB-M4-45	Dashboard Fasil tampil berisi ringkasan gedung binaannya (Asrama Putra A)	UI	Berhasil	Dashboard Fasil tampil dengan ringkasan Asrama Putra A
+BB-M4-46	Rekap hanya memuat seluruh penghuni Asrama Putra A	UI	Berhasil	Rekap Asrama Putra A tampil (4 penghuni, tanpa gedung lain)
+BB-M4-47	Dashboard statistik admin tampil dan angkanya sesuai data	UI	Berhasil	Dashboard tampil; jumlah penghuni 9 sesuai DB
+BB-M4-48	Berkas CSV laporan terunduh berisi data presensi	UI	Berhasil	CSV terunduh (10 baris)
+BB-M4-49	Laporan hanya memuat penghuni Asrama Putra B	UI	Berhasil	Laporan berisi 2 baris, semuanya Asrama Putra B
+BB-M4-50	Laporan Presensi Detail hanya memuat sesi Subuh	UI	Berhasil	8 baris, semuanya sesi Subuh
+BB-M4-51	Berkas PDF laporan terunduh dan valid	UI	Berhasil	PDF valid terunduh (238928 byte)
+BB-M4-52	Berkas Excel laporan terunduh dan dapat dibuka	UI	Berhasil	Excel valid (35 baris)
+BB-M4-53	Grafik tren tampil dan berganti saat rentang diubah	UI	Berhasil	Grafik tren tampil; label berubah saat pilih 12 minggu
+BB-M4-54	Fasil mendapat notifikasi permohonan izin baru dari penghuni gedungnya	UI	Berhasil	Notifikasi "Permohonan izin dari Dani Kurniawan" tampil
+BB-M4-55	Penghuni mendapat notifikasi keputusan izin	UI	Berhasil	Notifikasi "Izin Anda disetujui" tampil
+BB-M4-56	Penghuni mendapat notifikasi event baru di gedungnya	UI	Berhasil	Notifikasi "Event baru: Event Notifikasi Uji" tampil
+BB-M4-57	200	200	Berhasil	
+BB-M4-58	403	403	Berhasil	Hanya admin yang dapat melihat log aktivitas.
+BB-M4-59	403	403	Berhasil	Hanya admin yang dapat melihat log aktivitas.
+BB-M4-60	Tercatat: siapa (2310933001), apa (izin), kapan	2026-12-03 00:48:20 | 2310933001 | Mengajukan izin | POST /api/izin | berhasil	Berhasil	Penghuni mengajukan izin
+BB-M4-61	Tercatat: siapa (2310936001), apa (izin/status), kapan	2026-12-03 00:48:47 | 2310936001 | Menyetujui izin | POST /api/izin/status | gagal	Berhasil	Fasil memutuskan izin
+BB-M4-62	Tercatat: siapa (2310933001), apa (izin/batal), kapan	2026-12-03 00:48:51 | 2310933001 | Membatalkan izin | POST /api/izin/batal | gagal	Berhasil	Penghuni membatalkan izin
+BB-M4-63	Tercatat: siapa (2310936001), apa (event/add), kapan	2026-12-03 00:48:54 | 2310936001 | Membuat event | POST /api/event/add | berhasil	Berhasil	Fasil membuat event
+BB-M4-64	200	200	Berhasil	

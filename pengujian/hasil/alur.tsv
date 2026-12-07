@@ -1,0 +1,22 @@
+BB-E-01	200|201	201	Berhasil	Pengajuan izin berhasil dikirim
+BB-E-02	200	200	Berhasil	Status izin berhasil diperbarui
+BB-E-03	400|403	400	Berhasil	Anda berstatus izin pada sesi ini.
+BB-E-04	Penghuni berizin tidak dicatat Tidak Hadir	(tidak ada baris)	Berhasil	E1-4 auto Tidak Hadir melewati penghuni berizin
+BB-E-05	Riwayat penghuni menunjukkan sesi Subuh hari ini berstatus Izin	UI	Berhasil	Log riwayat menampilkan Sesi Subuh hari ini berstatus "Izin"
+BB-E-06	200	200	Berhasil	success
+BB-E-07	401|403	403	Berhasil	Akun Anda dinonaktifkan. Silakan hubungi pengurus.
+BB-E-08	401|403	403	Berhasil	Akun tidak aktif.
+BB-E-09	Penghuni nonaktif tidak dicatat Tidak Hadir	(tidak ada baris)	Berhasil	E2-4 auto Tidak Hadir melewati akun nonaktif
+BB-E-10	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-E-11	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-E-12	403	403	Berhasil	Hanya fasil PJ gedung penghuni ini yang dapat mengoreksi presensi.
+BB-E-13	200	200	Berhasil	Presensi berhasil dikoreksi
+BB-E-14	200|201	201	Berhasil	Event berhasil dibuat.
+BB-E-15	200	200	Berhasil	
+BB-E-16	200	200	Berhasil	Presensi event berhasil dicatat. Foto menunggu validasi fasil.
+BB-E-17	200	200	Berhasil	Foto absen event diterima
+BB-E-18	200	200	Berhasil	
+BB-E-19	Semua aksi tulis E1 tercatat (siapa, apa, kapan)	2/2 aksi tercatat	Berhasil	E1
+BB-E-20	Semua aksi tulis E2 tercatat (siapa, apa, kapan)	1/1 aksi tercatat	Berhasil	E2
+BB-E-21	Semua aksi tulis E3 tercatat (siapa, apa, kapan)	2/2 aksi tercatat	Berhasil	E3
+BB-E-22	Semua aksi tulis E4 tercatat (siapa, apa, kapan)	3/3 aksi tercatat	Berhasil	E4

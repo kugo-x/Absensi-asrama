@@ -1,0 +1,13 @@
+ID        : BB-M1-113
+Waktu     : 3/12/2026, 00.37.44
+Skenario  : UI — impor-template
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "admin" dan kata sandi, tekan Enter
+Buka menu "Data Penghuni"
+Klik tombol "Impor", lalu "Unduh template (.xlsx)"
+Berkas: template-impor-penghuni.xlsx; sheet: Data, Contoh, Petunjuk, Daftar Kamar; kolom Data: NIM | Nama Lengkap | Jenis Kelamin (L/P) | Email | No HP | Asal Daerah | Nomor Kamar
+--- HARAPAN ---
+Template .xlsx terunduh berisi sheet Data, Contoh, Petunjuk, Daftar Kamar
+--- HASIL ---
+Berhasil: Template terunduh (Data, Contoh, Petunjuk, Daftar Kamar)
+Tangkapan layar: BB-M1-113.png

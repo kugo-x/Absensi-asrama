@@ -1,0 +1,17 @@
+ID        : BB-M3-22
+Waktu     : 2026-12-03 01:06:35
+Keterangan: Admin menyalakan Mode Uji
+--- PERMINTAAN ---
+POST http://localhost:8080/api/mode-uji
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"abaikanJam":true,"abaikanRadius":false}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Mode uji absensi berhasil disimpan"
+}
+--- KODE DIHARAPKAN: 200 ---

@@ -1,0 +1,18 @@
+ID        : BB-M2-40
+Waktu     : 2026-12-03 00:40:09
+Keterangan: Ubah kapasitas kamar
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nomorKamar":"301-PA","lantai":3,"kapasitas":4,"idGedung":1}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data kamar 301-PA berhasil diperbarui."
+}
+--- KODE DIHARAPKAN: 200 ---
+   Kapasitas 301-PA: 4

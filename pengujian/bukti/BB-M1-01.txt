@@ -1,0 +1,30 @@
+ID        : BB-M1-01
+Waktu     : 2026-12-03 00:32:24
+Keterangan: Admin valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"admin","password":"admin123"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Login berhasil",
+    "token": "eyJuaW0iOiJhZG1pbiIsInJvbGUiOiJhZG1pbiIsImV4cCI6MTc5NjgzNzU0NH0.6a69a8eb3cca78f43f255cc928604b5378aae78c15251354fec845f6f7829f8c",
+    "data": {
+        "nim": "admin",
+        "nama": "Administrator Asrama",
+        "email": "admin@unand.ac.id",
+        "noHp": "081200000000",
+        "asal": "Padang",
+        "role": "admin",
+        "nomorKamar": "",
+        "idGedung": null,
+        "namaGedung": "",
+        "tanggalMasuk": "2026-12-03",
+        "fotoProfil": ""
+    }
+}
+--- KODE DIHARAPKAN: 200 ---

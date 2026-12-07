@@ -1,0 +1,56 @@
+ID        : BB-M2-01
+Waktu     : 2026-12-03 00:39:33
+Keterangan: Admin melihat daftar gedung
+--- PERMINTAAN ---
+GET http://localhost:8080/api/gedung
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 1,
+        "nama": "Asrama Putra A",
+        "nimPj": "2310936001",
+        "namaPj": "Fitra Rahmad",
+        "latitude": -0.914488,
+        "longitude": 100.466542,
+        "radiusMeter": 50,
+        "totalKamar": 6,
+        "jenis": "Putra"
+    },
+    {
+        "id": 2,
+        "nama": "Asrama Putra B",
+        "nimPj": "2310936002",
+        "namaPj": "Dimas Arjuna",
+        "latitude": -0.9149,
+        "longitude": 100.467,
+        "radiusMeter": 50,
+        "totalKamar": 2,
+        "jenis": "Putra"
+    },
+    {
+        "id": 3,
+        "nama": "Asrama Putri A",
+        "nimPj": "2310936003",
+        "namaPj": "Sari Dewi Putri",
+        "latitude": -0.9135,
+        "longitude": 100.4658,
+        "radiusMeter": 50,
+        "totalKamar": 4,
+        "jenis": "Putra"
+    },
+    {
+        "id": 4,
+        "nama": "Asrama Putri B",
+        "nimPj": "2310936004",
+        "namaPj": "Nurul Hidayah",
+        "latitude": -0.9139,
+        "longitude": 100.4661,
+        "radiusMeter": 50,
+        "totalKamar": 0,
+        "jenis": "Putra"
+    }
+]
+--- KODE DIHARAPKAN: 200 ---

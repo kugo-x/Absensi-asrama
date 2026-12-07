@@ -1,0 +1,11 @@
+ID        : BB-M1-11
+Waktu     : 3/12/2026, 00.33.23
+Skenario  : UI — login-fasil
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "2310936001" dan kata sandi, tekan Enter
+Menu tampil: Dashboard Fasil, Event Gedung, Pengumuman, Monitor Presensi, Absen Malam, Manajemen Izin, Validasi Foto, Rekap Kehadiran, Profil Saya
+--- HARAPAN ---
+Masuk ke halaman Fasil (Dashboard Fasil, Validasi Foto)
+--- HASIL ---
+Berhasil: Halaman Fasil tampil dengan menu khusus fasil
+Tangkapan layar: BB-M1-11.png

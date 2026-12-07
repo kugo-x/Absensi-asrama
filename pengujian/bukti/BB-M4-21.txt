@@ -1,0 +1,11 @@
+ID        : BB-M4-21
+Waktu     : 2026-12-03 00:48:39
+Keterangan: Penghuni pemilik izin
+--- PERMINTAAN ---
+GET http://localhost:8080/api/izin/bukti/izin_2310933002_20261203_3411e80d.pdf
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/pdf
+[isi biner tidak ditampilkan: 193 byte, tanda awal:  25 50 44 46 2d 31 2e 34]
+--- KODE DIHARAPKAN: 200 ---

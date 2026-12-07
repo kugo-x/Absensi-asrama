@@ -1,0 +1,12 @@
+ID        : BB-M4-54
+Waktu     : 3/12/2026, 00.52.24
+Skenario  : UI — notif-izin-baru
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310936001
+Buka panel notifikasi (ikon lonceng)
+Notifikasi izin: Permohonan izin dari Dani Kurniawan Menunggu 23 Des 2026 · Seharian — Keperluan keluarga (uji)
+--- HARAPAN ---
+Fasil mendapat notifikasi permohonan izin baru dari penghuni gedungnya
+--- HASIL ---
+Berhasil: Notifikasi "Permohonan izin dari Dani Kurniawan" tampil
+Tangkapan layar: BB-M4-54.png

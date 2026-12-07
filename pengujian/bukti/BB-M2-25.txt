@@ -1,0 +1,20 @@
+ID        : BB-M2-25
+Waktu     : 2026-12-03 00:39:57
+Keterangan: Fasil menambah gedung
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nama":"Gedung Fasil","jenis":"Putra","latitude":-0.9145,"longitude":100.4665,"radiusMeter":60}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya Admin yang dapat menambah gedung."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

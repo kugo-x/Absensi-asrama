@@ -1,0 +1,4 @@
+ID: BB-E-19
+Jejak log E1 (sejak 2026-12-03 00:53:59)
+2026-12-03 00:54:03 | 2600000001 | Mengajukan izin | POST /api/izin | berhasil
+2026-12-03 00:54:03 | 2310936001 | Menyetujui izin | POST /api/izin/status | berhasil

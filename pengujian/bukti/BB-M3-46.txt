@@ -1,0 +1,17 @@
+ID        : BB-M3-46
+Waktu     : 2026-12-03 01:06:54
+Keterangan: Foto PNG
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDA0…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Subuh","tanggal":"2026-12-03","latitude":-0.9144880,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/png;base64,iVBORw0KGgoAAAANSU…[base64 dipotong]","keterangan":"Uji black box"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi berhasil dicatat (jarak 0 m dari gedung)"
+}
+--- KODE DIHARAPKAN: 200 ---

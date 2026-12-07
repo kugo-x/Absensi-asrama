@@ -1,0 +1,11 @@
+ID        : BB-M1-12
+Waktu     : 3/12/2026, 00.34.00
+Skenario  : UI — login-penghuni
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "2310933001" dan kata sandi, tekan Enter
+Menu tampil: Dashboard, Presensi Mandiri, Event Asrama, Riwayat Saya, Pengajuan Izin, Profil Saya
+--- HARAPAN ---
+Masuk ke halaman Penghuni (Presensi Mandiri, Pengajuan Izin)
+--- HASIL ---
+Berhasil: Halaman Penghuni tampil dengan menu khusus penghuni
+Tangkapan layar: BB-M1-12.png

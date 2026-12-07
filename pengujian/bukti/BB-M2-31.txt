@@ -1,0 +1,20 @@
+ID        : BB-M2-31
+Waktu     : 2026-12-03 00:40:02
+Keterangan: Hapus gedung yang tidak ada
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/delete
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":99999}
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Gedung tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

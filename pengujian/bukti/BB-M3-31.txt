@@ -1,0 +1,57 @@
+ID        : BB-M3-31
+Waktu     : 2026-12-03 01:06:40
+Keterangan: Fasil membaca template alasan
+--- PERMINTAAN ---
+GET http://localhost:8080/api/template-alasan
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 1,
+        "status": "Diterima",
+        "teks": "Wajah terlihat jelas dan sesuai data penghuni."
+    },
+    {
+        "id": 2,
+        "status": "Diterima",
+        "teks": "Foto sesuai, lokasi dalam radius."
+    },
+    {
+        "id": 3,
+        "status": "Diterima",
+        "teks": "Wajah sedikit buram, namun masih dapat dikenali."
+    },
+    {
+        "id": 4,
+        "status": "Ditolak",
+        "teks": "Wajah tidak terlihat jelas / buram."
+    },
+    {
+        "id": 5,
+        "status": "Ditolak",
+        "teks": "Wajah tertutup (masker, helm, atau tangan)."
+    },
+    {
+        "id": 6,
+        "status": "Ditolak",
+        "teks": "Foto terlalu gelap."
+    },
+    {
+        "id": 7,
+        "status": "Ditolak",
+        "teks": "Wajah tidak sesuai dengan penghuni terdaftar."
+    },
+    {
+        "id": 8,
+        "status": "Ditolak",
+        "teks": "Foto bukan diambil langsung (foto dari layar/kertas)."
+    },
+    {
+        "id": 9,
+        "status": "Ditolak",
+        "teks": "Lebih dari satu orang di dalam foto."
+    }
+]
+--- KODE DIHARAPKAN: 200 ---

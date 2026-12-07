@@ -123,6 +123,9 @@ class DataController extends BaseController
         if ($nama === '') {
             return $this->fail('Nama gedung wajib diisi.', 400);
         }
+        if ($this->db->table('gedung')->where('LOWER(Nama)', mb_strtolower($nama))->countAllResults() > 0) {
+            return $this->fail('Nama gedung "' . $nama . '" sudah digunakan.', 409);
+        }
         if (! in_array($jenis, ['Putra', 'Putri'], true)) {
             return $this->fail('Pilih jenis gedung: asrama putra atau asrama putri.', 400);
         }
@@ -132,6 +135,9 @@ class DataController extends BaseController
 
         if (($lat === null) !== ($lng === null)) {
             return $this->fail('Latitude dan Longitude harus diisi keduanya.', 400);
+        }
+        if ($lat !== null && ($lat < -90 || $lat > 90 || $lng < -180 || $lng > 180)) {
+            return $this->fail('Koordinat tidak valid.', 400);
         }
 
         if ($nimPj !== null) {
@@ -175,6 +181,9 @@ class DataController extends BaseController
     // ----------------------------------------------------
     public function updateGedung()
     {
+        if (strtolower($this->tokenUser()['role'] ?? '') !== 'admin') {
+            return $this->failForbidden('Hanya Admin yang dapat mengubah data gedung.');
+        }
         $input  = $this->request->getJSON(true) ?? $this->request->getPost();
         $id     = (int) ($input['id'] ?? 0);
         $nama   = isset($input['nama']) ? trim($input['nama']) : null;
@@ -196,6 +205,9 @@ class DataController extends BaseController
         if ($nama !== null) {
             if ($nama === '') {
                 return $this->fail('Nama gedung tidak boleh kosong.', 400);
+            }
+            if ($this->db->table('gedung')->where('LOWER(Nama)', mb_strtolower($nama))->where('Id_Gedung !=', $id)->countAllResults() > 0) {
+                return $this->fail('Nama gedung "' . $nama . '" sudah digunakan.', 409);
             }
             $updateData['Nama'] = $nama;
         }
@@ -295,6 +307,9 @@ class DataController extends BaseController
     // ----------------------------------------------------
     public function setPjGedung()
     {
+        if (strtolower($this->tokenUser()['role'] ?? '') !== 'admin') {
+            return $this->failForbidden('Hanya Admin yang dapat menetapkan PJ gedung.');
+        }
         $input = $this->request->getJSON(true) ?? $this->request->getPost();
         $id    = (int) ($input['id'] ?? 0);
         $nimPj = trim((string) ($input['nimPj'] ?? '')) ?: null;
@@ -639,6 +654,9 @@ class DataController extends BaseController
         if (!$nim || !$nama) {
             return $this->fail('NIM dan nama wajib diisi.', 400);
         }
+        if (strlen($nim) > 20 || ! preg_match('/^[A-Za-z0-9]+$/', $nim)) {
+            return $this->fail('NIM hanya boleh berisi huruf dan angka tanpa spasi (maksimal 20 karakter).', 400);
+        }
         if ($jk === null) {
             return $this->fail('Jenis kelamin wajib diisi (L atau P).', 400);
         }
@@ -971,6 +989,9 @@ class DataController extends BaseController
         if (!is_numeric($latitude) || !is_numeric($longitude)) {
             return $this->fail('Lokasi GPS wajib dikirim untuk melakukan presensi.', 400);
         }
+        if ($latitude < -90 || $latitude > 90 || $longitude < -180 || $longitude > 180) {
+            return $this->fail('Koordinat GPS tidak valid (latitude -90..90, longitude -180..180).', 400);
+        }
         // Radius ketidakpastian lokasi dari perangkat (meter); null jika klien lama tidak mengirimnya
         $akurasi = $input['akurasi'] ?? null;
         if ($akurasi !== null && (!is_numeric($akurasi) || $akurasi < 0)) {
@@ -1012,8 +1033,9 @@ class DataController extends BaseController
         if ($this->presensiService->cariIzinDisetujui($nim, $tanggal, $sesi)) {
             return $this->fail('Anda berstatus izin pada sesi ini.', 400);
         }
-        // Absen setelah batas waktu sesi = alpa: langsung dicatat Tidak Hadir (sama seperti command penandaan otomatis)
-        if (!$modeUji['abaikanJam'] && $jam > $dataSesi['Jam_selesai']) {
+        // Absen setelah batas waktu sesi = alpa: langsung dicatat Tidak Hadir (sama seperti command penandaan otomatis).
+        // Jam tutup berlaku sampai akhir menitnya (tutup 06:00 → 06:00:59 masih diterima), sesuai jam yang ditampilkan.
+        if (!$modeUji['abaikanJam'] && PresensiService::sudahLewatJamTutup($jam, $dataSesi['Jam_selesai'])) {
             $this->presensiService->tandaiTidakHadir($tanggal, $waktu);
             $baris  = $this->db->table('presensi')->where('NIM', $nim)->where('Tanggal', $tanggal)->where('Sesi', $sesi)->get()->getRowArray();
             $status = $baris['Status'] ?? 'Tidak Hadir';
@@ -1050,7 +1072,17 @@ class DataController extends BaseController
             return $this->fail('Koordinat gedung ' . $gedung['Nama'] . ' belum diatur oleh admin.', 400);
         }
 
-        // Validasi lokasi cukup radius gedung (batas akurasi GPS tidak lagi dipakai)
+        // Batas akurasi GPS dari Aturan Presensi (0 = tidak diperiksa); dilonggarkan Mode Uji "abaikan radius".
+        // Akurasi besar berarti posisi tidak dapat dipercaya (GPS lemah atau lokasi palsu).
+        $akurasiMaks = (int) ((new PengaturanModel())->aturanPresensi()['gpsAkurasiMaks'] ?? 0);
+        if ($akurasi !== null && $akurasiMaks > 0 && $akurasi > $akurasiMaks && !$modeUji['abaikanRadius']) {
+            return $this->fail(sprintf(
+                'Akurasi GPS Anda ±%d m melebihi batas %d m. Aktifkan GPS/mode akurasi tinggi, pindah ke area terbuka, lalu coba lagi.',
+                round($akurasi), $akurasiMaks
+            ), 400);
+        }
+
+        // Validasi lokasi: jarak ke titik gedung harus dalam radius
         $jarak  = $this->haversine((float) $latitude, (float) $longitude, (float) $gedung['Latitude'], (float) $gedung['Longitude']);
         $radius = (int) $gedung['Radius_meter'];
         if ($jarak > $radius && !$modeUji['abaikanRadius']) {
@@ -1904,16 +1936,24 @@ class DataController extends BaseController
     // ----------------------------------------------------
     public function runSeeder()
     {
+        // Seeder hanya untuk lingkungan pengembangan dan hanya oleh admin (rute di dalam filter api-auth)
+        if (ENVIRONMENT !== 'development') {
+            return $this->failNotFound('Endpoint tidak tersedia.');
+        }
+        if (strtolower($this->tokenUser()['role'] ?? '') !== 'admin') {
+            return $this->failForbidden('Hanya admin yang dapat menjalankan seeder.');
+        }
         try {
-            $seeder = new \App\Database\Seeds\AsramaSeeder();
-            $seeder->run();
+            \Config\Database::seeder()->call('AsramaSeeder');
 
             return $this->respond([
                 'status'  => 'success',
                 'message' => 'Seeder berhasil dijalankan! Database framework kini telah terisi data.',
             ]);
         } catch (\Throwable $e) {
-            return $this->failServerError('Gagal menjalankan seeder: ' . $e->getMessage());
+            log_message('error', 'Seeder gagal: ' . $e->getMessage());
+
+            return $this->failServerError('Gagal menjalankan seeder. Periksa log server.');
         }
     }
 }

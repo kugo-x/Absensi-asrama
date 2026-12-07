@@ -1,0 +1,20 @@
+ID        : BB-M2-97
+Waktu     : 2026-12-03 00:41:52
+Keterangan: Validasi ulang foto yang sudah diputuskan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":3,"status":"Ditolak","catatan":"ubah"}
+--- RESPONS ---
+HTTP 409
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 409,
+    "error": 409,
+    "messages": {
+        "error": "Foto absen event ini sudah divalidasi."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

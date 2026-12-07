@@ -1,0 +1,17 @@
+ID        : BB-M3-67
+Waktu     : 2026-12-03 01:09:06
+Keterangan: Dalam radius (50 m) dengan akurasi tepat 100 m (= ambang) — diterima
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDE2…
+Content-Type: application/json
+
+{"nim":"-","sesi":"Malam","tanggal":"2026-12-03","latitude":-0.9140383,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]","keterangan":"Uji black box","akurasi":100}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi berhasil dicatat (jarak 50 m dari gedung)"
+}
+--- KODE DIHARAPKAN: 200 ---

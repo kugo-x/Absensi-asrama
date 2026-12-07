@@ -1,0 +1,17 @@
+ID        : BB-E-02
+Waktu     : 2026-12-03 00:54:04
+Keterangan: E1-2 Fasil PJ menyetujui izin
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/status
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":5,"status":"Disetujui","catatan":"Lekas sembuh"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Status izin berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---

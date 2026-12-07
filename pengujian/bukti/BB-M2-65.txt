@@ -1,0 +1,20 @@
+ID        : BB-M2-65
+Waktu     : 2026-12-03 00:41:24
+Keterangan: Penghuni menulis pengumuman
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/add
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"judul":"Pengumuman Penghuni","isi":"Isi pengumuman uji","penting":false,"tipe":"seluruh","idGedung":null,"berlakuSampai":null}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin dan fasil yang dapat membuat pengumuman."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

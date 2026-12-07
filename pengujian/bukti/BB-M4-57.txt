@@ -1,0 +1,123 @@
+ID        : BB-M4-57
+Waktu     : 2026-12-03 00:53:50
+Keterangan: Admin melihat log aktivitas
+--- PERMINTAAN ---
+GET http://localhost:8080/api/log?per=50
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "data": [
+        {
+            "id": 55,
+            "waktu": "2026-12-03 00:53:13",
+            "nim": "2310933001",
+            "nama": "Ahmad Fauzi",
+            "peran": "penghuni",
+            "entitas": "akun",
+            "aksi": "Masuk ke sistem",
+            "rute": "POST /api/auth/login",
+            "target": "NIM 2310933001",
+            "keterangan": "Login berhasil",
+            "status": "berhasil",
+            "kodeHttp": 200,
+            "data": {
+                "nim": "2310933001",
+                "password": "[disembunyikan]"
+            },
+            "ip": "::1",
+            "agen": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+        },
+        {
+            "id": 54,
+            "waktu": "2026-12-03 00:52:34",
+            "nim": "2310933001",
+            "nama": "Ahmad Fauzi",
+            "peran": "penghuni",
+            "entitas": "akun",
+            "aksi": "Masuk ke sistem",
+            "rute": "POST /api/auth/login",
+            "target": "NIM 2310933001",
+            "keterangan": "Login berhasil",
+            "status": "berhasil",
+            "kodeHttp": 200,
+            "data": {
+                "nim": "2310933001",
+                "password": "[disembunyikan]"
+            },
+            "ip": "::1",
+            "agen": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+        },
+        {
+            "id": 53,
+            "waktu": "2026-12-03 00:51:48",
+            "nim": "2310936001",
+            "nama": "Fitra Rahmad",
+            "peran": "fasil",
+            "entitas": "akun",
+            "aksi": "Masuk ke sistem",
+            "rute": "POST /api/auth/login",
+            "target": "NIM 2310936001",
+            "keterangan": "Login berhasil",
+            "status": "berhasil",
+            "kodeHttp": 200,
+            "data": {
+                "nim": "2310936001",
+                "password": "[disembunyikan]"
+            },
+            "ip": "::1",
+            "agen": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+        },
+        {
+            "id": 52,
+            "waktu": "2026-12-03 00:51:37",
+            "nim": "admin",
+            "nama": "Administrator Asrama",
+            "peran": "admin",
+            "entitas": "akun",
+            "aksi": "Masuk ke sistem",
+            "rute": "POST /api/auth/login",
+            "target": "NIM admin",
+            "keterangan": "Login berhasil",
+            "status": "berhasil",
+            "kodeHttp": 200,
+            "data": {
+                "nim": "admin",
+                "password": "[disembunyikan]"
+            },
+            "ip": "::1",
+            "agen": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+        },
+        {
+            "id": 51,
+            "waktu": "2026-12-03 00:51:21",
+            "nim": "admin",
+            "nama": "Administrator Asrama",
+            "peran": "admin",
+            "entitas": "akun",
+            "aksi": "Masuk ke sistem",
+            "rute": "POST /api/auth/login",
+            "target": "NIM admin",
+            "keterangan": "Login berhasil",
+            "status": "berhasil",
+            "kodeHttp": 200,
+            "data": {
+                "nim": "admin",
+                "password": "[disembunyikan]"
+            },
+            "ip": "::1",
+            "agen": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36"
+        },
+        {
+            "id": 50,
+            "waktu": "2026-12-03 00:51:06",
+            "nim": "admin",
+            "nama": "Administrator Asrama",
+            "peran": "admin",
+            "entitas": "akun",
+            "aksi": "Masuk ke sistem",
+            "rute": "POST /api/auth/login",
+            "target": "NIM admin
+--- KODE DIHARAPKAN: 200 ---
+   Total log: 55

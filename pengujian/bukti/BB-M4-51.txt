@@ -1,0 +1,13 @@
+ID        : BB-M4-51
+Waktu     : 3/12/2026, 00.51.16
+Skenario  : UI — ekspor-pdf
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Buka menu "Laporan Rekap"
+Klik "PDF" pada "Rekap per Penghuni" → berkas rekap-per-penghuni-2026-12-01_2026-12-03.pdf (238928 byte)
+Tanda tangan berkas: %PDF-
+--- HARAPAN ---
+Berkas PDF laporan terunduh dan valid
+--- HASIL ---
+Berhasil: PDF valid terunduh (238928 byte)
+Tangkapan layar: BB-M4-51.png

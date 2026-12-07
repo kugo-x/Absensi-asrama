@@ -1,0 +1,30 @@
+ID        : BB-M1-03
+Waktu     : 2026-12-03 00:32:26
+Keterangan: Penghuni valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"2310933001","password":"penghuni123"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Login berhasil",
+    "token": "eyJuaW0iOiIyMzEwOTMzMDAxIiwicm9sZSI6InBlbmdodW5pIiwiZXhwIjoxNzk2ODM3NTQ2fQ.dc43070d58836b2789fe019958e20163c23e2597babc4c794a1ef7701745f44d",
+    "data": {
+        "nim": "2310933001",
+        "nama": "Ahmad Fauzi",
+        "email": "ahmad.fauzi@student.unand.ac.id",
+        "noHp": "08123456789",
+        "asal": "Padang",
+        "role": "penghuni",
+        "nomorKamar": "101-PA",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggalMasuk": "2026-12-03",
+        "fotoProfil": ""
+    }
+}
+--- KODE DIHARAPKAN: 200 ---

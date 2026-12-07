@@ -1,0 +1,20 @@
+ID        : BB-M2-69
+Waktu     : 2026-12-03 00:41:27
+Keterangan: Tanggal berlaku sampai kemarin (sudah lewat)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/add
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"judul":"Pengumuman Kedaluwarsa","isi":"Isi pengumuman uji","penting":false,"tipe":"seluruh","idGedung":null,"berlakuSampai":"2026-12-02"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Tanggal berlaku tidak boleh sebelum hari ini."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

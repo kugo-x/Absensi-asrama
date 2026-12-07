@@ -1,0 +1,20 @@
+ID        : BB-M3-87
+Waktu     : 2026-12-03 01:10:33
+Keterangan: Massal: semua presensi gedungnya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/validasi-foto-massal
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"ids":[10,11]}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "diterima": 1,
+    "dilewati": 1,
+    "message": "1 foto diterima, 1 dilewati (sudah divalidasi atau bukan gedung Anda)."
+}
+--- KODE DIHARAPKAN: 200 ---
+   Status foto: P3=Diterima P4=Diterima

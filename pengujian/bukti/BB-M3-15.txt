@@ -1,0 +1,20 @@
+ID        : BB-M3-15
+Waktu     : 2026-12-03 01:06:31
+Keterangan: Keterangan libur kosong
+--- PERMINTAAN ---
+POST http://localhost:8080/api/libur
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"tanggalMulai":"2026-12-05","tanggalSelesai":"2026-12-05","keterangan":""}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Tanggal mulai dan keterangan wajib diisi."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

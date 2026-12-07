@@ -1,0 +1,11 @@
+ID        : BB-M1-14
+Waktu     : 3/12/2026, 00.35.24
+Skenario  : UI — refresh
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "2310933001" dan kata sandi, tekan Enter
+Muat ulang (refresh) halaman
+--- HARAPAN ---
+Tetap login di halaman Penghuni setelah refresh
+--- HASIL ---
+Berhasil: Setelah refresh tetap di halaman Penghuni tanpa login ulang
+Tangkapan layar: BB-M1-14.png

@@ -1,0 +1,19 @@
+ID        : BB-M2-79
+Waktu     : 2026-12-03 00:41:36
+Keterangan: BVA radius 100 m: berjarak 99 m
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"idEvent":3,"latitude":-0.9141097,"longitude":100.4660000,"foto":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Presensi event berhasil dicatat. Foto menunggu validasi fasil.",
+    "jarakMeter": 99,
+    "waktu": "00:41:36"
+}
+--- KODE DIHARAPKAN: 200 ---

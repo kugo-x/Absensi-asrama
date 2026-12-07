@@ -1,0 +1,18 @@
+ID        : BB-E-11
+Waktu     : 2026-12-03 00:54:48
+Keterangan: E3-2 Admin menempatkan penghuni ke kamar 102-PB (Putra B)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2600000003","nimBaru":"2600000003","nama":"Penghuni Alur 3","role":"penghuni","statusAktif":true,"nomorKamar":"102-PB","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Data penghuni berhasil diperbarui"
+}
+--- KODE DIHARAPKAN: 200 ---
+   Kamar/gedung sekarang: 102-PB / Asrama Putra B

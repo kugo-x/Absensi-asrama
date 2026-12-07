@@ -1,0 +1,30 @@
+ID        : BB-M1-34
+Waktu     : 2026-12-03 00:35:49
+Keterangan: GET /event/foto/x.jpg tanpa token, token rusak, token kedaluwarsa
+--- PERMINTAAN 1: tanpa token ---
+GET http://localhost:8080/api/event/foto/x.jpg
+--- RESPONS 1 ---
+HTTP 401
+{
+    "status": 401,
+    "error": "Token login tidak valid atau sudah kedaluwarsa."
+}
+--- PERMINTAAN 2: token rusak (tanda tangan diubah) ---
+GET http://localhost:8080/api/event/foto/x.jpg
+Authorization: Bearer …
+--- RESPONS 2 ---
+HTTP 401
+{
+    "status": 401,
+    "error": "Token login tidak valid atau sudah kedaluwarsa."
+}
+--- PERMINTAAN 3: token kedaluwarsa (exp di masa lalu) ---
+GET http://localhost:8080/api/event/foto/x.jpg
+Authorization: Bearer …
+--- RESPONS 3 ---
+HTTP 401
+{
+    "status": 401,
+    "error": "Token login tidak valid atau sudah kedaluwarsa."
+}
+--- KODE DIHARAPKAN: 401 / 401 / 401 ---

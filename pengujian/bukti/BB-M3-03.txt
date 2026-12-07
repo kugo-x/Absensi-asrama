@@ -1,0 +1,20 @@
+ID        : BB-M3-03
+Waktu     : 2026-12-03 01:06:23
+Keterangan: Jam selesai sebelum jam mulai
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"sesi":[{"id":1,"nama":"Subuh","jamMulai":"06:00","jamSelesai":"05:00","aktif":true}]}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Jam selesai sesi Subuh harus setelah jam mulai."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

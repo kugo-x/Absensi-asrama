@@ -1,0 +1,20 @@
+ID        : BB-M2-94
+Waktu     : 2026-12-03 00:41:50
+Keterangan: Penghuni memvalidasi
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"id":2,"status":"Diterima","catatan":""}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil yang dapat memvalidasi foto event."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

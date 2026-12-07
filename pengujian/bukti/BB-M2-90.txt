@@ -1,0 +1,55 @@
+ID        : BB-M2-90
+Waktu     : 2026-12-03 00:41:47
+Keterangan: Fasil melihat daftar foto absen event
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/foto-validasi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 3,
+        "idEvent": 3,
+        "judulEvent": "Event Berlangsung",
+        "nim": "2310933002",
+        "namaPenghuni": "Budi Santoso",
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-03",
+        "waktu": "00:41",
+        "latitude": -0.915,
+        "longitude": 100.466,
+        "jarakMeter": 0,
+        "foto": "ev_3_2310933002_f3ea8580e0f6.jpg",
+        "status": "Hadir",
+        "statusFoto": "Menunggu",
+        "catatanValidasi": "",
+        "divalidasiOleh": null,
+        "namaValidator": null,
+        "divalidasiPada": ""
+    },
+    {
+        "id": 2,
+        "idEvent": 3,
+        "judulEvent": "Event Berlangsung",
+        "nim": "2310933001",
+        "namaPenghuni": "Ahmad Fauzi",
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "tanggal": "2026-12-03",
+        "waktu": "00:41",
+        "latitude": -0.9141097,
+        "longitude": 100.466,
+        "jarakMeter": 99,
+        "foto": "ev_3_2310933001_3c79e8ededd9.jpg",
+        "status": "Hadir",
+        "statusFoto": "Menunggu",
+        "catatanValidasi": "",
+        "divalidasiOleh": null,
+        "namaValidator": null,
+        "divalidasiPada": ""
+    }
+]
+--- KODE DIHARAPKAN: 200 ---
+   Jumlah foto: 2

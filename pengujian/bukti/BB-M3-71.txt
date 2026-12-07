@@ -1,0 +1,12 @@
+ID        : BB-M3-71
+Waktu     : 3/12/2026, 01.10.23
+Skenario  : UI — riwayat
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2590000001
+Buka menu "Riwayat Saya"
+Baris log tampil: 1; contoh: Kam, 3 Des 2026 Sesi Subuh · 00:39–01:39 Harian 01:06 Hadir Foto menunggu Uji black box
+--- HARAPAN ---
+Halaman Riwayat menampilkan log presensi termasuk sesi hari ini
+--- HASIL ---
+Berhasil: Log riwayat tampil (1 baris) termasuk Sesi Subuh hari ini
+Tangkapan layar: BB-M3-71.png

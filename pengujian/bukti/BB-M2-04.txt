@@ -1,0 +1,20 @@
+ID        : BB-M2-04
+Waktu     : 2026-12-03 00:39:36
+Keterangan: Latitude di luar rentang (95)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":2,"nama":"Asrama Putra B","jenis":"Putra","latitude":95,"longitude":100.467,"radiusMeter":75}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Koordinat tidak valid."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

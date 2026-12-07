@@ -1,0 +1,17 @@
+ID        : BB-M3-84
+Waktu     : 2026-12-03 01:10:31
+Keterangan: Terima foto
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/validasi-foto
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":9,"status":"Diterima","catatan":""}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Foto presensi diterima"
+}
+--- KODE DIHARAPKAN: 200 ---

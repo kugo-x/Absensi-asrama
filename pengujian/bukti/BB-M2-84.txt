@@ -1,0 +1,20 @@
+ID        : BB-M2-84
+Waktu     : 2026-12-03 00:41:41
+Keterangan: Bukan peserta (penghuni gedung lain)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDA1…
+Content-Type: application/json
+
+{"idEvent":3,"latitude":-0.9150000,"longitude":100.4660000,"foto":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Event ini khusus untuk penghuni gedung terkait."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

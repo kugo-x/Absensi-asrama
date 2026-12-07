@@ -1,0 +1,18 @@
+ID        : BB-M4-10
+Waktu     : 2026-12-03 00:48:26
+Keterangan: Mengatasnamakan penghuni lain lewat body nim
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAz…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-07","tanggalSelesai":"2026-12-07","buktiFile":null,"nim":"2310933004"}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengajuan izin berhasil dikirim"
+}
+--- KODE DIHARAPKAN: 200|201 ---
+   Izin tanggal 2026-12-07 tercatat atas nama: 2310933003

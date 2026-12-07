@@ -1,0 +1,17 @@
+ID        : BB-M4-13
+Waktu     : 2026-12-03 00:48:29
+Keterangan: Bukti PNG
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-16","tanggalSelesai":"2026-12-16","buktiFile":"data:image/png;base64,iVBORw0KGgoAAAANSU…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengajuan izin berhasil dikirim"
+}
+--- KODE DIHARAPKAN: 200|201 ---

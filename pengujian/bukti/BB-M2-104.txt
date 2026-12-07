@@ -1,0 +1,17 @@
+ID        : BB-M2-104
+Waktu     : 2026-12-03 00:41:58
+Keterangan: Rekap event yang tidak ada
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/rekap/99999
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Data rekap event tidak ditemukan atau Anda tidak memiliki akses."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

@@ -1,0 +1,20 @@
+ID        : BB-M4-09
+Waktu     : 2026-12-03 00:48:25
+Keterangan: Fasil mengajukan izin
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-04","tanggalSelesai":"2026-12-04","buktiFile":null}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya penghuni yang dapat mengajukan izin."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

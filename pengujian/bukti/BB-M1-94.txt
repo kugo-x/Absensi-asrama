@@ -1,0 +1,20 @@
+ID        : BB-M1-94
+Waktu     : 2026-12-03 00:36:57
+Keterangan: Password lama salah
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/change-password
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"2310933002","passwordLama":"salah123","passwordBaru":"rahasia123"}
+--- RESPONS ---
+HTTP 401
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 401,
+    "error": 401,
+    "messages": {
+        "error": "Password lama salah."
+    }
+}
+--- KODE DIHARAPKAN: 400|401 ---

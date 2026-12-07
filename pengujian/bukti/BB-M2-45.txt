@@ -1,0 +1,15 @@
+ID        : BB-M2-45
+Waktu     : 3/12/2026, 00.40.25
+Skenario  : UI — peta-gedung
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Buka menu "Gedung & Kamar"
+Klik tombol Edit pada "Asrama Putra B"
+Koordinat sebelum klik: -0.914900, 100.467000
+Klik pada peta (25% dari kiri, 30% dari atas)
+Koordinat sesudah klik: -0.914358, 100.465593
+--- HARAPAN ---
+Klik pada peta memindahkan titik dan mengubah koordinat gedung di form
+--- HASIL ---
+Berhasil: Koordinat di form berubah sesuai titik yang diklik
+Tangkapan layar: BB-M2-45.png

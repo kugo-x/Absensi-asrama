@@ -1,0 +1,13 @@
+ID        : BB-M4-24
+Waktu     : 2026-12-03 00:48:41
+Keterangan: Tanpa login
+--- PERMINTAAN ---
+GET http://localhost:8080/api/izin/bukti/izin_2310933002_20261203_3411e80d.pdf
+--- RESPONS ---
+HTTP 401
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 401,
+    "error": "Token login tidak valid atau sudah kedaluwarsa."
+}
+--- KODE DIHARAPKAN: 401 ---

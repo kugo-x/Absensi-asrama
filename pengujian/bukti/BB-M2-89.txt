@@ -1,0 +1,20 @@
+ID        : BB-M2-89
+Waktu     : 2026-12-03 00:41:46
+Keterangan: Fasil melakukan absen event
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/absen
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"idEvent":3,"latitude":-0.9150000,"longitude":100.4660000,"foto":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Presensi event hanya dapat dilakukan oleh akun Penghuni."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

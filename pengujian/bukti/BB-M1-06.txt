@@ -1,0 +1,19 @@
+ID        : BB-M1-06
+Waktu     : 2026-12-03 00:32:29
+Keterangan: Akun nonaktif
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"2310933008","password":"penghuni123"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Akun Anda dinonaktifkan. Silakan hubungi pengurus."
+    }
+}
+--- KODE DIHARAPKAN: 401|403 ---

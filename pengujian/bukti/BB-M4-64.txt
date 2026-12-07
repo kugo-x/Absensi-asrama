@@ -1,0 +1,141 @@
+ID        : BB-M4-64
+Waktu     : 2026-12-03 00:53:52
+Keterangan: Admin menyaring log berdasarkan entitas izin
+--- PERMINTAAN ---
+GET http://localhost:8080/api/log?entitas=izin&per=50
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "data": [
+        {
+            "id": 43,
+            "waktu": "2026-12-03 00:48:55",
+            "nim": "2310933004",
+            "nama": "Dani Kurniawan",
+            "peran": "penghuni",
+            "entitas": "izin",
+            "aksi": "Mengajukan izin",
+            "rute": "POST /api/izin",
+            "target": "NIM -",
+            "keterangan": "Pengajuan izin berhasil dikirim",
+            "status": "berhasil",
+            "kodeHttp": 201,
+            "data": {
+                "nim": "-",
+                "alasan": "Keperluan keluarga (uji)",
+                "sesi": null,
+                "tanggal": "2026-12-23",
+                "tanggalSelesai": "2026-12-23",
+                "buktiFile": null
+            },
+            "ip": "::1",
+            "agen": "curl/8.7.1"
+        },
+        {
+            "id": 41,
+            "waktu": "2026-12-03 00:48:51",
+            "nim": "2310933001",
+            "nama": "Ahmad Fauzi",
+            "peran": "penghuni",
+            "entitas": "izin",
+            "aksi": "Membatalkan izin",
+            "rute": "POST /api/izin/batal",
+            "target": "#99999",
+            "keterangan": "Pengajuan izin tidak ditemukan.",
+            "status": "gagal",
+            "kodeHttp": 404,
+            "data": {
+                "id": 99999
+            },
+            "ip": "::1",
+            "agen": "curl/8.7.1"
+        },
+        {
+            "id": 40,
+            "waktu": "2026-12-03 00:48:50",
+            "nim": "2310933002",
+            "nama": "Budi Santoso",
+            "peran": "penghuni",
+            "entitas": "izin",
+            "aksi": "Membatalkan izin",
+            "rute": "POST /api/izin/batal",
+            "target": "#9",
+            "keterangan": "Izin yang sudah diputuskan fasilitator tidak dapat dibatalkan.",
+            "status": "gagal",
+            "kodeHttp": 409,
+            "data": {
+                "id": 9
+            },
+            "ip": "::1",
+            "agen": "curl/8.7.1"
+        },
+        {
+            "id": 39,
+            "waktu": "2026-12-03 00:48:50",
+            "nim": "2310933001",
+            "nama": "Ahmad Fauzi",
+            "peran": "penghuni",
+            "entitas": "izin",
+            "aksi": "Membatalkan izin",
+            "rute": "POST /api/izin/batal",
+            "target": "#5",
+            "keterangan": "Izin yang sudah diputuskan fasilitator tidak dapat dibatalkan.",
+            "status": "gagal",
+            "kodeHttp": 409,
+            "data": {
+                "id": 5
+            },
+            "ip": "::1",
+            "agen": "curl/8.7.1"
+        },
+        {
+            "id": 38,
+            "waktu": "2026-12-03 00:48:49",
+            "nim": "2310933001",
+            "nama": "Ahmad Fauzi",
+            "peran": "penghuni",
+            "entitas": "izin",
+            "aksi": "Membatalkan izin",
+            "rute": "POST /api/izin/batal",
+            "target": "#6",
+            "keterangan": "Pengajuan izin dibatalkan",
+            "status": "berhasil",
+            "kodeHttp": 200,
+            "data": {
+                "id": 6
+            },
+            "ip": "::1",
+            "agen": "curl/8.7.1"
+        },
+        {
+            "id": 37,
+            "waktu": "2026-12-03 00:48:48",
+            "nim": "2310936001",
+            "nama": "Fitra Rahmad",
+            "peran": "fasil",
+            "entitas": "izin",
+            "aksi": "Membatalkan izin",
+            "rute": "POST /api/izin/batal",
+            "target": "#6",
+            "keterangan": "Hanya penghuni yang dapat membatalkan izin.",
+            "status": "gagal",
+            "kodeHttp": 403,
+            "data": {
+                "id": 6
+            },
+            "ip": "::1",
+            "agen": "curl/8.7.1"
+        },
+        {
+            "id": 36,
+            "waktu": "2026-12-03 00:48:48",
+            "nim": "2310933002",
+            "nama": "Budi Santoso",
+            "peran": "penghuni",
+            "entitas": "izin",
+            "aksi": "Membatalkan izin",
+            "rute"
+--- KODE DIHARAPKAN: 200 ---
+   Entitas dalam respons: izin

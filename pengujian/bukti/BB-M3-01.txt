@@ -1,0 +1,63 @@
+ID        : BB-M3-01
+Waktu     : 2026-12-03 01:06:22
+Keterangan: Admin melihat daftar sesi
+--- PERMINTAAN ---
+GET http://localhost:8080/api/sesi
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 1,
+        "nama": "Subuh",
+        "jamMulai": "04:00",
+        "jamSelesai": "06:00",
+        "aktif": true,
+        "berlakuSejak": "2026-12-03",
+        "idGedung": null,
+        "namaGedung": null,
+        "diaturOleh": null,
+        "namaPengatur": null
+    },
+    {
+        "id": 1000001,
+        "nama": "Malam",
+        "jamMulai": "18:00",
+        "jamSelesai": "20:30",
+        "aktif": true,
+        "berlakuSejak": "2026-12-03",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "diaturOleh": "2310936001",
+        "namaPengatur": "Fitra Rahmad",
+        "jadwalHari": []
+    },
+    {
+        "id": 1000002,
+        "nama": "Malam",
+        "jamMulai": "18:30",
+        "jamSelesai": "21:00",
+        "aktif": true,
+        "berlakuSejak": "2026-12-03",
+        "idGedung": 2,
+        "namaGedung": "Asrama Putra B",
+        "diaturOleh": "2310936002",
+        "namaPengatur": "Dimas Arjuna",
+        "jadwalHari": []
+    },
+    {
+        "id": 1000003,
+        "nama": "Malam",
+        "jamMulai": "19:00",
+        "jamSelesai": "21:30",
+        "aktif": true,
+        "berlakuSejak": "2026-12-03",
+        "idGedung": 3,
+        "namaGedung": "Asrama Putri A",
+        "diaturOleh": "2310936003",
+        "namaPengatur": "Sari Dewi Putri",
+        "jadwalHari": []
+    }
+]
+--- KODE DIHARAPKAN: 200 ---

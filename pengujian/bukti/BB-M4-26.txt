@@ -1,0 +1,17 @@
+ID        : BB-M4-26
+Waktu     : 2026-12-03 00:48:42
+Keterangan: Berkas tidak ada
+--- PERMINTAAN ---
+GET http://localhost:8080/api/izin/bukti/izin_tidak_ada.pdf
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Bukti izin tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

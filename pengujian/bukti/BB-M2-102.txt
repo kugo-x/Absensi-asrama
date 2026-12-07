@@ -1,0 +1,17 @@
+ID        : BB-M2-102
+Waktu     : 2026-12-03 00:41:56
+Keterangan: Fasil gedung lain melihat rekap event gedung A (kepemilikan)
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event/rekap/3
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAy…
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Data rekap event tidak ditemukan atau Anda tidak memiliki akses."
+    }
+}
+--- KODE DIHARAPKAN: 403|404 ---

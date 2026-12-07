@@ -1,0 +1,79 @@
+ID        : BB-M4-44
+Waktu     : 2026-12-03 00:48:54
+Keterangan: Penghuni hanya melihat izinnya sendiri
+--- PERMINTAAN ---
+GET http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 8,
+        "nim": "2310933001",
+        "namaPenghuni": "Ahmad Fauzi",
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "nimApprover": null,
+        "namaApprover": null,
+        "alasan": "Praktikum lapangan",
+        "statusPersetujuan": "Pending",
+        "fileBukti": "",
+        "tanggal": "2026-12-13",
+        "tanggalSelesai": "2026-12-13",
+        "sesi": null,
+        "hariBerulang": null,
+        "catatanApprover": "",
+        "tanggalApproval": "",
+        "diputuskanPada": "",
+        "diajukanPada": "2026-12-03 00:48:20",
+        "idIzinSebelumnya": null,
+        "catatanSebelumnya": ""
+    },
+    {
+        "id": 7,
+        "nim": "2310933001",
+        "namaPenghuni": "Ahmad Fauzi",
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "nimApprover": null,
+        "namaApprover": null,
+        "alasan": "Praktikum lapangan",
+        "statusPersetujuan": "Pending",
+        "fileBukti": "",
+        "tanggal": "2026-12-11",
+        "tanggalSelesai": "2026-12-11",
+        "sesi": null,
+        "hariBerulang": null,
+        "catatanApprover": "",
+        "tanggalApproval": "",
+        "diputuskanPada": "",
+        "diajukanPada": "2026-12-03 00:48:20",
+        "idIzinSebelumnya": null,
+        "catatanSebelumnya": ""
+    },
+    {
+        "id": 5,
+        "nim": "2310933001",
+        "namaPenghuni": "Ahmad Fauzi",
+        "nomorKamar": "101-PA",
+        "namaGedung": "Asrama Putra A",
+        "nimApprover": "2310936001",
+        "namaApprover": "Fitra Rahmad",
+        "alasan": "Keperluan keluarga (uji)",
+        "statusPersetujuan": "Disetujui",
+        "fileBukti": "",
+        "tanggal": "2026-12-04",
+        "tanggalSelesai": "2026-12-05",
+        "sesi": null,
+        "hariBerulang": null,
+        "catatanApprover": "Semoga lekas selesai",
+        "tanggalApproval": "2026-12-03",
+        "diputuskanPada": "2026-12-03 00:48:45",
+        "diajukanPada": "2026-12-03 00:48:19",
+        "idIzinSebelumnya": null,
+        "catatanSebelumnya": ""
+    }
+]
+--- KODE DIHARAPKAN: 200 ---
+   NIM dalam respons: 2310933001

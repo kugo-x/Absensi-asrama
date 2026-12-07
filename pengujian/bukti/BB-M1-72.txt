@@ -1,0 +1,31 @@
+ID        : BB-M1-72
+Waktu     : 2026-12-03 00:36:34
+Keterangan: Respons login tidak memuat password/hash
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"2310933001","password":"penghuni123"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Login berhasil",
+    "token": "eyJuaW0iOiIyMzEwOTMzMDAxIiwicm9sZSI6InBlbmdodW5pIiwiZXhwIjoxNzk2ODM3Nzk0fQ.6bf9a299eee5c0194e44cbdfc00002cb3f44bce44c228dcf55d178f39d942aab",
+    "data": {
+        "nim": "2310933001",
+        "nama": "Ahmad Fauzi",
+        "email": "ahmad.fauzi@student.unand.ac.id",
+        "noHp": "08123456789",
+        "asal": "Padang",
+        "role": "penghuni",
+        "nomorKamar": "101-PA",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggalMasuk": "2026-12-03",
+        "fotoProfil": ""
+    }
+}
+--- KODE DIHARAPKAN: 200 ---
+   respons login bersih dari password/hash

@@ -1,0 +1,20 @@
+ID        : BB-M3-06
+Waktu     : 2026-12-03 01:06:25
+Keterangan: Fasil mengubah sesi global
+--- PERMINTAAN ---
+POST http://localhost:8080/api/sesi
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"sesi":[{"id":1,"nama":"Subuh","jamMulai":"00:00","jamSelesai":"23:59","aktif":true}]}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya admin yang dapat mengatur sesi presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

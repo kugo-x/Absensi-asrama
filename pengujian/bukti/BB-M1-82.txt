@@ -1,0 +1,20 @@
+ID        : BB-M1-82
+Waktu     : 2026-12-03 00:36:45
+Keterangan: NIM berformat salah (spasi)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"24 1093","nama":"NIM Berspasi","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "NIM hanya boleh berisi huruf dan angka tanpa spasi (maksimal 20 karakter)."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

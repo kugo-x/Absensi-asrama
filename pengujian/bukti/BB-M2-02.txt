@@ -1,0 +1,108 @@
+ID        : BB-M2-02
+Waktu     : 2026-12-03 00:39:34
+Keterangan: Admin melihat daftar kamar
+--- PERMINTAAN ---
+GET http://localhost:8080/api/kamar
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "nomorKamar": "001-PA",
+        "lantai": 1,
+        "kapasitas": 1,
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "penghuniCount": 1
+    },
+    {
+        "nomorKamar": "001-PtA",
+        "lantai": 1,
+        "kapasitas": 1,
+        "idGedung": 3,
+        "namaGedung": "Asrama Putri A",
+        "penghuniCount": 1
+    },
+    {
+        "nomorKamar": "101-PA",
+        "lantai": 1,
+        "kapasitas": 2,
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "penghuniCount": 2
+    },
+    {
+        "nomorKamar": "101-PB",
+        "lantai": 1,
+        "kapasitas": 3,
+        "idGedung": 2,
+        "namaGedung": "Asrama Putra B",
+        "penghuniCount": 3
+    },
+    {
+        "nomorKamar": "101-PtA",
+        "lantai": 1,
+        "kapasitas": 3,
+        "idGedung": 3,
+        "namaGedung": "Asrama Putri A",
+        "penghuniCount": 2
+    },
+    {
+        "nomorKamar": "102-PA",
+        "lantai": 1,
+        "kapasitas": 2,
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "penghuniCount": 1
+    },
+    {
+        "nomorKamar": "102-PB",
+        "lantai": 1,
+        "kapasitas": 2,
+        "idGedung": 2,
+        "namaGedung": "Asrama Putra B",
+        "penghuniCount": 0
+    },
+    {
+        "nomorKamar": "102-PtA",
+        "lantai": 1,
+        "kapasitas": 2,
+        "idGedung": 3,
+        "namaGedung": "Asrama Putri A",
+        "penghuniCount": 1
+    },
+    {
+        "nomorKamar": "103-PA",
+        "lantai": 1,
+        "kapasitas": 2,
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "penghuniCount": 0
+    },
+    {
+        "nomorKamar": "201-PA",
+        "lantai": 2,
+        "kapasitas": 2,
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "penghuniCount": 1
+    },
+    {
+        "nomorKamar": "201-PtA",
+        "lantai": 2,
+        "kapasitas": 2,
+        "idGedung": 3,
+        "namaGedung": "Asrama Putri A",
+        "penghuniCount": 1
+    },
+    {
+        "nomorKamar": "202-PA",
+        "lantai": 2,
+        "kapasitas": 2,
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "penghuniCount": 0
+    }
+]
+--- KODE DIHARAPKAN: 200 ---

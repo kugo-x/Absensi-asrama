@@ -1,0 +1,20 @@
+ID        : BB-M4-17
+Waktu     : 2026-12-03 00:48:37
+Keterangan: Bukti GIF
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"-","alasan":"Keperluan keluarga (uji)","sesi":null,"tanggal":"2026-12-20","tanggalSelesai":"2026-12-20","buktiFile":"data:image/gif;base64,R0lGODdhQAFAAdUAAA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Berkas bukti harus PDF, JPG, atau PNG dengan ukuran maksimal 2 MB."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

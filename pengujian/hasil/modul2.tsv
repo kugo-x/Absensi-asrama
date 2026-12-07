@@ -1,0 +1,107 @@
+BB-M2-01	200	200	Berhasil	
+BB-M2-02	200	200	Berhasil	
+BB-M2-03	200	200	Berhasil	Data gedung berhasil diperbarui
+BB-M2-04	400	400	Berhasil	Koordinat tidak valid.
+BB-M2-05	400	400	Berhasil	Radius geofence minimal 1 meter.
+BB-M2-06	200	200	Berhasil	Data gedung berhasil diperbarui
+BB-M2-07	400	400	Berhasil	Radius geofence minimal 1 meter.
+BB-M2-08	403	403	Berhasil	Hanya Admin yang dapat mengubah data gedung.
+BB-M2-09	403	403	Berhasil	Hanya Admin yang dapat mengubah data gedung.
+BB-M2-10	200	200	Berhasil	PJ gedung berhasil diperbarui
+BB-M2-11	400	400	Berhasil	PJ gedung harus akun fasil yang aktif.
+BB-M2-12	400	400	Berhasil	PJ gedung harus akun fasil yang aktif.
+BB-M2-13	403	403	Berhasil	Hanya Admin yang dapat menetapkan PJ gedung.
+BB-M2-14	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M2-15	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M2-16	400|409	400	Berhasil	Kamar 103-PA sudah penuh.
+BB-M2-17	400|409	409	Berhasil	Calon Penghuni 1 masih menempati kamar 103-PA. Keluarkan dulu dari kamar tersebut, lalu tempatkan di kamar baru lewat menu Gedung & Kamar.
+BB-M2-18	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M2-19	200	200	Berhasil	Data penghuni berhasil diperbarui
+BB-M2-20	400|404	400	Berhasil	Kamar tidak ditemukan.
+BB-M2-21	403	403	Berhasil	Hanya admin yang dapat mengubah data penghuni.
+BB-M2-22	200|201	201	Berhasil	Gedung berhasil ditambahkan.
+BB-M2-23	400	400	Berhasil	Nama gedung wajib diisi.
+BB-M2-24	400	400	Berhasil	Pilih jenis gedung: asrama putra atau asrama putri.
+BB-M2-25	403	403	Berhasil	Hanya Admin yang dapat menambah gedung.
+BB-M2-26	200	200	Berhasil	Data gedung berhasil diperbarui
+BB-M2-27	400|409	400	Berhasil	Gedung "Asrama Putra A" tidak dapat dihapus karena masih memiliki 6 kamar. Hapus atau pindahkan kamar terlebih dahulu.
+BB-M2-28	400|409	400	Berhasil	Gedung "Gedung Uji Diubah" tidak dapat dihapus karena masih memiliki 1 kamar. Hapus atau pindahkan kamar terlebih dahulu.
+BB-M2-29	403	403	Berhasil	Hanya Admin yang dapat menghapus gedung.
+BB-M2-30	200	200	Berhasil	Gedung berhasil dihapus.
+BB-M2-31	404	404	Berhasil	Gedung tidak ditemukan.
+BB-M2-32	200|201	201	Berhasil	Kamar 301-PA berhasil ditambahkan.
+BB-M2-33	400|409	400	Berhasil	Nomor kamar 301-PA sudah digunakan.
+BB-M2-34	400	400	Berhasil	Kapasitas minimal 1 orang.
+BB-M2-35	200|201	201	Berhasil	Kamar 303-PA berhasil ditambahkan.
+BB-M2-36	400	400	Berhasil	Lantai minimal 1.
+BB-M2-37	400	400	Berhasil	Nomor kamar wajib diisi.
+BB-M2-38	400|404	400	Berhasil	Gedung tidak valid atau tidak ditemukan.
+BB-M2-39	403	403	Berhasil	Hanya Admin yang dapat menambah kamar.
+BB-M2-40	200	200	Berhasil	Data kamar 301-PA berhasil diperbarui.
+BB-M2-41	400|409	400	Berhasil	Kapasitas (1) tidak boleh lebih kecil dari jumlah penghuni aktif saat ini (2). Pindahkan penghuni terlebih dahulu.
+BB-M2-42	200	200	Berhasil	Kamar 303-PA berhasil dihapus.
+BB-M2-43	400|409	400	Berhasil	Kamar 101-PA tidak dapat dihapus karena masih ditempati 2 penghuni aktif. Pindahkan penghuni terlebih dahulu.
+BB-M2-44	403	403	Berhasil	Hanya Admin yang dapat menghapus kamar.
+BB-M2-45	Klik pada peta memindahkan titik dan mengubah koordinat gedung di form	UI	Berhasil	Koordinat di form berubah sesuai titik yang diklik
+BB-M2-46	Klik pada peta menentukan titik lokasi event di form	UI	Berhasil	Koordinat lokasi event di form berubah sesuai titik yang diklik
+BB-M2-47	200|201	201	Berhasil	Event berhasil dibuat.
+BB-M2-48	200|201	201	Berhasil	Event berhasil dibuat.
+BB-M2-49	400	400	Berhasil	Foto sampul harus gambar JPG, PNG, atau WEBP dengan ukuran maksimal 3 MB.
+BB-M2-50	400	400	Berhasil	Jam selesai event harus setelah jam mulai.
+BB-M2-51	400	400	Berhasil	Jam selesai event harus setelah jam mulai.
+BB-M2-52	200|201	201	Berhasil	Event berhasil dibuat.
+BB-M2-53	400	400	Berhasil	Judul, tanggal, jam mulai, jam selesai, dan nama lokasi wajib diisi.
+BB-M2-54	400	400	Berhasil	Judul, tanggal, jam mulai, jam selesai, dan nama lokasi wajib diisi.
+BB-M2-55	200|201|403	201	Berhasil	Event berhasil dibuat.
+BB-M2-56	403	403	Berhasil	Hanya Admin dan Fasil yang dapat membuat event.
+BB-M2-57	200	200	Berhasil	Event berhasil diperbarui.
+BB-M2-58	403	403	Berhasil	Anda hanya dapat mengedit event gedung binaan Anda.
+BB-M2-59	200	200	Berhasil	(bukan JSON)
+BB-M2-60	404	404	Berhasil	Can't find a route for 'GET: api/.env'.
+BB-M2-61	403	403	Berhasil	Anda hanya dapat menghapus event gedung binaan Anda.
+BB-M2-62	200	200	Berhasil	Event berhasil dihapus.
+BB-M2-63	200|201	201	Berhasil	Pengumuman berhasil dikirim.
+BB-M2-64	200|201	201	Berhasil	Pengumuman berhasil dikirim.
+BB-M2-65	403	403	Berhasil	Hanya admin dan fasil yang dapat membuat pengumuman.
+BB-M2-66	400	400	Berhasil	Judul pengumuman wajib diisi (3–150 karakter).
+BB-M2-67	400	400	Berhasil	Judul pengumuman wajib diisi (3–150 karakter).
+BB-M2-68	200|201	201	Berhasil	Pengumuman berhasil dikirim.
+BB-M2-69	400	400	Berhasil	Tanggal berlaku tidak boleh sebelum hari ini.
+BB-M2-70	403	403	Berhasil	Anda hanya dapat mengubah pengumuman yang Anda buat.
+BB-M2-71	200	200	Berhasil	Pengumuman berhasil diperbarui.
+BB-M2-72	403	403	Berhasil	Akses ditolak.
+BB-M2-73	200	200	Berhasil	Pengumuman berhasil dihapus.
+BB-M2-74	200	200	Berhasil	Pengumuman berhasil diperbarui.
+BB-M2-75	200	200	Berhasil	
+BB-M2-76	200	200	Berhasil	
+BB-M2-77	200	200	Berhasil	
+BB-M2-78	400|403	400	Berhasil	Anda berada di luar radius lokasi event (101 m dari titik pusat, maksimal 100 m). Kurang mendekat sekitar 1 meter.
+BB-M2-79	200	200	Berhasil	Presensi event berhasil dicatat. Foto menunggu validasi fasil.
+BB-M2-80	400|409	400	Berhasil	Anda sudah melakukan presensi untuk event ini.
+BB-M2-81	400	400	Berhasil	Foto wajah selfie wajib diambil untuk absensi event.
+BB-M2-82	400	400	Berhasil	Format foto tidak valid atau gagal diproses.
+BB-M2-83	400	400	Berhasil	Lokasi GPS tidak terbaca. Pastikan izin lokasi perangkat telah diaktifkan.
+BB-M2-84	403	403	Berhasil	Event ini khusus untuk penghuni gedung terkait.
+BB-M2-85	400|403	400	Berhasil	Event belum dimulai (tanggal: 2026-12-04).
+BB-M2-86	400|403	400	Berhasil	Presensi telah ditutup karena event telah selesai (pukul 00:01 WIB).
+BB-M2-87	404	404	Berhasil	Event tidak ditemukan.
+BB-M2-88	200	200	Berhasil	Presensi event berhasil dicatat. Foto menunggu validasi fasil.
+BB-M2-89	403	403	Berhasil	Presensi event hanya dapat dilakukan oleh akun Penghuni.
+BB-M2-90	200	200	Berhasil	
+BB-M2-91	400	400	Berhasil	Catatan wajib diisi saat menolak foto.
+BB-M2-92	400	400	Berhasil	ID presensi event dan status validasi (Diterima/Ditolak) wajib diisi.
+BB-M2-93	403	403	Berhasil	Hanya fasil PJ gedung penghuni ini yang dapat memvalidasi foto.
+BB-M2-94	403	403	Berhasil	Hanya fasil yang dapat memvalidasi foto event.
+BB-M2-95	200	200	Berhasil	Foto ditolak, kehadiran event dicatat Tidak Hadir
+BB-M2-96	200	200	Berhasil	Foto absen event diterima
+BB-M2-97	400|409	409	Berhasil	Foto absen event ini sudah divalidasi.
+BB-M2-98	200	200	Berhasil	(bukan JSON)
+BB-M2-99	404	404	Berhasil	Can't find a route for 'GET: api/.env'.
+BB-M2-100	200	200	Berhasil	
+BB-M2-101	200	200	Berhasil	
+BB-M2-102	403|404	404	Berhasil	Data rekap event tidak ditemukan atau Anda tidak memiliki akses.
+BB-M2-103	403	403	Berhasil	Hanya admin dan fasil yang dapat melihat rekap event.
+BB-M2-104	404	404	Berhasil	Data rekap event tidak ditemukan atau Anda tidak memiliki akses.
+BB-M2-105	Peserta aktif (6) dicatat Tidak Hadir	6 baris Tidak Hadir	Berhasil	[2026-12-03 00:41:59] Pengecekan event selesai per 2026-12-03 00:41:59 Event diproses : 2 Alpa dicatat   : 6 
+BB-M2-106	Tidak ada baris ganda (tetap 6)	6 baris	Berhasil	[2026-12-03 00:42:00] Pengecekan event selesai per 2026-12-03 00:42:00 Event diproses : 2 Alpa dicatat   : 0 
+BB-M2-107	Event yang belum selesai tidak ditandai	2 baris (hanya absen asli)	Berhasil	event berlangsung tidak tersentuh

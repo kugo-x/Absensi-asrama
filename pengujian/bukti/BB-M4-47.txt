@@ -1,0 +1,12 @@
+ID        : BB-M4-47
+Waktu     : 3/12/2026, 00.50.23
+Skenario  : UI — admin-dashboard
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Ubin dashboard: Kam, 3 Des 2026 Administrator Asrama Pengelola Asrama Mahasiswa · Universitas Andalas Kehadiran 78% 30 hari terakhir Penghuni 9 1 nonaktif Gedung 4 4 ber-PJ Fasilitator 4 aktif Hunian 54% 13/24 tempat Presensi Hari Ini · Seluruh Asrama Tidak ada sesi yang seda
+Angka "Penghuni" di dashboard: 9; DB penghuni aktif: 9
+--- HARAPAN ---
+Dashboard statistik admin tampil dan angkanya sesuai data
+--- HASIL ---
+Berhasil: Dashboard tampil; jumlah penghuni 9 sesuai DB
+Tangkapan layar: BB-M4-47.png

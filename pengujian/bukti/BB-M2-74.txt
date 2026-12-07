@@ -1,0 +1,17 @@
+ID        : BB-M2-74
+Waktu     : 2026-12-03 00:41:32
+Keterangan: Admin mengubah pengumuman
+--- PERMINTAAN ---
+POST http://localhost:8080/api/pengumuman/update
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":1,"judul":"Pengumuman Admin Diubah","isi":"Isi pengumuman uji","penting":true,"tipe":"seluruh","idGedung":null,"berlakuSampai":null}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Pengumuman berhasil diperbarui."
+}
+--- KODE DIHARAPKAN: 200 ---

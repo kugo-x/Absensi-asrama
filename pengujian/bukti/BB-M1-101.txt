@@ -1,0 +1,30 @@
+ID        : BB-M1-101
+Waktu     : 2026-12-03 00:37:05
+Keterangan: Login dengan password bawaan setelah reset
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"2310933002","password":"penghuni123"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Login berhasil",
+    "token": "eyJuaW0iOiIyMzEwOTMzMDAyIiwicm9sZSI6InBlbmdodW5pIiwiZXhwIjoxNzk2ODM3ODI1fQ.33c3937ca80591f82dccad0157622a942a895792bd56431225e6f9b0b1351ddf",
+    "data": {
+        "nim": "2310933002",
+        "nama": "Budi Santoso",
+        "email": "budi.santoso@student.unand.ac.id",
+        "noHp": "08987654321",
+        "asal": "Bukittinggi",
+        "role": "penghuni",
+        "nomorKamar": "101-PA",
+        "idGedung": 1,
+        "namaGedung": "Asrama Putra A",
+        "tanggalMasuk": "2026-12-03",
+        "fotoProfil": ""
+    }
+}
+--- KODE DIHARAPKAN: 200 ---

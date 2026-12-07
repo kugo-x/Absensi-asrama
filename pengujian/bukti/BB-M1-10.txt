@@ -1,0 +1,11 @@
+ID        : BB-M1-10
+Waktu     : 3/12/2026, 00.32.45
+Skenario  : UI — login-admin
+--- LANGKAH & PENGAMATAN ---
+Buka http://localhost:5173, isi NIM "admin" dan kata sandi, tekan Enter
+Menu tampil: Dashboard, Data Penghuni, Gedung & Kamar, Event Asrama, Pengumuman, Presensi & Izin, Sesi & Hari Libur, Laporan Rekap, Log Aktivitas
+--- HARAPAN ---
+Masuk ke halaman Admin (menu Data Penghuni, Log Aktivitas)
+--- HASIL ---
+Berhasil: Halaman Admin tampil dengan menu khusus admin
+Tangkapan layar: BB-M1-10.png

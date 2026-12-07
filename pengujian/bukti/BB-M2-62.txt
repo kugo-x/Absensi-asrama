@@ -1,0 +1,17 @@
+ID        : BB-M2-62
+Waktu     : 2026-12-03 00:41:21
+Keterangan: Fasil menghapus event miliknya
+--- PERMINTAAN ---
+POST http://localhost:8080/api/event/delete
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":5}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Event berhasil dihapus."
+}
+--- KODE DIHARAPKAN: 200 ---

@@ -1,0 +1,19 @@
+ID        : BB-M1-04
+Waktu     : 2026-12-03 00:32:27
+Keterangan: Password salah
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/login
+Content-Type: application/json
+
+{"nim":"2310933001","password":"salah123"}
+--- RESPONS ---
+HTTP 401
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 401,
+    "error": 401,
+    "messages": {
+        "error": "Password yang Anda masukkan salah."
+    }
+}
+--- KODE DIHARAPKAN: 401|403|404 ---

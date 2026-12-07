@@ -1,0 +1,14 @@
+ID        : BB-M4-50
+Waktu     : 3/12/2026, 00.51.02
+Skenario  : UI — filter-sesi
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai admin
+Buka menu "Laporan Rekap"
+Pilih filter sesi "Subuh"
+Klik "CSV" pada "Presensi Detail" → berkas presensi-detail-subuh-2026-12-01_2026-12-03.csv (1005 byte)
+Baris sesi Subuh: 8; baris sesi Malam: 0
+--- HARAPAN ---
+Laporan Presensi Detail hanya memuat sesi Subuh
+--- HASIL ---
+Berhasil: 8 baris, semuanya sesi Subuh
+Tangkapan layar: BB-M4-50.png

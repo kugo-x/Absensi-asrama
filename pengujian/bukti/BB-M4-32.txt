@@ -1,0 +1,20 @@
+ID        : BB-M4-32
+Waktu     : 2026-12-03 00:48:46
+Keterangan: Memutuskan ulang izin yang sudah diputuskan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/izin/status
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"id":5,"status":"Ditolak","approverNim":"-","catatan":"berubah pikiran"}
+--- RESPONS ---
+HTTP 409
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 409,
+    "error": 409,
+    "messages": {
+        "error": "Pengajuan izin ini sudah diputuskan."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

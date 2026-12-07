@@ -1,0 +1,20 @@
+ID        : BB-M3-34
+Waktu     : 2026-12-03 01:06:42
+Keterangan: BVA teks alasan 2 karakter
+--- PERMINTAAN ---
+POST http://localhost:8080/api/template-alasan
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"daftar":[{"status":"Ditolak","teks":"ab"}]}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "Teks template harus 3–200 karakter."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---

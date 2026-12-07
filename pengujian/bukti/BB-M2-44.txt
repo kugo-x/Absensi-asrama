@@ -1,0 +1,20 @@
+ID        : BB-M2-44
+Waktu     : 2026-12-03 00:40:13
+Keterangan: Fasil menghapus kamar
+--- PERMINTAAN ---
+POST http://localhost:8080/api/kamar/delete
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+Content-Type: application/json
+
+{"nomorKamar":"301-PA"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya Admin yang dapat menghapus kamar."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

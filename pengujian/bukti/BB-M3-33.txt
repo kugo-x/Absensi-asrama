@@ -1,0 +1,17 @@
+ID        : BB-M3-33
+Waktu     : 2026-12-03 01:06:41
+Keterangan: Admin menyimpan template alasan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/template-alasan
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"daftar":[{"status":"Diterima","teks":"Wajah jelas"},{"status":"Ditolak","teks":"Wajah buram"}]}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Template alasan berhasil disimpan"
+}
+--- KODE DIHARAPKAN: 200 ---

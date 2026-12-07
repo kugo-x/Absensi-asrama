@@ -1,0 +1,34 @@
+ID        : BB-M2-77
+Waktu     : 2026-12-03 00:41:34
+Keterangan: Penghuni Putra B melihat event (event gedung A tidak tampil)
+--- PERMINTAAN ---
+GET http://localhost:8080/api/event
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDA1…
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+[
+    {
+        "id": 1,
+        "judul": "Gotong Royong & Kerja Bakti Asrama",
+        "deskripsi": "Kegiatan gotong royong membersihkan pekarangan dan selokan lingkungan asrama mahasiswa.",
+        "tipe": "seluruh",
+        "idGedung": null,
+        "namaGedung": null,
+        "tanggal": "2026-12-05",
+        "jamMulai": "08:00",
+        "jamSelesai": "11:00",
+        "lokasi": "Lapangan Depan Asrama Unand",
+        "latitude": -0.914488,
+        "longitude": 100.466542,
+        "radiusMeter": 80,
+        "fotoSampul": null,
+        "createdBy": "admin",
+        "namaPembuat": "Administrator Asrama",
+        "dibuatPada": "2026-12-03 00:39",
+        "statusKehadiran": "Belum Absen",
+        "presensiSaya": null
+    }
+]
+--- KODE DIHARAPKAN: 200 ---
+   Judul diterima: Gotong Royong & Kerja Bakti Asrama

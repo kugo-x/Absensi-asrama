@@ -1,0 +1,20 @@
+ID        : BB-M1-79
+Waktu     : 2026-12-03 00:36:42
+Keterangan: NIM duplikat
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2410930001","nama":"Duplikat","jenisKelamin":"L"}
+--- RESPONS ---
+HTTP 409
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 409,
+    "error": 409,
+    "messages": {
+        "error": "User dengan NIM tersebut sudah terdaftar."
+    }
+}
+--- KODE DIHARAPKAN: 400|409 ---

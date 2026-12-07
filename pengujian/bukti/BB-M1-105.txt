@@ -1,0 +1,20 @@
+ID        : BB-M1-105
+Waktu     : 2026-12-03 00:37:09
+Keterangan: Reset NIM tidak terdaftar
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni/reset-password
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"0000000000","adminNim":"admin","adminPassword":"admin123"}
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 404,
+    "error": 404,
+    "messages": {
+        "error": "Penghuni tidak ditemukan."
+    }
+}
+--- KODE DIHARAPKAN: 404 ---

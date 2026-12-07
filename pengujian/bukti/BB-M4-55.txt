@@ -1,0 +1,12 @@
+ID        : BB-M4-55
+Waktu     : 3/12/2026, 00.53.09
+Skenario  : UI — notif-keputusan
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310933001
+Buka panel notifikasi (ikon lonceng)
+Notifikasi keputusan: Izin Anda disetujui 3 mnt lalu 4–5 Des 2026 · Seharian — Keperluan keluarga (uji). Catatan: Semoga lekas selesai
+--- HARAPAN ---
+Penghuni mendapat notifikasi keputusan izin
+--- HASIL ---
+Berhasil: Notifikasi "Izin Anda disetujui" tampil
+Tangkapan layar: BB-M4-55.png

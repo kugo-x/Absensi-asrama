@@ -1,0 +1,15 @@
+ID        : BB-M2-46
+Waktu     : 3/12/2026, 00.41.07
+Skenario  : UI — peta-event
+--- LANGKAH & PENGAMATAN ---
+Masuk sebagai 2310936001
+Buka menu "Event Gedung"
+Klik "Buat Event"
+Koordinat sebelum klik: -0.914488, 100.466542
+Klik pada peta (25% dari kiri, 30% dari atas)
+Koordinat sesudah klik: -0.913920, 100.464875
+--- HARAPAN ---
+Klik pada peta menentukan titik lokasi event di form
+--- HASIL ---
+Berhasil: Koordinat lokasi event di form berubah sesuai titik yang diklik
+Tangkapan layar: BB-M2-46.png

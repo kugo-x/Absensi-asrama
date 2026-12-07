@@ -1,0 +1,4 @@
+ID: BB-E-04
+E1-4 Sesi Subuh ditutup, lalu: php spark presensi:tandai-alpa --tanggal=2026-12-03
+Keluaran: | Malam · Asrama Putri A | belum ditutup (21:30) | 0           | 0    | 0                  | 0         | +------------------------+-----------------------+-------------+------+--------------------+-----------+  Sesi diproses: 0, baris dibuat: 0 
+Baris presensi Subuh 2600000001: (tidak ada baris)

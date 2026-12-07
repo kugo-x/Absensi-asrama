@@ -1,0 +1,17 @@
+ID        : BB-M1-78
+Waktu     : 2026-12-03 00:36:41
+Keterangan: Tambah penghuni valid (tanpa kamar)
+--- PERMINTAAN ---
+POST http://localhost:8080/api/penghuni
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"nim":"2410930001","nama":"Penghuni Uji Baru","jenisKelamin":"L","email":"baru@student.unand.ac.id","noHp":"0812","asal":"Solok"}
+--- RESPONS ---
+HTTP 201
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Penghuni berhasil ditambahkan"
+}
+--- KODE DIHARAPKAN: 200|201 ---

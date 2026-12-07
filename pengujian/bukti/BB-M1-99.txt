@@ -1,0 +1,21 @@
+ID        : BB-M1-99
+Waktu     : 2026-12-03 00:37:02
+Keterangan: Mengganti password orang lain lewat body nim
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/change-password
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAy…
+Content-Type: application/json
+
+{"nim":"2310933001","passwordLama":"penghuni123","passwordBaru":"dibajak123"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Akses akun tidak valid."
+    }
+}
+--- KODE DIHARAPKAN: 400|401|403 ---
+   password 2310933001 TIDAK berubah

@@ -1,0 +1,77 @@
+ID        : BB-M3-99
+Waktu     : 2026-12-03 01:10:40
+Keterangan: Path traversal
+--- PERMINTAAN ---
+GET http://localhost:8080/api/presensi/foto/..%2F..%2F.env
+Authorization: Bearer eyJuaW0iOiIyMzEwOTM2MDAx…
+--- RESPONS ---
+HTTP 404
+Content-Type: application/json; charset=UTF-8
+{
+    "title": "CodeIgniter\\Exceptions\\PageNotFoundException",
+    "type": "CodeIgniter\\Exceptions\\PageNotFoundException",
+    "code": 404,
+    "message": "Can't find a route for 'GET: api/.env'.",
+    "file": "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+    "line": 1024,
+    "trace": [
+        {
+            "file": "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+            "line": 1024,
+            "function": "forPageNotFound",
+            "class": "CodeIgniter\\Exceptions\\PageNotFoundException",
+            "type": "::",
+            "args": [
+                "Can't find a route for 'GET: api/.env'."
+            ]
+        },
+        {
+            "file": "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+            "line": 369,
+            "function": "display404errors",
+            "class": "CodeIgniter\\CodeIgniter",
+            "type": "->",
+            "args": [
+                {
+                    "message": "Can't find a route for 'GET: api/.env'.",
+                    "string": "",
+                    "code": 404,
+                    "file": "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\vendor\\codeigniter4\\framework\\system\\Router\\Router.php",
+                    "line": 237,
+                    "trace": [
+                        {
+                            "file": "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+                            "line": 852,
+                            "function": "handle",
+                            "class": "CodeIgniter\\Router\\Router",
+                            "type": "->",
+                            "args": [
+                                "api/.env"
+                            ]
+                        },
+                        {
+                            "file": "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\vendor\\codeigniter4\\framework\\system\\CodeIgniter.php",
+                            "line": 464,
+                            "function": "tryToRouteIt",
+                            "class": "CodeIgniter\\CodeIgniter",
+                            "type": "->",
+                            "args": [
+                                {
+                                    "defaultNamespace": "App\\Controllers\\",
+                                    "defaultController": "Home",
+                                    "defaultMethod": "index",
+                                    "defaultPlaceholder": "any",
+                                    "translateURIDashes": false,
+                                    "autoRoute": false,
+                                    "override404": null,
+                                    "routeFiles": [
+                                        "C:\\Users\\R O G\\AppData\\Local\\Temp\\claude\\b91db45267a1890b\\cbf14278-6ded-455d-8f45-d805f882cfb1\\scratchpad\\backend_bb\\app\\Config\\Routes.php"
+                                    ],
+                                    "placeholders": {
+                                        "any": ".*",
+                                        "segment": "[^/]+",
+                                        "alphanum": "[a-zA-Z0-9]+",
+                                        "num": "[0-9]+",
+                                        "alpha": "[a-zA-Z]+",
+                                        "hash": 
+--- KODE DIHARAPKAN: 404 ---

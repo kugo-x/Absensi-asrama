@@ -1,0 +1,20 @@
+ID        : BB-E-08
+Waktu     : 2026-12-03 00:54:07
+Keterangan: E2-3 Presensi memakai token lama setelah dinonaktifkan
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi
+Authorization: Bearer eyJuaW0iOiIyNjAwMDAwMDAy…
+Content-Type: application/json
+
+{"sesi":"Subuh","tanggal":"2026-12-03","latitude":-0.9144880,"longitude":100.4665420,"akurasi":10,"fotoWajah":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Akun tidak aktif."
+    }
+}
+--- KODE DIHARAPKAN: 401|403 ---

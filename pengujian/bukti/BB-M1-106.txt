@@ -1,0 +1,17 @@
+ID        : BB-M1-106
+Waktu     : 2026-12-03 00:37:13
+Keterangan: Foto JPEG valid
+--- PERMINTAAN ---
+POST http://localhost:8080/api/auth/profile-photo
+Authorization: Bearer eyJuaW0iOiIyMzEwOTMzMDAx…
+Content-Type: application/json
+
+{"nim":"2310933001","fotoProfil":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA…[base64 dipotong]"}
+--- RESPONS ---
+HTTP 200
+Content-Type: application/json; charset=UTF-8
+{
+    "status": "success",
+    "message": "Foto profil berhasil diperbarui."
+}
+--- KODE DIHARAPKAN: 200 ---

@@ -1,0 +1,20 @@
+ID        : BB-M3-77
+Waktu     : 2026-12-03 01:10:27
+Keterangan: Penghuni mengoreksi presensinya sendiri
+--- PERMINTAAN ---
+POST http://localhost:8080/api/presensi/koreksi
+Authorization: Bearer eyJuaW0iOiIyNTkwMDAwMDE0…
+Content-Type: application/json
+
+{"nim":"2590000014","tanggal":"2026-12-03","sesi":"Subuh","status":"Hadir","keterangan":"koreksi sendiri","korektorNim":"-"}
+--- RESPONS ---
+HTTP 403
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 403,
+    "error": 403,
+    "messages": {
+        "error": "Hanya fasil yang dapat mengoreksi presensi."
+    }
+}
+--- KODE DIHARAPKAN: 403 ---

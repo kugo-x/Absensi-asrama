@@ -1,0 +1,20 @@
+ID        : BB-M2-12
+Waktu     : 2026-12-03 00:39:43
+Keterangan: Tunjuk PJ fasil nonaktif
+--- PERMINTAAN ---
+POST http://localhost:8080/api/gedung/pj
+Authorization: Bearer eyJuaW0iOiJhZG1pbiIsInJv…
+Content-Type: application/json
+
+{"id":2,"nimPj":"2310936004"}
+--- RESPONS ---
+HTTP 400
+Content-Type: application/json; charset=UTF-8
+{
+    "status": 400,
+    "error": 400,
+    "messages": {
+        "error": "PJ gedung harus akun fasil yang aktif."
+    }
+}
+--- KODE DIHARAPKAN: 400 ---
